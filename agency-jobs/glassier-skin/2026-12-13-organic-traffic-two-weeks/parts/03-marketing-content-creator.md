@@ -1,8 +1,10 @@
 # Part 03: Marketing Content Creator (the writing)
 
+Round two version, 2026-12-13. Changed from round one: internal links filled with the confirmed journal URLs, prices and peptide wording set to the confirmed facts, the calendar rebuilt as the single team calendar, and two new briefs added for the owner's city direction.
+
 ## Summary
 
-Two publish-ready journal articles are written in full below (Article A on what 1% / 10,000 ppm PDRN means and how to read a label; Article B on a three-step Korean routine after 40), each about 1,500 to 1,650 words (my count, an estimate; not machine-counted), with a title under 60 characters, a meta description near 150, one H1, question-style H2s, a 50-word direct answer, a four-question FAQ, a "what it cannot do" section, and outbound links to AAD, FDA, Health Canada and peer-reviewed pages. Also below: a day-by-day calendar for Dec 14 to Dec 27, the one email, the social copy, and three reusable briefs for the next posts. Three things are not finished and need to be known before anything is published. First, I could not open myglassierskin.com from this session (the host is not on the session's allowed network list), so I could verify only one existing journal URL (through a search result); internal links go to the page URLs named in the brief, and every journal link I could not verify is a clearly marked placeholder that someone with Shopify access must fill. Second, I found every external source through web search but could not open aad.org, fda.gov, ncbi.nlm.nih.gov or canada.ca directly (same network limit), so each outbound link and the sentence it supports needs one click-check by the Reality Checker before publishing. Third, a search result showed the store's home page listing the serum at $62.99 (down from $99.99), which does not match the brief's $79.99; the articles use $79.99 from the brief and the owner must confirm the live price. All product statements stay cosmetic (hydrates, improves the look and feel of skin), and both articles say plainly that the evidence for topical PDRN is limited and that most studies are on injections.
+Two publish-ready journal articles are written in full below, each about 1,500 to 1,650 words (my estimate; not machine-counted): Article A, a label-reading guide to what 1% / 10,000 ppm PDRN means, and Article B, a three-step Korean routine after 40. Both now carry real internal links to the journal URLs the coordinator confirmed, the confirmed single-bottle and bundle prices with no "was" price, and "peptides" with no number. To fit the SEO Specialist's one-owner-per-search map, Article A is positioned as the label-reading article that Video 3 links to (the ingredient report page keeps "what 1% means"), and Article B is proposed as the in-place rewrite of the existing June article at /blogs/journal/3-step-korean-skincare-routine, so no second routine page competes with it. Section 3 is now the single team calendar for Dec 14 to 27: site fixes and the AI citation baseline first, the SEO Specialist's six article dates, the Video Specialist's six long videos and Shorts, the PR pitch wave on Dec 15 to 17, one Reddit line per day, one email and 12 social posts. Section 7 adds two full briefs for the owner's city direction: a San Francisco Bay Area clinic-treatment page and the PDRN Index data story, both placed just after the window (Dec 30 and Jan 5) because neither can be written without data nobody has yet. Still open: Article A cannot publish until the owner confirms what the 1% refers to and the printed ingredient name (two `[[...]]` placeholders remain for exactly that); I could not open any external source page from this session, so the outbound links rest on search summaries and need a click-check; and the full calendar adds up to roughly 50 to 65 founder hours in two weeks (my sum of the team's own estimates), which is probably more than two people can do, so a cut order is given.
 
 ---
 
@@ -10,29 +12,33 @@ Two publish-ready journal articles are written in full below (Article A on what 
 
 1. Article A, complete
 2. Article B, complete
-3. Two-week editorial calendar, Dec 14 to Dec 27
+3. The single team calendar, Dec 14 to Dec 27, plus what follows
 4. The one email, complete
-5. Social posts that point back to the articles, complete
-6. Three reusable article briefs
-7. Source list and verification status
-8. What needs the owner's yes, with cost
+5. Twelve social posts that point back to the articles, complete
+6. Three reusable article briefs, mapped to the SEO Specialist's six
+7. Two new briefs for the city direction: San Francisco Bay Area clinic-treatment page, and the PDRN Index
+8. Source list and verification status
+9. What needs the owner's yes, with cost
 
 Notes that apply to both articles:
 
-- Author byline: I left this as "By the Glassier Skin team (Dave and Nicole Dahl)". No dermatologist reviewer is named because none exists. Do not add one unless a real one is paid and agrees in writing.
-- Placeholders are written as `[[...]]`. An article is not ready to publish while any `[[...]]` remains in it.
-- The theme adds " – GLASSIER SKIN" (16 characters) to every title. Each article has a main title under 60 on its own, and a shorter fallback that stays under 60 with the suffix, in case the SEO Specialist's theme fix is not live yet.
+- Author byline: "By the Glassier Skin team (Dave and Nicole Dahl)". No dermatologist reviewer is named because none exists.
+- Placeholders are written as `[[...]]`. Only owner-fact placeholders remain (Article A has two; Article B has none). An article is not ready to publish while any `[[...]]` remains in it.
+- Titles follow the SEO Specialist's rule: 43 characters or fewer as typed, because the theme adds " – GLASSIER SKIN" (16 characters).
+- Internal journal URLs are the ones the coordinator confirmed on 2026-12-13. I have avoided linking to the June articles that still carry strong claims, except where the article itself replaces one.
+- Prices are the confirmed live prices: $79.99, $120.00, $149.99, $189.99. No "compare at" price and no percent-off appears anywhere in this part.
 
 ---
 
 ## 1. Article A
 
-**SEO title (52 characters):** PDRN Serum Concentration: What 1% (10,000 ppm) Means
-**Fallback title if the theme suffix is still on (43 + 16 = 59):** What 1% PDRN (10,000 ppm) Means on a Label
+**Role in the keyword map:** the label-reading article. It is the written match for Video 3 ("1% PDRN? How to Read a PDRN Serum Label"). /pages/pdrn-ingredient-report keeps ownership of "what 1% PDRN means", and the SEO Specialist's article "Which PDRN Serums State Their PDRN Percent?" keeps the cross-brand comparison. This article links to both and names no competitor.
+**SEO title (40 characters, 56 with the suffix):** How to Read a PDRN Serum Label: ppm vs %
 **Meta description (about 145 characters):** What 1% PDRN means in plain numbers: 10,000 ppm, about 10 mg per gram. How to read a serum label, what the 1% line tells you, and what it cannot.
-**URL handle (suggested):** /blogs/journal/pdrn-serum-concentration-1-percent-10000-ppm
-**Structured data:** Article + FAQPage + Person, same as the November articles.
-**Word count:** about 1,600 (estimate)
+**URL handle (suggested, new):** /blogs/journal/how-to-read-a-pdrn-serum-label
+**Publish:** Wed Dec 16, the day before Video 3, and only after the owner answers the two placeholders.
+**Structured data:** Article + FAQPage + Person, plus the Video Specialist's VideoObject block once Video 3 is live.
+**Word count:** about 1,650 (estimate)
 
 ---
 
@@ -65,13 +71,15 @@ Brands often choose ppm because the number is bigger and looks more impressive. 
 
 Two more things to check. First, whether the figure refers to pure PDRN or to a "PDRN complex" or "PDRN solution", which is PDRN already diluted in water and other ingredients. Ten percent of a diluted solution can be far less than 1% of the ingredient itself. Second, whether the number appears on the packaging or only in an advert. A number printed on the pack is one the brand has to stand behind.
 
-Our own label states 1% PDRN (10,000 ppm) on the packaging. [[OWNER TO CONFIRM BEFORE PUBLISHING: that the 1% refers to PDRN itself, not a diluted PDRN solution, and whether it is by weight. If the supplier cannot confirm this, delete this sentence's second half and say only what the pack says.]]
+Our own label states 1% PDRN (10,000 ppm) on the packaging. [[OWNER TO CONFIRM BEFORE PUBLISHING, IN WRITING FROM THE MANUFACTURER: that the 1% refers to PDRN itself and not a diluted PDRN solution, and whether it is by weight. Then replace this note with one sentence giving the manufacturer's answer. If the answer is "a solution", this article's opening and this section must be reworded before it is published.]]
+
+Our [PDRN ingredient report](https://myglassierskin.com/pages/pdrn-ingredient-report) goes further into what the 1% on our pack means.
 
 ## What is PDRN called on an ingredient list?
 
 You will rarely see the letters "PDRN" in the ingredient list itself. Ingredient lists use standard names (called INCI names), and PDRN from salmon is most often listed as **Sodium DNA**. Some products list **Hydrolyzed DNA** instead, and plant-derived versions may carry a different name again. [[OWNER TO CONFIRM: the exact name printed on the Glassier ingredient list, and add it here in one sentence.]]
 
-PDRN stands for polydeoxyribonucleotide: fragments of DNA, traditionally purified from salmon or trout. A [2025 review in the journal Biomolecules](https://www.mdpi.com/2218-273X/15/1/148) describes these fragments as typically falling between 50 and 1,500 kilodaltons in size, and notes that "PDRN" and the related term "PN" (polynucleotide) are often used as if they were the same thing. So two bottles that both say "PDRN" may not contain the same material.
+PDRN stands for polydeoxyribonucleotide: fragments of DNA, traditionally purified from salmon or trout. A [2025 review in the journal Biomolecules](https://www.mdpi.com/2218-273X/15/1/148) describes these fragments as typically falling between 50 and 1,500 kilodaltons in size, and notes that "PDRN" and the related term "PN" (polynucleotide) are often used as if they were the same thing. So two bottles that both say "PDRN" may not contain the same material. We cover the ingredient itself in [what salmon DNA PDRN really does, and what it can't](https://myglassierskin.com/blogs/journal/salmon-dna-for-your-face-what-pdrn-really-does-and-what-it-cant).
 
 ## What does the order of the ingredient list tell you?
 
@@ -89,7 +97,7 @@ This is why a stated number matters. The list tells you what is in the bottle. O
 
 ## Why do some PDRN serums not state a percentage?
 
-There is no rule in the US or Canada that makes a cosmetic brand state the concentration of an ingredient like PDRN. Many do not. [[REALITY CHECKER: the brief cites a roundup reporting that 7 of 16 popular PDRN serums state no PDRN amount on their US listing. Add that sentence here, with a link, only once the exact source page is identified. Until then this paragraph stands without the figure.]]
+There is no rule in the US or Canada that makes a cosmetic brand state the concentration of an ingredient like PDRN. Many do not.
 
 A missing number is not proof of a weak formula. It does mean you are comparing on trust. If a brand does not state an amount, it is reasonable to ask them: how much PDRN, measured how, and is it pure PDRN or a diluted solution?
 
@@ -109,7 +117,7 @@ What a stated concentration does give you is a fair basis for comparison and a b
 - **It is not an injection.** Results reported for in-clinic polynucleotide treatments are not results you should expect from a bottle.
 - **It will not replace sunscreen.** No serum does.
 - **It may not suit everyone.** Salmon-derived PDRN comes from fish. If you have a fish allergy, speak to your doctor before using it. Patch-test any new product on a small area for a few days first.
-- **The hydration you notice may come from the whole formula.** In our serum that includes sodium hyaluronate and niacinamide. We cannot tell you which ingredient is responsible for what you see in the mirror, and no brand can.
+- **The hydration you notice may come from the whole formula.** In our serum that includes sodium hyaluronate and niacinamide. We cannot tell you which ingredient is responsible for what you see in the mirror, and no brand can. If you are weighing the two ingredients, see [PDRN vs niacinamide](https://myglassierskin.com/blogs/journal/pdrn-vs-niacinamide-use-together).
 
 ## How do you compare two PDRN serums fairly?
 
@@ -118,10 +126,10 @@ Use the same five checks on every bottle, including ours.
 1. **Is an amount stated on the packaging?** Convert ppm to percent (divide by 10,000).
 2. **Is it pure PDRN or a diluted "complex"?**
 3. **What is the source?** Salmon, trout or plant. They are not the same material.
-4. **What is the price per millilitre?** Divide the price by the bottle size. Most PDRN serums come in 30 mL bottles. Ours is 100 mL at $79.99, which is about $0.80 per mL. [[OWNER TO CONFIRM the live price; see the note in section 8.]]
+4. **What is the price per millilitre?** Divide the price by the bottle size. Most PDRN serums come in 30 mL bottles. Ours is 100 mL at $79.99, which is about $0.80 per mL. Bought in sets, that falls to $0.60 per mL for two bottles ($120.00), $0.50 for three ($149.99) and about $0.48 for four ($189.99). A single bottle of ours is not the cheapest per millilitre you will find; some 30 mL serums cost about the same per mL and less up front.
 5. **What else is in it?** Added fragrance is a common cause of irritation; ours has none added. Check for ingredients your skin already dislikes.
 
-If you want the longer background on the ingredient itself, our [PDRN ingredient report](https://myglassierskin.com/pages/pdrn-ingredient-report) covers it, and [[JOURNAL LINK: the existing "how to use PDRN" article; insert its real URL]] explains where the serum goes in a routine. The full ingredient list for our serum is on the [product page](https://myglassierskin.com/products/glassier-skin-serum-korean-glass-skin-formula).
+If you want to know where a serum goes in a routine, read [how to use a PDRN serum and what to pair it with](https://myglassierskin.com/blogs/journal/how-to-use-pdrn-serum-and-what-to-pair-it-with). The full ingredient list for our serum is on the [Glassier Skin Salmon DNA PDRN Serum](https://myglassierskin.com/products/glassier-skin-serum-korean-glass-skin-formula) page.
 
 ## Frequently asked questions
 
@@ -139,7 +147,7 @@ No one should tell you it does. Most studies are on injections given by clinicia
 
 ### How much serum should I use, and how long does 100 mL last?
 
-About 1 mL for face and neck is typical for a serum (an estimate). At that amount twice a day, a 100 mL bottle lasts roughly seven weeks; once a day, roughly three months. Both figures are estimates and depend on how much you use.
+About 1 mL for face and neck is typical for a serum (an estimate). At that amount twice a day, a 100 mL bottle lasts roughly seven weeks; once a day, roughly three months. Both figures are estimates and depend on how much you use. More in [how much serum you should use](https://myglassierskin.com/blogs/journal/how-much-serum-should-you-use).
 
 *This article is general information about cosmetics, not medical advice. If you have a skin condition or an allergy, please speak to a dermatologist.*
 
@@ -152,16 +160,21 @@ About 1 mL for face and neck is typical for a serum (an estimate). At that amoun
 - Journal of Cosmetic Dermatology (2025), The Effectiveness of Polynucleotides in Esthetic Medicine: A Systematic Review: https://pubmed.ncbi.nlm.nih.gov/39645667/
 - Pharmaceutics (2025), paper noting limits on PDRN skin penetration: https://www.mdpi.com/1999-4923/17/9/1136
 
+*Editor's note, not for publication:* the "7 of 16 serums state no PDRN amount" figure is left out of this article on purpose. The SEO Specialist traced it to an EvenSkyn roundup (https://www.evenskyn.com/blogs/skin-beautyarticles/best-pdrn-serums-and-creams-2026), a company that sells its own PDRN products, and found another source that contradicts it on Medicube. The cross-brand comparison belongs in the SEO Specialist's Dec 15 article, where each brand's own listing is re-read and dated.
+
 ---
 
 ## 2. Article B
 
-**SEO title (53 characters):** Minimalist Korean Skincare Routine After 40: 3 Steps
-**Fallback title if the theme suffix is still on (41 + 16 = 57):** Korean Skincare Routine After 40: 3 Steps
+**Role in the keyword map:** the main routine article. The SEO Specialist's map gives "3 step Korean skincare routine" and "minimalist Korean skincare routine" to the existing URL /blogs/journal/3-step-korean-skincare-routine and marks that June article "rewrite in place, keep URL". This article is that rewrite. It is also the written match for Video 5. The unpublished draft `3-step-korean-skincare-routine-simple` is then not needed as a second page: take anything useful from it into this text and delete the draft.
+**SEO title, the SEO Specialist's (34 characters, 50 with the suffix):** The 3-Step Korean Skincare Routine
+**Alternative if the owner prefers the age angle in the title (41, 57 with the suffix):** Korean Skincare Routine After 40: 3 Steps
 **Meta description (about 140 characters):** A three-step Korean skincare routine for skin after 40: cleanse, treat, seal. What each step is for, what to skip, and what no serum can do.
-**URL handle (suggested):** /blogs/journal/minimalist-korean-skincare-routine-after-40
-**Structured data:** Article + FAQPage + Person.
-**Word count:** about 1,600 (estimate)
+**URL:** https://myglassierskin.com/blogs/journal/3-step-korean-skincare-routine (existing; keep the handle; replace the body; keep one H1)
+**Publish:** Tue Dec 22, the day before Video 5.
+**Boundary with the SEO Specialist's Dec 21 article "PDRN Serum After 40":** that one is about the ingredient after 40 and links here for the routine; this one is about the routine and links there for the ingredient.
+**Structured data:** Article + FAQPage + Person, plus VideoObject once Video 5 is live.
+**Word count:** about 1,650 (estimate)
 
 ---
 
@@ -169,7 +182,7 @@ About 1 mL for face and neck is typical for a serum (an estimate). At that amoun
 
 **The short answer:** A minimalist Korean routine after 40 needs three steps: a gentle cleanse, one treatment serum on damp skin, and a moisturizer to seal it in, finished with broad-spectrum SPF 30 or higher every morning. Each step has one job. More steps rarely add more benefit, and they can add irritation.
 
-Korean skincare became famous abroad for the ten-step routine. In Korea itself, the pared-back approach has had its own name for years: skip-care, meaning you keep the steps that do something and drop the rest. This guide is that idea applied to skin in its forties and fifties. We sell a serum that fits step two, and we will say clearly where it fits and where it does not.
+Korean skincare became famous abroad for the ten-step routine. In Korea itself, the pared-back approach has had its own name for years: skip-care, meaning you keep the steps that do something and drop the rest. (We look at the long version in [do you need a 10-step Korean skincare routine?](https://myglassierskin.com/blogs/journal/do-you-need-10-step-korean-skincare-routine)) This guide is the short version applied to skin in its forties and fifties. We sell a serum that fits step two, and we will say clearly where it fits and where it does not.
 
 ## Why does skin after 40 often do better with fewer steps?
 
@@ -188,7 +201,7 @@ Cleansing has one job: to remove sunscreen, makeup, sweat and the day's grime wi
 - **Evening:** this is the cleanse that matters. If you wore sunscreen or makeup, an oil or balm cleanser first, then a mild water-based cleanser, is the Korean "double cleanse". It still counts as one step with one purpose. If you wore neither, one mild cleanser is enough.
 - **Morning:** a rinse with lukewarm water, or a small amount of mild cleanser, is plenty for most people.
 
-Choose a mild, fragrance-free cleanser. Use lukewarm water, not hot, and pat dry. If your face feels tight afterwards, the cleanser is too strong for you now, whatever it did for you ten years ago.
+Choose a mild, fragrance-free cleanser. Use lukewarm water, not hot, and pat dry. If your face feels tight afterwards, the cleanser is too strong for you now, whatever it did for you ten years ago. Our guide to a [skincare routine for dry skin](https://myglassierskin.com/blogs/journal/skincare-routine-for-dry-skin) has more on this.
 
 What cleansing is not for: exfoliating, "detoxing" or delivering active ingredients. Anything in a cleanser is rinsed away in under a minute.
 
@@ -204,9 +217,9 @@ What to look for in a single treatment serum:
 - **Niacinamide**, a form of vitamin B3 with reasonable evidence behind it for the look of skin. In a [12-week study published in Dermatologic Surgery](https://pubmed.ncbi.nlm.nih.gov/16029679/), a moisturizer with 5% niacinamide improved the appearance of fine lines, uneven tone and blotchiness compared with the same moisturizer without it.
 - **No added fragrance**, which removes one common irritant.
 
-Our own serum, the [Glassier Skin Salmon DNA PDRN Serum](https://myglassierskin.com/products/glassier-skin-serum-korean-glass-skin-formula), is built for this step: 1% PDRN, niacinamide, sodium hyaluronate and ten peptides, with no added fragrance, in a 100 mL bottle. We do not state the niacinamide percentage on the label, so we are not claiming it matches the amount in that study. And we want to be straightforward about PDRN: most research on it is on injections given in clinics, and evidence for PDRN in a serum is limited. What we can say is that the serum hydrates and is made to improve the look and feel of skin. We explain the numbers in [[JOURNAL LINK: Article A, "PDRN Serum Concentration Explained"; insert its URL once published]].
+Our own serum, the [Glassier Skin Salmon DNA PDRN Serum](https://myglassierskin.com/products/glassier-skin-serum-korean-glass-skin-formula), is built for this step: 1% PDRN, niacinamide, sodium hyaluronate and peptides including copper tripeptide-1, with no added fragrance, in a 100 mL bottle. We do not state the niacinamide percentage on the label, so we are not claiming it matches the amount in that study. And we want to be straightforward about PDRN: most research on it is on injections given in clinics, and evidence for PDRN in a serum is limited. What we can say is that the serum hydrates and is made to improve the look and feel of skin. We explain the numbers in [how to read a PDRN serum label](https://myglassierskin.com/blogs/journal/how-to-read-a-pdrn-serum-label), and the step-by-step is in [how to use the serum](https://myglassierskin.com/pages/routine-guide).
 
-If you already use a prescription retinoid from your doctor, that is your treatment step on the nights you use it. [[JOURNAL LINK: the November retinol article; insert its real URL]] covers how the two fit together.
+If you already use a prescription retinoid from your doctor, that is your treatment step on the nights you use it. [How to use a PDRN serum and what to pair it with](https://myglassierskin.com/blogs/journal/how-to-use-pdrn-serum-and-what-to-pair-it-with) covers how the two fit together, and [retinol for beginners](https://myglassierskin.com/blogs/journal/retinol-for-beginners-how-to-start) covers starting one.
 
 ## What is step three, seal, actually for?
 
@@ -222,7 +235,7 @@ In the morning, sunscreen is the last part of "seal". We count it there, not as 
 
 The AAD's page on [skin care in your 40s and 50s](https://www.aad.org/public/everyday-care/skin-care-basics/care/skin-care-in-your-40s-and-50s) calls sun protection the foundation of every anti-aging plan. Its guidance on [how to apply sunscreen](https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-apply-sunscreen) is to use a broad-spectrum, water-resistant sunscreen of SPF 30 or higher, and to reapply about every two hours when you are outdoors.
 
-Korean sunscreens are popular because many feel light enough to wear daily. Wherever yours comes from, check that it is labelled broad-spectrum and SPF 30 or higher. A moisturizer with SPF can do both jobs on an ordinary indoor day if you use enough of it. [[JOURNAL LINK: the November sunscreen article; insert its real URL]] goes into more detail.
+Korean sunscreens are popular because many feel light enough to wear daily. Wherever yours comes from, check that it is labelled broad-spectrum and SPF 30 or higher. A moisturizer with SPF can do both jobs on an ordinary indoor day if you use enough of it. Our guide to [what sunscreen you should use every day](https://myglassierskin.com/blogs/journal/what-sunscreen-should-you-use-every-day) goes into more detail.
 
 ## What does the routine look like morning and night?
 
@@ -232,7 +245,7 @@ Korean sunscreens are popular because many feel light enough to wear daily. Wher
 | **2. Treat** | One serum on damp skin | The same serum, or your prescription retinoid on its nights |
 | **3. Seal** | Moisturizer, then broad-spectrum SPF 30 or higher | Moisturizer, a richer one if you are dry |
 
-The whole thing takes about three minutes (our estimate). There is a printable version in our [routine guide](https://myglassierskin.com/pages/routine-guide).
+The whole thing takes about three minutes (our estimate). For the differences between the two in more detail, see [morning vs night skincare routine](https://myglassierskin.com/blogs/journal/morning-vs-night-skincare-routine).
 
 ## What should you leave out?
 
@@ -243,7 +256,7 @@ You can add things back later, one at a time, if you miss them. To start, leave 
 - Daily exfoliating acids and scrubs. If you exfoliate, once a week is enough for most dry or sensitive skin.
 - Anything with added fragrance if your skin has become reactive.
 
-Our serum ships with a micro-stamp tool. It is optional and is not one of the three steps. Do not use it on irritated or broken skin. If your skin is sensitive, [our page on sensitive skin](https://myglassierskin.com/pages/sensitive-skin) is a better place to start.
+Our serum ships with a micro-stamp set. It is optional and is not one of the three steps. We make no claim that it helps a serum absorb. Do not use it on irritated or broken skin, or on skin that is using a prescription retinoid, and if you are considering any needling tool, speak to a dermatologist first. If your skin is sensitive, [our page on sensitive skin](https://myglassierskin.com/pages/sensitive-skin) is a better place to start.
 
 ## What can a three-step routine not do?
 
@@ -254,7 +267,7 @@ Our serum ships with a micro-stamp tool. It is optional and is not one of the th
 
 ## How long before you can judge it?
 
-Hydration shows quickly: skin often feels more comfortable within days. Changes in how tone and fine lines look take longer. The AAD's advice on [getting the most from anti-aging products](https://www.aad.org/public/everyday-care/skin-care-secrets/anti-aging/maximize-anti-aging-products) is to give a product time to work, and the niacinamide study above ran for 12 weeks. A fair test is the same three steps, every day, for eight to twelve weeks before you change anything. Take a photo in the same light on day one.
+Hydration shows quickly: skin often feels more comfortable within days. Changes in how tone and fine lines look take longer. The AAD's advice on [getting the most from anti-aging products](https://www.aad.org/public/everyday-care/skin-care-secrets/anti-aging/maximize-anti-aging-products) is to give a product time to work, and the niacinamide study above ran for 12 weeks. A fair test is the same three steps, every day, for eight to twelve weeks before you change anything. Take a photo in the same light on day one. There is more in [how long skincare takes to work](https://myglassierskin.com/blogs/journal/how-long-does-skincare-take-to-work).
 
 If a product stings, burns or causes a rash, stop using it. That is not "purging".
 
@@ -289,44 +302,66 @@ Yes, if your skin tolerates them. Treat each as your treatment step for that tim
 
 ---
 
-## 3. Editorial calendar, Dec 14 to Dec 27, 2026
+## 3. The single team calendar, Dec 14 to Dec 27, 2026
 
-Assumptions, all to be reconciled with the other specialists:
+### How to read it
 
-- The SEO Specialist names the six articles for the fortnight. A and B are fixed by this task. C to F below are my proposals and should be swapped for the SEO Specialist's list where they differ.
-- The Video Optimization Specialist owns the YouTube plan. I have assumed two long uploads (one per week, each built from an article) and three shorts cut from each. If their plan differs, theirs wins and the dates below move.
-- The brief does not say which social platforms produce the 469 social sessions. Posts are written to work on Instagram, TikTok, Facebook and Pinterest. Owner to say which accounts exist.
-- Nothing goes out without the owner's approval. "Approve" lines are the owner's task, the evening before.
-- Times are suggestions (Eastern), estimates of good slots, not measured from this account's data.
+- Naming, to stop the two "Article A"s colliding: **my** two articles are called "Label guide" (Article A above) and "Routine rewrite" (Article B above). The SEO Specialist's six are "SEO-A" to "SEO-F", on that part's dates. Long videos are "V1" to "V6" and Shorts "Short 1" to "Short 12", numbered as in the Video part. Social posts are "Post 1" to "Post 12" (section 5).
+- Sources for each column: site fixes from Part 01 section 1; article dates from Part 01 section 3; videos and Shorts from Part 05 section 4, unchanged; Reddit from Part 06 section 3, shortened to one line; PR wave dates and the AI citation test from the round-two summaries (I did not read those two parts in full, so where they are more specific, they govern).
+- Nothing is published, sent or posted without the owner's approval. Video times are the Video part's (12:00 pm and 6:00 pm Eastern, that part's starting guess).
+- The SEO Specialist's six articles exist as outlines, not finished text. Each still has to be drafted (Claude can draft from the outline) and read by the owner, with competitor prices re-read on publishing day.
 
-| Date | Blog | YouTube (long) | Shorts | Email | Social | Owner task |
-|---|---|---|---|---|---|---|
-| Mon Dec 14 | Publish Article A (PDRN concentration) | | | | Post S1 (ppm conversion card) linking to A | Confirm label facts and price (section 8). Approve A. |
-| Tue Dec 15 | | | | | Post S2 (the "1% line" explainer) linking to A | Approve B. |
-| Wed Dec 16 | Publish Article B (routine after 40) | | | | Post S3 (three-step table) linking to B | Approve video 1 script. |
-| Thu Dec 17 | | Upload Video 1: "What 1% PDRN (10,000 ppm) Actually Means" (script from Article A, 5 to 7 minutes) | | Send the one email (section 4), 10:00 | Post S4 (video 1 announcement) | Approve email before send. |
-| Fri Dec 18 | Publish Article C (salmon vs plant PDRN) | | Short 1 from Video 1: "ppm to percent in 20 seconds" | | Post S5 linking to C | |
-| Sat Dec 19 | | | Short 2 from Video 1: "Where the 1% line sits on a label" | | Pinterest pin: three-step routine table, links to B | |
-| Sun Dec 20 | | | | | Post S6 (five checks for comparing serums), links to A | Approve D and video 2 script. |
-| Mon Dec 21 | Publish Article D (price per mL comparison) | | Short 3 from Video 1: "What a PDRN serum cannot do" | | Post S7 linking to D | |
-| Tue Dec 22 | | Upload Video 2: "A Three-Step Korean Routine After 40" (script from Article B, 5 to 7 minutes) | | | Post S8 (video 2 announcement) | Approve E. |
-| Wed Dec 23 | Publish Article E (how much serum to use, how long 100 mL lasts) | | Short 4 from Video 2: "Step one: what cleansing is for" | | Post S9 linking to E | |
-| Thu Dec 24 | | | | | Light day: one quiet post, S10 (winter dry-skin tip, links to B) | |
-| Fri Dec 25 | Nothing scheduled | | | | Nothing scheduled | |
-| Sat Dec 26 | | | Short 5 from Video 2: "Where sunscreen fits" | | Post S11 (morning and night table), links to B | Approve F. |
-| Sun Dec 27 | Publish Article F (PDRN and retinol after 40; replaces the June retinol article) | | Short 6 from Video 2: "What to leave out" | | Post S12 (fortnight recap: six guides, one link to the Journal) | Review the fortnight: Shopify sessions by source and by landing page. |
+### Three gates that move dates if they are not cleared
 
-What compounds after Dec 27:
+1. **The 1% question** (pure PDRN or a solution, and the printed ingredient name). Until the manufacturer answers in writing: the Label guide, SEO-A, V3 and Shorts 5, 6 and 11 do not go out, and the PR pitches do not go out. If it is not answered by Tue Dec 15, swap V3 (Dec 17) with V2 (Dec 19), move the Label guide to the day before V3's new date, and hold SEO-A.
+2. **The home page claims** ("repairs... rebuilds", "clinically studied", "8 forms of hyaluronic acid", "Replaces your entire routine"). The PR Manager's condition is that no journalist is sent to the site until these are changed. They are on Dec 14 for that reason.
+3. **The 621 reviews.** Until confirmed: no rating markup on the product page, and no mention of reviews in any pitch, post, video or article.
 
-- Keep two articles a week from the brief list in section 6 and the SEO Specialist's keyword map.
-- Each new article links to A and B, and A and B are edited to link back, so the Journal becomes a connected set and not 30 separate pages.
-- Rewrite the seven June articles to the same standard (one H1, cosmetic claims only). One a week.
-- Every article becomes one long video section or one short. Every video description links to its article.
-- First honest read of results: Search Console at four to six weeks, not at two.
+### Day by day
+
+| Date | Site fixes and tests | Articles (publish) | YouTube (publish) | PR | Reddit (one founder account) | Email and social | Owner's approvals that day |
+|---|---|---|---|---|---|---|---|
+| **Mon Dec 14** | First: connect Search Console and Bing and submit the sitemap; add the 404 redirect and fix the three dead links; home title and description; product title, description and Product markup (leave the rating out until reviews are confirmed); new menu and footer; change the flagged home page claims; unpublish the self-review article and redirect it. **AI citation baseline test** (the Strategist's 20 buyer prompts, results saved with the date). | None | None. Create and verify the channel. Film V1 and V3 (V3 only if gate 1 is cleared). | None. Final check of release and pitches against the three gates. | Create the account, paste the profile, read each community's rules; at most 1 or 2 kind replies. | None | Email the manufacturer (gate 1). Confirm reviews (gate 3). Approve the site fixes and SEO-A. |
+| **Tue Dec 15** | Titles and descriptions for the other eight pages; one H1 on the 12 pages with two; clean up /blogs/news and the two stray collections. Publish the fact sheet page (my placement; the AI Citation part governs). | **SEO-A:** Which PDRN Serums State Their PDRN Percent? (gate 1) | **V1:** What Is PDRN? 12:00 pm. Embed in /blogs/journal/salmon-dna-for-your-face-what-pdrn-really-does-and-what-it-cant. | **Pitch wave, day 1** (gates 1 to 3). | 3 comments, no links, no product. | Post 1 (what PDRN is, V1) | Approve the Label guide and V3. |
+| **Wed Dec 16** | Rewrite /blogs/journal/what-is-salmon-dna-pdrn in place (June article). Request indexing for SEO-A. | **Label guide** (my Article A), new URL (gate 1) | Short 1, 6:00 pm | **Pitch wave, day 2** | 4 comments; start earning karma in r/AsianBeauty. | Post 2 (ppm to percent) | Approve SEO-B. |
+| **Thu Dec 17** | Rewrite /blogs/journal/retinol-skin-barrier-damage-fix in place, using the draft `retinol-red-dry-skin-what-to-change`. Start the off-site listings (INCIDecoder and the others in the AI Citation part). | **SEO-B:** Medicube vs Anua vs Glassier PDRN Serums (prices re-read today) | **V3:** 1% PDRN label video, 12:00 pm. Embed in the Label guide. | **Pitch wave, day 3** | 4 comments; first PDRN thread, with the disclosure line. | Post 3 (the 1% line; V3) | Approve V2. |
+| **Fri Dec 18** | Shorten the remaining long article titles to 43 characters. Owner exports the Google Trends files for the PDRN Index (section 7, about 45 to 60 minutes, estimate). | None | Short 5, 6:00 pm | Log replies. No chasing. | 4 comments; reply to earlier threads. | Post 4 (five checks for any PDRN serum) | Approve SEO-C. |
+| **Sat Dec 19** | Request indexing for the week's articles. | **SEO-C:** Is a 100 mL Serum Worth It? Cost Per mL | **V2:** How to Use a PDRN Serum, 12:00 pm. Embed in /blogs/journal/how-to-use-pdrn-serum-and-what-to-pair-it-with. Short 2, 6:00 pm | None | 4 to 5 comments. | Post 5 (price divided by mL) | None |
+| **Sun Dec 20** | Merge /blogs/journal/our-story into the one founder story and redirect; rewrite the founder story and the glass skin article (use the draft `what-is-glass-skin-and-how-to-get-it`). | None | Short 3, 6:00 pm | None | 3 comments; send the modmail; publish founder post 1 on the founder's own profile. | Post 6 (how much serum is one use) | Approve SEO-D, V4, the Routine rewrite and the email. |
+| **Mon Dec 21** | **AI citation re-test, week 1** (same 20 prompts). First look at Search Console coverage. | **SEO-D:** PDRN Serum After 40: What to Expect | **V4:** PDRN vs Niacinamide, 12:00 pm. Embed in /blogs/journal/pdrn-vs-niacinamide-use-together. | None | 3 comments; check modmail. | Post 7 (PDRN after 40, honest expectations) | Approve V5. |
+| **Tue Dec 22** | Delete the draft `3-step-korean-skincare-routine-simple` once the rewrite is live. Start collecting published Bay Area clinic prices (section 7). | **Routine rewrite** (my Article B) goes live at /blogs/journal/3-step-korean-skincare-routine | Short 6, 12:00 pm; Short 7, 6:00 pm | None | 3 comments, one on a PDRN thread. No article links in comments. | **The one email, 2:00 pm**, after both linked articles are checked live. Post 8 (three steps). | Approve SEO-E. |
+| **Wed Dec 23** | Request indexing. | **SEO-E:** Salmon PDRN vs Plant PDRN | **V5:** Korean Skincare Routine After 40, 12:00 pm. Embed in the Routine rewrite. Short 9, 6:00 pm | None | 3 comments; founder post 2 in a subreddit only with a written moderator yes, otherwise on the profile. | Post 9 (salmon vs plant) | Approve SEO-F and V6. |
+| **Thu Dec 24** | None | None | None | None | 1 or 2 replies to open conversations. | Post 10 (winter dry-skin tip, no product) | None |
+| **Fri Dec 25** | None | None | None | None | Off | None | None |
+| **Sat Dec 26** | Request indexing. | **SEO-F:** PDRN Serum FAQ: Smell, Allergy, Shelf Life | Short 4, 12:00 pm; Short 8, 6:00 pm | None | 3 comments; answer routine questions in gift-money threads, no product. | Post 11 (questions before buying) | None |
+| **Sun Dec 27** | **AI citation re-test, week 2.** Fortnight review: Shopify sessions by source and landing page, Search Console impressions for the brand name, pages indexed. | None | **V6:** 7 PDRN Serum Mistakes, 12:00 pm. Embed in SEO-F (or the how-to article). Short 11, 6:00 pm | None | 3 comments; two-week review. | Post 12 (the fortnight's guides, one link to the Journal) | Decide what continues. |
+
+### Just after the window
+
+| Date | What |
+|---|---|
+| Dec 28 to 30 | Shorts 10 and 12, one a day (the Video part's choice, so the channel does not go silent). |
+| Wed Dec 30 | Publish the **San Francisco Bay Area clinic-treatment page** (section 7, Brief G), if at least eight dated, published clinic prices have been collected. If not, hold it. |
+| Tue Jan 5 | Publish the **PDRN Index** (section 7, Brief H), timed for the PR Manager's follow-up wave on Jan 5 to 7, which gives that wave something new to carry. |
+| Jan 5 to 7 | PR follow-up wave. |
+| Weekly | AI citation re-test with the same prompts. Two new journal articles a week. One June article brought up to standard each week until all are done. |
+| Four to six weeks on | First honest read of search results in Search Console. Re-run the one-owner check with real query data. |
+
+### Workload, and what to cut first
+
+Adding up the team's own estimates: videos 26 to 33 hours, Reddit 7 to 9, site fixes about 7 to 9, owner review of eight articles at 1 to 2 hours each, plus approvals. That is roughly 50 to 65 founder hours in two weeks (my sum; every component is an estimate). If that is too much, cut in this order, last item first to go:
+
+1. Keep: all of Dec 14 and 15 (site fixes, claims, baseline test). Nothing else works without them.
+2. Keep: gate 1, then the Label guide, SEO-A and V3, which are the brand's one distinctive, honest angle.
+3. Keep: the Routine rewrite and V5.
+4. Then SEO-B and SEO-C, V1 and V2.
+5. First to drop: V6, V4 (the Video part's own order drops 5 and 6 first; I keep V5 because its article is written), SEO-E, SEO-F, Shorts beyond one per long video, the daily social posts, and Reddit beyond 15 minutes a day.
 
 ---
 
-## 4. The one email (send Thu Dec 17)
+## 4. The one email (send Tue Dec 22, 2:00 pm Eastern)
+
+Moved from Dec 17 so that both linked articles are live.
 
 **Subject (41 characters):** What "1% PDRN" on our bottle actually means
 **Preview text:** 10,000 ppm, in plain numbers. And what a label can't tell you.
@@ -338,17 +373,19 @@ A question we get often: what does "1% PDRN (10,000 ppm)" on our bottle mean?
 
 The short version: they are the same amount written two ways. One percent is 10,000 parts per million, which works out to about 10 milligrams of PDRN in every gram of serum.
 
-We wrote the longer version this week, including the part most brands leave out:
+We wrote the longer version this month, including the part most brands leave out:
 
 - How to turn any ppm figure into a percentage (divide by 10,000)
 - Why the order of an ingredient list tells you less than you would think
 - What a PDRN serum cannot do. Most research on PDRN is on injections, not serums, and we say so.
 
-**[Read: What 1% PDRN means, and how to read a label]** [[link to Article A]]
+**[Read: How to read a PDRN serum label]** https://myglassierskin.com/blogs/journal/how-to-read-a-pdrn-serum-label
 
-And if your shelf has grown past what you actually use, we also wrote up the three-step routine we recommend after 40: cleanse, treat, seal, with sunscreen every morning.
+Prefer to watch? Dave walks through the same label check in about six minutes on our new YouTube channel. [[link to Video 3 once live]]
 
-**[Read: The three-step routine after 40]** [[link to Article B]]
+And if your shelf has grown past what you actually use, we also rewrote our three-step routine for skin after 40: cleanse, treat, seal, with sunscreen every morning.
+
+**[Read: The three-step routine after 40]** https://myglassierskin.com/blogs/journal/3-step-korean-skincare-routine
 
 No sale in this one. Just the two guides.
 
@@ -359,81 +396,182 @@ Glassier Skin
 
 ---
 
-## 5. Social posts that point back to the articles
+## 5. Twelve social posts
 
-Each is one caption. Images are simple text cards or the table from the article; no before-and-after photos, no testimonials.
+Each is one caption. Images are simple text cards or the table from the article; no before-and-after photos, no testimonials, no review counts.
 
-- **S1 (Dec 14):** "1% and 10,000 ppm are the same amount. To turn any ppm number into a percent, divide by 10,000. So 1,000 ppm is 0.1%. We wrote a plain guide to reading a PDRN label. Link in bio."
-- **S2 (Dec 15):** "Every ingredient list has an invisible line. Above it, ingredients are in order from most to least. Below it (1% or less), they can be in any order. Which is why you cannot work out a percentage from a list. More in the Journal."
-- **S3 (Dec 16):** "Three steps after 40. Cleanse: take the day off without stripping. Treat: one serum, one concern. Seal: moisturizer, plus SPF 30 or higher in the morning. What each one is for, in the Journal."
-- **S4 (Dec 17):** "New on our channel: what 1% PDRN actually means, in six minutes, including what a serum cannot do."
-- **S5 (Dec 18):** "Salmon PDRN and plant PDRN are not the same material. Here is what the difference on the label means, and what nobody knows yet."
-- **S6 (Dec 20):** "Five checks for any PDRN serum, ours included. 1. Is an amount stated? 2. Pure PDRN or a diluted complex? 3. What source? 4. Price per mL? 5. What else is in it?"
-- **S7 (Dec 21):** "Price per bottle hides bottle size. Divide the price by the millilitres. We did the arithmetic for six PDRN serums, ours included."
-- **S8 (Dec 22):** "New video: a three-step Korean routine for skin after 40, and what to leave out."
-- **S9 (Dec 23):** "How much serum is one use? About 1 mL for face and neck (an estimate). At that amount, here is how long a bottle lasts."
-- **S10 (Dec 24):** "Winter skin tip, no product needed: lukewarm water, not hot, and moisturizer within a few minutes of washing."
-- **S11 (Dec 26):** "Morning and night are almost the same routine. The only real differences: sunscreen in the morning, a more thorough cleanse at night."
-- **S12 (Dec 27):** "Six plain guides in two weeks: label reading, a three-step routine, salmon vs plant PDRN, price per mL, how much to use, and PDRN with retinol. All in the Journal."
+- **Post 1 (Dec 15):** "PDRN is DNA fragments, traditionally from salmon. Its reputation comes from clinic injections. A serum is a different thing: a cosmetic that hydrates. Our first video explains the difference. We make a PDRN serum, so weigh that."
+- **Post 2 (Dec 16):** "1% and 10,000 ppm are the same amount. To turn any ppm number into a percent, divide by 10,000. So 1,000 ppm is 0.1%. Our plain guide to reading a PDRN label is in the Journal."
+- **Post 3 (Dec 17):** "Every ingredient list has an invisible line. Above it, ingredients run from most to least. Below it (1% or less), they can be in any order. Which is why you cannot work out a percentage from a list. Dave shows it on a real label in today's video."
+- **Post 4 (Dec 18):** "Five checks for any PDRN serum, ours included. 1. Is an amount stated? 2. Pure PDRN or a diluted complex? 3. What source? 4. Price per mL? 5. What else is in it?"
+- **Post 5 (Dec 19):** "Price per bottle hides bottle size. Divide the price by the millilitres. Ours is $79.99 for 100 mL, about $0.80 per mL, which is not the cheapest per mL you can find. The arithmetic is in the Journal."
+- **Post 6 (Dec 20):** "How much serum is one use? About 1 mL for face and neck (an estimate). More is not better; it just runs out sooner."
+- **Post 7 (Dec 21):** "PDRN serum after 40: what it can do is hydrate and help skin look and feel smoother. What it cannot do is what a clinic treatment or sunscreen does. The honest version is in the Journal."
+- **Post 8 (Dec 22):** "Three steps after 40. Cleanse: take the day off without stripping. Treat: one serum, one concern. Seal: moisturizer, plus SPF 30 or higher in the morning. What each one is for, in the Journal."
+- **Post 9 (Dec 23):** "Salmon PDRN and plant PDRN are not the same material. If you avoid fish-derived ingredients, plant-based is the one for you, and ours is not. What the label difference means, in the Journal."
+- **Post 10 (Dec 24):** "Winter skin tip, no product needed: lukewarm water, not hot, and moisturizer within a few minutes of washing."
+- **Post 11 (Dec 26):** "Questions people ask before buying a salmon PDRN serum: does it smell, is it OK with a fish allergy, how long does it keep. Plain answers, including 'ask your doctor' where that is the right one."
+- **Post 12 (Dec 27):** "Two weeks of plain guides: reading a PDRN label, a three-step routine, cost per mL, salmon vs plant, PDRN after 40, and the questions people ask first. All in the Journal."
 
 ---
 
-## 6. Three reusable article briefs (next posts on the calendar)
+## 6. Three reusable article briefs, mapped to the SEO Specialist's six
 
-All three share these fixed rules:
+In round one I proposed three next articles. The SEO Specialist's list covers the same ground with a cleaner split, so these briefs now serve as the writing instructions for those articles. Where a brief and Part 01's outline differ, Part 01's title, URL and outline win; the rules below add the writing standard.
+
+Fixed rules for every article:
 
 - 1,400 to 1,800 words. One H1. Question-style H2s. A 50-word direct answer directly under the H1. Four-question FAQ. A "what it cannot do" section. Sources list at the end.
-- SEO title under 60 characters; a fallback under 44 while the theme suffix is on. Meta description 140 to 155 characters.
-- Voice: plain, warm, exact. State early that we sell a PDRN serum. No hype words, no testimonials, no "dermatologist-recommended", no invented studies or quotes.
+- SEO title 43 characters or fewer as typed. Meta description 140 to 155 characters.
+- Voice: plain, warm, exact. State early that we sell a PDRN serum. No hype words, no testimonials, no review counts, no "dermatologist-recommended", no invented studies or quotes.
 - Claims: cosmetic only (hydrates, improves the look and feel of skin). Every article states that evidence for topical PDRN is limited and most studies are on injections.
-- Links: at least three outbound links to regulator, dermatology association or peer-reviewed pages that the writer has opened and read. At least three internal links, including Article A and Article B.
+- Facts: prices $79.99, $120.00, $149.99, $189.99; no "was" price or percent off; "peptides" with no number; "sodium hyaluronate", never "8 forms of hyaluronic acid"; no absorption claim for the micro-stamp.
+- Links: at least three outbound links to regulator, dermatology association or peer-reviewed pages that the writer has opened and read. At least three internal links from the confirmed journal list, including the Label guide and the Routine rewrite.
 - Every figure not from the product label or a cited source is marked as an estimate.
 - Article + FAQPage + Person structured data.
 
-### Brief C: Salmon PDRN vs plant-based PDRN (publish Dec 18)
+### Brief C: salmon PDRN vs plant PDRN (this is SEO-E, Dec 23)
 
-- **Working title:** Salmon PDRN vs Plant PDRN: What the Label Difference Means
-- **Reader:** a woman who already buys Korean skincare and has seen both salmon and "vegan PDRN" serums (for example The INKEY List's plant-derived one) and wants to know if they are the same thing.
-- **Search intent (estimate, no Search Console data):** comparison and question searches such as "salmon pdrn vs vegan pdrn", "is plant pdrn the same".
+- **Title and URL:** per Part 01: "Salmon PDRN vs Plant PDRN: The Difference", /blogs/journal/salmon-pdrn-vs-plant-pdrn.
+- **Reader:** a woman who already buys Korean skincare and has seen both salmon and "vegan PDRN" serums and wants to know if they are the same thing.
 - **Direct answer to write toward:** they are not the same material; salmon PDRN is the form used in nearly all the published research (which is mostly on injections); plant-derived versions are newer with less published evidence; for serums, evidence for either is limited.
-- **H2 outline:** What is PDRN, in one paragraph? / Where does salmon PDRN come from? / What is plant-based or "vegan" PDRN? / Are they listed differently on an ingredient label? / Which has more research behind it? / Who might prefer plant-based (fish allergy, vegan, religious or ethical reasons)? / What can neither do? / How do you choose?
-- **Must include:** a fair statement that plant-based is the right choice for some people; the fish-allergy caution; no claim that salmon PDRN "works better" in a serum.
-- **Sources to open and read first:** the Biomolecules 2025 review (terminology, sources); the Journal of Cosmetic Dermatology 2025 systematic review; FDA cosmetics labeling claims page. Find and read at least one primary source on plant-derived PDRN before writing that section; if none can be found, say that plainly in the article.
-- **Internal links:** Article A, /pages/pdrn-ingredient-report, product page.
-- **Owner input needed:** the species and country of origin of the PDRN in the Glassier serum, from the supplier.
+- **H2 outline:** What is PDRN, in one paragraph? / Where does salmon PDRN come from? / What is plant-based or "vegan" PDRN? / Are they listed differently on an ingredient label? / Which has more research behind it? / Who should choose plant-based (fish allergy, vegan, religious or ethical reasons)? / What can neither do? / How do you choose?
+- **Must include:** a plain statement that Glassier is not the right product for vegans or anyone avoiding fish-derived ingredients; the fish-allergy caution; no claim that salmon PDRN "works better" in a serum.
+- **Sources to open and read first:** the Biomolecules 2025 review; the Journal of Cosmetic Dermatology 2025 systematic review; FDA cosmetics labeling claims page. Find and read at least one primary source on plant-derived PDRN before writing that section; if none can be found, say so in the article.
+- **Internal links:** the Label guide, /pages/pdrn-ingredient-report, /blogs/journal/salmon-dna-for-your-face-what-pdrn-really-does-and-what-it-cant, product page.
+- **Owner input needed:** the species and country of origin of the PDRN, from the manufacturer.
 
-### Brief D: Price per mL comparison (publish Dec 21)
+### Brief D: price per mL (this covers SEO-B on Dec 17 and SEO-C on Dec 19)
 
-- **Working title:** PDRN Serum Price per mL: How to Compare Six Bottles Fairly
-- **Reader:** an anti-aging buyer with good income comparing Medicube, Anua, The INKEY List, Rejuran, Medik8 and Glassier, who suspects bottle size is hiding the real price.
-- **Search intent (estimate):** "[brand] pdrn serum vs [brand]", "best value pdrn serum", "pdrn serum 100ml".
-- **Direct answer to write toward:** divide price by millilitres, then check whether a concentration is stated; on those two measures, here is how six bottles compare on the date checked.
-- **H2 outline:** Why is price per bottle misleading? / How do you work out price per mL? / How do six PDRN serums compare? (table: brand, size, price, price per mL, PDRN amount stated yes or no, source, date checked) / Does a stated concentration change the comparison? / What does price not tell you? / What can this comparison not tell you? / Which should you choose?
-- **Must include:** every competitor price taken from the brand's own site on a stated date, with the date in the table; "not stated" where a brand gives no amount, with no guess. The brief's own figures (Medicube about $24 for 30 mL, Medik8 about $96 for 30 mL) are third-party estimates and must be re-checked before use. Say where Glassier is not the cheapest. No statement that any competitor is under-dosed.
+- **Titles and URLs:** per Part 01: "Medicube vs Anua vs Glassier PDRN Serums" and "Is a 100 mL Serum Worth It? Cost Per mL".
+- **Reader:** an anti-aging buyer with good income comparing bottles, who suspects bottle size is hiding the real price.
+- **Direct answer to write toward:** divide price by millilitres, then check whether a concentration is stated; on a single bottle Glassier is level with Medicube per mL (about $0.80), so the honest differences are bottle size, a stated amount, no added fragrance and the bundle prices ($0.60, $0.50 and about $0.48 per mL).
+- **Must include:** every competitor price taken from the brand's own site on publishing day, with the date in the table; "not stated on the US listing as of [date]" where a brand gives no amount, with no guess; a sentence saying where Glassier is not the cheapest; who should buy each of the others. No statement that any competitor is under-dosed. No "compare at" price for Glassier.
 - **Fairness and legal care:** comparative statements must be accurate and current. Name competitors factually and neutrally. Reality Checker to review the table line by line.
-- **Sources:** each brand's own product page (primary); FDA labeling summary for the "no requirement to state concentration" point.
-- **Internal links:** Article A (how to convert ppm), Article E (how long a bottle lasts), product page.
-- **Owner input needed:** the confirmed live Glassier price.
+- **Sources:** each brand's own product page (primary); FDA labeling summary for "no requirement to state concentration".
+- **Internal links:** the Label guide (how to convert ppm), /blogs/journal/how-much-serum-should-you-use, product page.
 
-### Brief F: PDRN and retinol after 40 (publish Dec 27, replaces a June article)
+### Brief F: retinol and dry, tight skin (the in-place rewrite of a June article, Dec 17)
 
-- **Working title:** PDRN Serum and Retinol After 40: Which Goes First
-- **Reader:** a woman 40 to 55 using retinol or a prescription retinoid who has dryness or flaking and wants to know how a hydrating serum fits.
-- **Search intent (estimate):** "pdrn and retinol together", "pdrn before or after retinol", "can I use pdrn with tretinoin".
-- **Why this one:** the existing June article at /blogs/journal/retinol-skin-barrier-damage-fix is titled "Is Your Retinol Destroying Your Skin Barrier? (And How to Fix It)" and, from the search result I saw, tells readers most people notice less redness within about two weeks. That is a claim to treat or fix, which is on the wrong side of the cosmetic line. This brief replaces it. Publish the new article, then redirect the old URL to it (SEO Specialist to confirm the redirect).
-- **Direct answer to write toward:** a hydrating serum goes on first on damp skin, then retinol if tolerated, then moisturizer; or use them on alternate nights; the serum hydrates and can make skin feel more comfortable, and it does not repair or treat retinoid irritation.
-- **H2 outline:** Why does retinol often make skin dry at first? / Can you use a PDRN serum and retinol in the same routine? / Which goes first? / Should you alternate nights? / What does the serum add, and what does it not? / When should you stop and see a dermatologist? / What can this combination not do?
-- **Must include:** prescription retinoids are used as the prescriber directs; retinoids are not used in pregnancy (cite a source opened and read); no "repairs barrier", no timelines for redness.
-- **Sources to open and read first:** AAD pages on retinoids and on maximizing anti-aging products; a peer-reviewed review on topical retinoid tolerability.
-- **Internal links:** Article B, the November retinol article, /pages/sensitive-skin.
+Changed from round one, where I proposed a new article and a redirect. The SEO Specialist's decision is to rewrite in place and keep the URL, and a calmer draft already exists.
 
-Proposed topics for C to F in one line each, for the SEO Specialist to accept or replace: C salmon vs plant PDRN; D price per mL comparison; E "How much PDRN serum to use, and how long 100 mL lasts"; F PDRN and retinol after 40.
+- **URL:** /blogs/journal/retinol-skin-barrier-damage-fix (keep). **Title per Part 01:** "Retinol and Dry, Tight Skin: What Helps".
+- **Raw material:** the unpublished draft `retinol-red-dry-skin-what-to-change`. Use it, then delete the draft; do not publish it as a second URL.
+- **Reader:** a woman 40 to 55 using retinol or a prescription retinoid who has dryness or flaking and wants to keep her routine short.
+- **Why it must change:** the live title says retinol is "destroying your skin barrier" and offers a "fix", and a search result showed it telling readers most people notice less redness within about two weeks. Those are treatment claims with a timeline.
+- **Direct answer to write toward:** dryness and tightness are common when starting a retinoid; what helps is using it less often, a gentle cleanser, a hydrating serum and moisturizer, daily sunscreen, and seeing a dermatologist if irritation persists. A hydrating serum can make skin feel more comfortable. It does not repair or treat retinoid irritation.
+- **H2 outline:** Why does retinol often make skin feel dry at first? / What routine changes help? / Where does a hydrating serum fit? / Should you alternate nights? / When should you stop and see a dermatologist? / What can a serum not do here?
+- **Boundary:** pairing order (which goes first) belongs to /blogs/journal/how-to-use-pdrn-serum-and-what-to-pair-it-with. Link to it; do not re-answer it.
+- **Must include:** prescription retinoids are used as the prescriber directs; retinoids and pregnancy (cite a source opened and read); no "repairs barrier"; no timelines for redness; no needling tool on skin using a retinoid without professional advice.
+- **Internal links:** /blogs/journal/niacinamide-and-retinol-together, /blogs/journal/retinol-for-beginners-how-to-start, the Routine rewrite, /pages/sensitive-skin.
 
 ---
 
-## 7. Sources and verification status
+## 7. Two new briefs for the owner's city direction
 
-How each was found: through web search on 2026-12-13. I could not open any of these pages directly from this session (aad.org, fda.gov, pubmed and pmc.ncbi.nlm.nih.gov all failed to resolve, which means they are outside the session's allowed network domains). What I wrote about each is based on search-result summaries plus general knowledge of these well-known pages. Each link, and the sentence it supports, needs a click-check before publishing.
+What these are and are not. An online store with no premises in a city cannot appear in Google's local map results there, and a set of near-identical "PDRN serum in [city]" pages would be doorway pages under Google's spam policies. So there is one metro page to start, built on information that exists only for that metro (what local clinics publish about treatments and prices), and one data story. Neither claims a local presence. Neither uses LocalBusiness markup. Neither is written until the data is in hand, and I have invented no price, clinic or ranking below.
+
+This direction also changes one line in the SEO Specialist's keyword map, which left out "anything about injections or clinical treatment". These two pieces go there on purpose, as information about treatments other people provide, and the cosmetic line for our own product does not move.
+
+### Brief G: San Francisco Bay Area clinic-treatment page (publish Wed Dec 30 if the data is collected; otherwise hold)
+
+- **Working title (42 characters):** Salmon DNA Facial Cost: SF Bay Area Guide
+- **H1:** Salmon DNA (PDRN) Facials in the San Francisco Bay Area: What They Are, What They Cost, and Where a Serum Fits
+- **URL (suggested; SEO Specialist to confirm page or article):** /blogs/journal/salmon-dna-pdrn-facial-san-francisco-bay-area
+- **Meta description (about 150 characters):** What a salmon DNA or PDRN facial is, what Bay Area clinics publish as their prices (checked [month year]), and what an at-home serum can and cannot do.
+- **Reader:** someone in San Francisco, Oakland, San Jose or the Peninsula searching for a salmon DNA facial, Rejuran or microneedling with PDRN, who wants to know what it is and what it costs before booking. Often the same woman in the brief: 35 to 55, good income, already buys Korean skincare.
+- **Search intent (estimate; no Search Console or Trends data yet):** "salmon DNA facial San Francisco", "PDRN facial Bay Area", "Rejuran San Francisco", "salmon sperm facial cost". Low volume, specific, and few pages answer the cost question with real numbers.
+- **Direct answer to write toward (50 words, fill the bracketed parts from the data):** A salmon DNA facial is an in-clinic treatment in which a PDRN or polynucleotide product is applied with microneedling by a professional. Of [N] Bay Area clinics that publish a price, sessions ranged from $[low] to $[high] in [month year]. A serum is a different thing: a cosmetic that hydrates.
+- **H2 outline:**
+  1. What is a salmon DNA or PDRN facial?
+  2. Is it the same as Rejuran, and is it injected in the United States? (See "regulatory point" below.)
+  3. What do Bay Area clinics charge? (The table.)
+  4. What is included in a session, and how many do clinics suggest? (Only what the clinics' own pages say, attributed.)
+  5. What should you ask a clinic before booking? (Who performs it and their licence; what product is used and whether it is authorised for that use; needle depth; aftercare; total cost of the suggested course.)
+  6. What are the risks of microneedling, in a clinic and at home? (From the FDA and AAD pages, opened and read.)
+  7. Where does an at-home PDRN serum fit, and where does it not?
+  8. What can a serum not do compared with a clinic treatment?
+  9. FAQ, four questions: How much does a salmon DNA facial cost in San Francisco? Is Rejuran FDA approved? Can I get the same result from a serum at home? (No.) Is at-home microneedling safe?
+- **The price table (the reason this page deserves to exist):** columns: clinic name, city, treatment name as the clinic words it, published price per session, package price if published, product named by the clinic, source URL, date checked.
+- **How to collect the prices:**
+  - Only prices a clinic publishes on its own website or its own booking page. No phone quotes presented as published prices, no prices from review sites or forums, no guesses.
+  - Search each of San Francisco, Oakland, Berkeley, San Jose, Palo Alto and Walnut Creek for "salmon DNA facial", "PDRN facial", "Rejuran" and "polynucleotide microneedling". Record every clinic found, including those with no published price (shown in the table as "price not published").
+  - Minimum to publish: eight clinics with a published price (my threshold, a judgement). Below that, do not publish a range; either hold the page or publish it without a range and say plainly that few Bay Area clinics publish prices.
+  - Screenshot each price page on the day checked and keep the files. Put the date checked in the page's first paragraph and re-check every quarter.
+  - Estimated time: 3 to 4 hours (estimate).
+  - Starting lead from my search today, not yet opened: San Francisco Plastic Surgery and Laser Center has a page for the treatment at https://www.sfcosmeticsurgery.com/salmon-sperm-facial; the search summary says it lists no price. A national figure of $200 to $500 per session appeared in a search summary of a SkinCeuticals page about PDRN injections; that is a manufacturer's national estimate, is about injections, and must not be used as a Bay Area price.
+- **Regulatory point that must be checked on FDA's own site before a word of it is written:** search summaries today were consistent that no injectable polynucleotide product is FDA-approved for aesthetic use in the United States, and one unconfirmed article said Rejuran has a US path for topical use with microneedling only. Search summaries of FDA's microneedling pages said FDA has not authorised any microneedling device for over-the-counter sale, has cleared devices for specific uses in adults 22 and over, and says the risks of combining microneedling with other products are not known. If these are confirmed on fda.gov, state them with links. If they cannot be confirmed, the section says "ask the clinic what product it uses and whether it is authorised for that use" and nothing more.
+- **What the page says about our serum, and the limit:** one section and one FAQ answer. It is a cosmetic that hydrates and improves the look and feel of skin; it is applied at home on unbroken skin; it does not do what a clinic procedure does and is not a substitute for one; most PDRN research is on injections. Price stated once: $79.99 for 100 mL. No "alternative to", "at-home version of", "clinic results at home" or "save $X versus a facial".
+- **Microneedling wording:** at-home needling carries risk; professional guidance first; no claim that needling or any stamp helps a serum absorb. The free micro-stamp set is not mentioned on this page at all until the owner confirms what it is.
+- **What it must not do:** recommend or rank clinics; accept payment or free treatment from a clinic in exchange for a listing; imply Glassier has premises, staff or partners in the Bay Area; use "near me"; copy this page for another city with the place names swapped.
+- **Fair factual local detail that is allowed:** the store ships to California with free shipping (confirm the terms) and the 90-day guarantee applies.
+- **Outbound sources to open and read:** FDA, Microneedling Devices (https://www.fda.gov/medical-devices/aesthetic-cosmetic-devices/microneedling-devices); FDA consumer update on microneedling benefits, risks and safety (https://www.fda.gov/consumers/consumer-updates/microneedling-devices-getting-point-benefits-risks-and-safety); AAD on microneedling (https://www.aad.org/public/cosmetic/scars-stretch-marks/microneedling-fade-scars); the Journal of Cosmetic Dermatology 2025 systematic review; each clinic's own page.
+- **Internal links:** /blogs/journal/salmon-dna-for-your-face-what-pdrn-really-does-and-what-it-cant, the Label guide, /pages/pdrn-ingredient-report, product page.
+- **Structured data:** Article + FAQPage + Person. No LocalBusiness, no Service, no clinic ratings.
+- **A second and third metro:** only after the PDRN Index shows which metros lead, and only if each page has its own collected price table. If the only thing that would change is the city name, do not make the page.
+- **Review:** Reality Checker reads every row against its source. A paid read by a licensed professional is optional (estimate $150 to $400).
+
+### Brief H: the PDRN Index data story (publish Tue Jan 5, with the PR follow-up wave)
+
+- **Working title (41 characters):** The PDRN Index: Where America Searches It
+- **H1:** The PDRN Index: US Metro Areas Ranked by Search Interest in PDRN and Microneedling ([month year])
+- **URL (suggested):** /pages/pdrn-index (a page, so it can be updated in place each quarter and keep its links)
+- **Purpose:** a dated, sourced, reusable set of numbers that local and beauty reporters and AI answer engines can cite, with a method anyone can repeat. It is the linkable asset for the Jan 5 to 7 PR wave, alongside the PR Manager's "PDRN label check" page.
+- **Reader:** a beauty or local-news reporter, a clinic owner, and anyone asking an AI assistant "where is PDRN most popular in the US".
+- **No data is in hand.** Nothing below contains a number. The owner exports the files; the article is written from them.
+
+**What Google Trends can and cannot support** (from search summaries of Google's Trends help pages today; confirm on support.google.com/trends before publishing the method):
+
+- Trends values are an index from 0 to 100 of a term's share of all searches in a place and period. They are not search counts. A metro scoring 100 has the highest share, not the most searches.
+- Values from two separate queries are not comparable, because each is scaled to its own peak. Terms must be compared inside one query (up to five terms).
+- Low-volume places show as 0 or are left out. A missing metro means "too little data", not "no interest".
+- Metro areas in US Trends are Nielsen DMAs, which are larger than cities. "San Francisco-Oakland-San Jose" is one metro. Never write "San Francisco" where the data says the metro.
+
+So the story's claim is "share of search interest", worded that way every time. Never "most popular", "most searches" or "most customers".
+
+**Method (write it on the page, in full, so it can be repeated):**
+
+1. Google Trends, United States, past 12 months, Web Search, all categories. Record the exact date range and the export date.
+2. Terms, entered in one comparison: `PDRN`, `salmon DNA facial`, `salmon sperm facial`, `Rejuran`, `microneedling`. Where Trends offers a "Topic" for PDRN or microneedling, export both the topic and the plain search term and say which was used.
+3. In "Interest by subregion", switch to "Metro", tick "Include low search volume regions", and download the CSV. Because microneedling will dwarf the others in a shared query, also export each term alone by metro (five more CSVs) for within-term ranking.
+4. Publish two separate rankings and do not blend them: **(a) PDRN interest**: metros ranked by the PDRN term's own metro index; **(b) Microneedling interest**: metros ranked by the microneedling term's own metro index. A metro appears in a ranking only if it has a non-zero value.
+5. Optional combined view: a metro's rank in (a) plus its rank in (b), lowest sum first, shown only for metros present in both. Label it "combined rank, our calculation" and show both component ranks beside it.
+6. Run the export twice, a few days apart. Trends samples its data, so small differences are normal. Report only metros whose position is stable within about three places across the two runs (my rule, a judgement), and say so.
+7. Put the raw CSVs in Shopify Files and link them from the page.
+
+**Template (fill from the CSVs; every cell is blank until then):**
+
+| Rank | Metro (DMA name exactly as Trends gives it) | PDRN index (0 to 100) | Microneedling index (0 to 100) | Rank for PDRN | Rank for microneedling | Combined rank (our calculation) |
+|---|---|---|---|---|---|---|
+| 1 | [[from CSV]] | [[ ]] | [[ ]] | [[ ]] | [[ ]] | [[ ]] |
+| 2 | [[from CSV]] | [[ ]] | [[ ]] | [[ ]] | [[ ]] | [[ ]] |
+| ... to 25 | | | | | | |
+
+**Article outline:**
+
+1. The 50-word direct answer: [[top three metros by PDRN index]] show the highest share of search interest in PDRN over the 12 months to [[date]], according to Google Trends. This measures interest, not sales or the number of people searching.
+2. What did we measure, and what does the index mean?
+3. Which metros lead for PDRN? (Table and three or four sentences that only describe the table.)
+4. Which lead for microneedling, and is it the same list?
+5. How has national interest in PDRN changed over the past five years? (One Trends line chart, exported and dated; describe the shape, give no growth percentage unless it is computed from the exported values and shown.)
+6. What does this not tell us? (Not volumes; DMAs are not cities; no reason is given for any metro's position, so the article offers none. No sentence beginning "because".)
+7. Method, in full, with the CSV links.
+8. Who made this and why: Glassier Skin sells a PDRN serum; the data is Google's; the ranking arithmetic is ours.
+9. FAQ, four questions: Which US city searches for PDRN the most? (Answer with the metro wording and the caveat.) Is PDRN getting more popular? What is the difference between PDRN and microneedling? How often is this updated?
+
+**Rules for the writing:** describe, do not explain. No quotes from anyone who was not interviewed. No claim about demand for our serum. Cosmetic line unchanged: one sentence saying a PDRN serum is a cosmetic and clinic treatments are different. Update quarterly on the same URL and keep earlier tables on the page, dated.
+
+**For press use:** a 120-word summary, one chart image with the source line "Source: Google Trends, [[date range]], exported [[date]]. Analysis: Glassier Skin", and a one-line local version per top-ten metro ("[[Metro]] ranks [[n]] of [[N]] US metros for search interest in PDRN"). The PR Manager owns the pitch.
+
+**Owner's task:** the export, about 45 to 60 minutes including the second run (estimate), on Fri Dec 18 and again on about Tue Dec 22. $0. A Google account is enough.
+
+**Feeds back into Brief G:** the second and third metro pages are chosen from the top of ranking (a), not guessed.
+
+---
+
+## 8. Sources and verification status
+
+How each was found: through web search on 2026-12-13. I could not open any of these pages directly from this session (aad.org, fda.gov, pubmed and pmc.ncbi.nlm.nih.gov failed to resolve, which means they are outside the session's allowed network domains). What I wrote about each is based on search-result summaries plus general knowledge of these well-known pages. Each link, and the sentence it supports, needs a click-check before publishing.
 
 | Source | Used for | Status |
 |---|---|---|
@@ -445,27 +583,42 @@ How each was found: through web search on 2026-12-13. I could not open any of th
 | Pharmaceutics 2025, mdpi.com/1999-4923/17/9/1136 | High molecular weight and charge restrict skin penetration | Found by search; summary only. Click-check that the paper says this, and where. |
 | Dermatologic Surgery 2005, PubMed 16029679 | 5% niacinamide, 12 weeks | Found by search. Confirm "5%" and "12 weeks" against the abstract. |
 | AAD, five pages (40s and 50s; menopause; selecting products; maximizing products; applying sunscreen) | Sunscreen as foundation; SPF 30+, broad-spectrum, water-resistant, reapply every two hours; moisturizer and sunscreen as the two most effective products; modest results; start with one product | Found by search. All are paraphrases, none are quotes. The "selecting anti-aging products" URL is an older AAD path and may redirect; update to the final URL. |
+| FDA, Microneedling Devices, and the FDA consumer update on microneedling (round two, Brief G only) | No device authorised for over-the-counter sale; cleared uses; unknown risks of combining with other products | Search summary only. Nothing from these is in a publish-ready article yet. Must be opened and read before Brief G is written. |
+| AAD, microneedling page (round two, Brief G only) | At-home products versus professional treatment; risks | Search summary only. Same condition. |
+| Google Trends help pages, support.google.com/trends/answer/4365533 and /4355212 (round two, Brief H only) | Index is 0 to 100 share of searches, not counts; metros; low-volume zeros | Search summary only. Confirm before the method is published. |
+| Claims about Rejuran's and polynucleotides' US regulatory status (round two, Brief G only) | Brief G, outline item 2 | From secondary articles in a search summary, one of them unconfirmed and one apparently misattributed. Not usable until confirmed on fda.gov. |
 
 Statements in the articles that rest on general knowledge and have no link behind them (flag for the Reality Checker): "Sodium DNA" and "Hydrolyzed DNA" as the usual label names for PDRN; "skip-care" as an established Korean trend name; most PDRN serums being sold in 30 mL bottles (supported by the brief's competitor list only).
 
-Figures that are my estimates and marked as such in the text: about 1 g of PDRN per 100 mL; about 1 mL per use; about 10 mg PDRN per use; seven weeks and three months per bottle; three minutes for the routine; eight to twelve weeks to judge; all word counts and character counts; all posting times; all costs below.
+Internal links: all journal URLs in Articles A and B are from the coordinator's confirmed list, except the Label guide's own URL (/blogs/journal/how-to-read-a-pdrn-serum-label), which is a new handle and works only once Article A is published at exactly that handle. Article B links to it, so publish A first or remove that link.
+
+Figures that are my estimates and marked as such in the text: about 1 g of PDRN per 100 mL; about 1 mL per use; about 10 mg PDRN per use; seven weeks and three months per bottle; three minutes for the routine; eight to twelve weeks to judge; all word and character counts; the 50 to 65 hour workload sum; the eight-clinic threshold; all costs below. Per-mL prices are arithmetic on the confirmed prices ($0.80, $0.60, $0.50, $0.475, the last written as "about $0.48").
 
 ---
 
-## 8. What needs the owner's yes, with cost
+## 9. What needs the owner's yes, with cost
 
-All dollar and time figures are estimates. Writing and drafting by Claude has no added cost beyond the existing subscription.
+All dollar and time figures are estimates. Drafting by Claude has no added cost beyond the existing subscription.
 
-1. **Confirm the live price.** The brief says $79.99. A search result on 2026-12-13 showed the home page listing the serum at $62.99, reduced from $99.99. Articles A and D and the "$0.80 per mL" figure depend on this. If the regular price is not genuinely $99.99, a "was $99.99" display is itself a pricing claim the FTC and Canada's Competition Bureau care about. Cost: 5 minutes.
-2. **Confirm four label facts from the box and the supplier:** (a) the exact name PDRN is given in the printed ingredient list; (b) that "1%" means PDRN itself and not a diluted PDRN solution, and whether it is by weight; (c) the species and origin of the PDRN; (d) that "no added fragrance" and "10 peptides" match the printed list. Article A must not be published until (a) and (b) are answered. Cost: 30 minutes, plus an email to the supplier.
-3. **Yes to publishing Article A (Dec 14) and Article B (Dec 16)** once every `[[...]]` placeholder is filled. Cost: $0; about 30 minutes of reading each.
-4. **Yes to the byline** "By the Glassier Skin team (Dave and Nicole Dahl)" with no medical reviewer. Optional alternative: pay a board-certified dermatologist to review both articles and be named as reviewer. Cost: $0 for the byline; an estimated $150 to $400 per article for a paid review, not required.
-5. **Someone with Shopify access fills the internal journal links.** I could not open the site, so the links to the November articles (PDRN how-to, retinol, sunscreen) are placeholders. Cost: 15 minutes.
-6. **Allow these hosts in the session's network settings** so links can be checked by the team from here: myglassierskin.com, www.aad.org, www.fda.gov, pubmed.ncbi.nlm.nih.gov, pmc.ncbi.nlm.nih.gov, www.canada.ca, www.mdpi.com. Otherwise a person clicks each of the 13 outbound links by hand. Cost: $0; 20 minutes by hand.
-7. **Yes to sending the one email on Dec 17.** Owner to confirm the list was collected with consent (CASL applies to a Canadian sender) and that the footer has a postal address and unsubscribe link. Cost: $0 if the current email tool's plan covers the list size; otherwise that tool's fee (unknown).
-8. **Yes to the 12 social posts,** and tell us which accounts exist. Cost: $0; about 10 minutes a day to post, or a scheduler at an estimated $0 to $25 a month.
-9. **Yes to two long videos and six shorts** built from the articles, subject to the Video Optimization Specialist's plan. Cost: AI video credits (Veo/Flow, Higgsfield) are not known to me; estimate $20 to $100 for the fortnight depending on how much is generated versus built in Remotion. Owner to set a cap.
-10. **Yes to replacing the June retinol article** ("Is Your Retinol Destroying Your Skin Barrier?") with Article F and redirecting the old URL. Cost: $0; a small loss of whatever single-digit traffic that page gets.
-11. **Decide on the "7 of 16 serums state no PDRN amount" figure.** It is a strong line for Article A, but it can only be used with a link to the exact roundup that reports it. Cost: 15 minutes for the Reality Checker to find the page; if it cannot be found, the line stays out.
-12. **Confirm the 621 reviews are real, verified on-site reviews.** Neither article mentions reviews, on purpose. They stay unmentioned in all content until this is confirmed. Cost: 10 minutes in Judge.me.
-13. **Confirm what the micro-stamp is** (needle length or none, material). Article B calls it optional and makes no absorption claim. If it pierces skin, the article needs a stronger caution and the Reality Checker should look at how it is described everywhere on the site. Cost: 5 minutes.
+### New in round two
+
+1. **Publish Article B as the in-place rewrite of /blogs/journal/3-step-korean-skincare-routine** (replacing the June text, keeping the URL), and delete the draft `3-step-korean-skincare-routine-simple` afterwards. The alternative, a new URL, would put two pages on the same search. Cost: $0; 30 minutes to read; deleting the draft cannot be undone.
+2. **Publish Article A as a new article at /blogs/journal/how-to-read-a-pdrn-serum-label**, as the written match for Video 3, with /pages/pdrn-ingredient-report keeping "what 1% means". The two overlap; if the SEO Specialist prefers one page, the fallback is to fold Article A's text into the ingredient report and point Video 3 there. Cost: $0.
+3. **Rewrite the June retinol article in place** (changed from my round-one proposal to replace and redirect it), using the existing draft. Cost: $0; about 1 hour.
+4. **Move the one email from Dec 17 to Tue Dec 22**, so both linked articles are live. Cost: $0.
+5. **Accept the workload or choose the cut.** The single calendar adds up to roughly 50 to 65 founder hours in two weeks (my sum of the team's estimates). The cut order is at the end of section 3. Cost: founder time only.
+6. **Yes to the San Francisco Bay Area clinic-treatment page**, on the terms in Brief G: published clinic prices only, at least eight before a range is printed, no clinic recommended, no "alternative to a facial" wording, and no copy-and-swap pages for other cities. Cost: $0 in fees; 3 to 4 hours to collect and screenshot prices; about 1 hour of owner review; optional professional read $150 to $400.
+7. **Yes to the PDRN Index, and do the Google Trends export** on Dec 18 and again about Dec 22. Without the export there is no story. Cost: $0; 45 to 60 minutes.
+8. **Decide the brand's public position on at-home needling, starting with what the micro-stamp is.** Search summaries of FDA's pages say no microneedling device is authorised for over-the-counter sale. If the stamp pierces skin, shipping it free with every order is a question for a cosmetic and device regulatory adviser, not only a wording question, and it would sit badly beside a Bay Area page that tells readers to seek professional guidance first. Until decided, the stamp is not mentioned in the city content and carries no absorption claim anywhere. Cost: 5 minutes to confirm what it is; an adviser's review, if needed, is a paid service I have not priced (rough estimate $300 to $1,000).
+
+### Carried over from round one, with status
+
+9. **Live price: settled** by the coordinator ($79.99, $120.00, $149.99, $189.99; no "was" price to be quoted). No action.
+10. **Internal journal links: settled.** Filled from the confirmed list.
+11. **Confirm from the box and the manufacturer, in writing:** the exact name PDRN has in the printed ingredient list, and that 1% means PDRN itself and not a diluted solution (and whether by weight). **Still open and blocking** Article A, SEO-A, Video 3, three Shorts and the PR wave. Also settle 10 or 11 peptides; until then every piece says "peptides". Cost: one email; 30 minutes.
+12. **Yes to publishing Articles A and B** once the placeholders are filled. Cost: $0; about 30 minutes of reading each.
+13. **Yes to the byline** with no medical reviewer. Optional paid dermatologist review, $150 to $400 per article.
+14. **Outbound links need a click-check** (13 in the two articles), by a person or by allowing www.aad.org, www.fda.gov, pubmed.ncbi.nlm.nih.gov, www.canada.ca and www.mdpi.com in the session's network settings. Cost: $0; 20 minutes by hand.
+15. **Yes to sending the one email,** after confirming list consent (CASL) and a compliant footer. Cost: $0 if the current plan covers the list; otherwise that tool's fee (unknown).
+16. **Yes to the 12 social posts,** and say which accounts exist. Cost: $0; about 10 minutes a day, or a scheduler at $0 to $25 a month.
+17. **Confirm the 621 reviews** are real, verified on-site reviews. No content here mentions them. Cost: 10 minutes in Judge.me.
