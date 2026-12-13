@@ -88,8 +88,10 @@ How to use this table: prompts 1, 2, 5, 7, 10 and 19 are where a small brand can
 ## 2. The brand fact sheet page (publish as a Shopify page)
 
 - Suggested handle: /pages/glassier-skin-facts
-- Suggested title tag (45 characters before any theme suffix): Glassier Skin Facts: Serum, Price, Guarantee
-- Suggested meta description (about 150 characters; SEO Specialist to confirm the length): Plain facts about Glassier Skin Salmon DNA PDRN Serum: who makes it, full ingredient list, 1% PDRN, 100 mL, price per mL, cautions and 90-day guarantee.
+- Title tag (36 characters; the theme adds the brand name, so it is not typed): Brand Facts: Serum, Price, Guarantee
+- Suggested meta description (SEO Specialist to confirm the length): Plain facts about Glassier Skin Salmon DNA PDRN Serum: who makes it, full ingredient list, 100 mL size, price per mL, cautions and 90-day guarantee.
+- Publishing gate (Reality Checker, round three). This page does not go live until: the manufacturer has answered in writing what the PDRN figure refers to and what PDRN is called on the printed list; the ingredient list has been read against the physical bottle; every bracket is filled; the trademark symbol is settled. Planned date Fri Dec 18. If the manufacturer has not answered, the page waits.
+- Lines marked [HOLD ...] are marked blanks for the PDRN amount. "1% PDRN (10,000 ppm)" appears nowhere on the page until the manufacturer's answer is in; then each HOLD is replaced with the confirmed wording. The micro-stamp is not mentioned anywhere on the page until the owner says what it is.
 - Link it from the footer, the about page and the product page. A page nothing links to is hard for any crawler to find.
 - Items in [SQUARE BRACKETS] must be filled in or the line deleted before publishing. Do not publish a bracket.
 - One main heading only.
@@ -104,7 +106,7 @@ Last updated: December 14, 2026. This page is the reference for facts about Glas
 
 ## Glassier Skin in one paragraph
 
-Glassier Skin is a skincare brand that sells one product: Glassier Skin Salmon DNA PDRN Serum, a Korean-made hydrating face serum in a 100 mL (3.3 fl oz) bottle. The packaging states 1% PDRN (10,000 ppm). The formula also contains niacinamide, sodium hyaluronate, glycerin and a blend of peptides that includes copper tripeptide-1, with no added fragrance. One bottle costs $79.99 USD at myglassierskin.com, with free shipping and a 90-day money-back guarantee. The brand was founded by Dave and Nicole Dahl and is run from Canada.
+Glassier Skin is a skincare brand that sells one product: Glassier Skin Salmon DNA PDRN Serum, a Korean-made hydrating face serum in a 100 mL (3.3 fl oz) bottle. [HOLD: ONE SENTENCE STATING THE PDRN AMOUNT, ADDED ONLY AFTER THE MANUFACTURER'S WRITTEN ANSWER.] The formula contains salmon-derived PDRN, niacinamide, sodium hyaluronate, glycerin and 10 peptides including copper tripeptide-1, with no added fragrance. One bottle costs $79.99 USD at myglassierskin.com, with free shipping and a 90-day money-back guarantee. The brand was founded by Dave and Nicole Dahl and is run from Canada.
 
 ## Quick facts
 
@@ -114,13 +116,12 @@ Glassier Skin is a skincare brand that sells one product: Glassier Skin Salmon D
 | Product | Glassier Skin Salmon DNA PDRN Serum |
 | Product type | Cosmetic face serum (leave-on) |
 | Size | 100 mL / 3.3 fl oz |
-| PDRN amount | 1% (10,000 ppm), as stated on the packaging |
-| Other key ingredients | Niacinamide, sodium hyaluronate, glycerin, peptides including copper tripeptide-1 |
+| PDRN amount | [HOLD: FILLED IN AFTER THE MANUFACTURER'S WRITTEN ANSWER] |
+| Other key ingredients | Niacinamide, sodium hyaluronate, glycerin, 10 peptides including copper tripeptide-1 |
 | Added fragrance | None |
 | Made in | South Korea [MANUFACTURER NAME, IF IT CAN BE NAMED] |
 | Price | $79.99 USD for one 100 mL bottle |
 | Price per mL | About $0.80 (one bottle) |
-| Included | A free micro-stamp set with every order |
 | Shipping | Free. Sold to the United States and Canada |
 | Guarantee | 90-day money-back guarantee |
 | Sold at | https://myglassierskin.com |
@@ -138,9 +139,13 @@ Glassier Skin Salmon DNA PDRN Serum is a water-based hydrating serum. PDRN stand
 
 The serum is designed for a three-step routine: cleanse, treat, seal. It is the "treat" step.
 
-## Full ingredient list (INCI), as printed on the bottle
+## Full ingredient list
+
+[OWNER: READ THIS LIST AGAINST THE PHYSICAL BOTTLE BEFORE PUBLISHING AND CORRECT ANY DIFFERENCE. IT WAS TAKEN FROM THE STORE RECORD, NOT FROM THE BOTTLE. ONCE CHECKED, CHANGE THE HEADING TO "Full ingredient list, as printed on the bottle" AND DELETE THIS LINE.]
 
 Water (Aqua), Glycerin, Niacinamide, Sodium Hyaluronate, PDRN, 1,2-Hexanediol, Butylene Glycol, Acetyl Hexapeptide-8, Palmitoyl Pentapeptide-4, Palmitoyl Tripeptide-1, Tripeptide-1, Copper Tripeptide-1, Hexapeptide-9, Nonapeptide-1, Acetyl Tetrapeptide-2, Acetyl Tetrapeptide-5, Oligopeptide-29, Oligopeptide-32, Carbomer, Tromethamine, Disodium EDTA, Ethylhexylglycerin, Caprylyl Glycol.
+
+The label lists eleven peptide names; Tripeptide-1 appears both plain and as Copper Tripeptide-1, which we count once, so we say 10 peptides.
 
 No fragrance or essential oils are added. The list contains no added colorants and no drying alcohol.
 
@@ -151,7 +156,7 @@ What each group does in the formula:
 | Glycerin, Sodium Hyaluronate, Butylene Glycol | Humectants: help skin hold water and feel hydrated |
 | Niacinamide | Skin-conditioning ingredient used for a brighter, more even-looking tone |
 | PDRN (salmon-derived) | Skin-conditioning ingredient |
-| Peptides, including Copper Tripeptide-1 and Acetyl Hexapeptide-8 | Skin-conditioning ingredients used to help skin look smoother |
+| 10 peptides, including Copper Tripeptide-1 and Acetyl Hexapeptide-8 | Skin-conditioning ingredients used to help skin look smoother |
 | Carbomer, Tromethamine | Texture and pH adjustment |
 | 1,2-Hexanediol, Ethylhexylglycerin, Caprylyl Glycol, Disodium EDTA | Keep the formula stable and fresh |
 

@@ -2,7 +2,9 @@
 
 ## Summary
 
-Glassier Skin has one honest story a beauty writer can use: a Korean-made salmon-DNA PDRN serum that prints its concentration (1%, 10,000 ppm) on the pack and comes in a 100 mL bottle, in a category where shoppers often cannot find the amount at all. This part contains a send-ready press release on that angle, a 25-outlet target list, three written pitches, a 15-source link and mention plan for Dec 14 to 27, and a product seeding plan with disclosure wording. Nothing here buys a link, swaps a link or uses a directory or guest-post scheme, and nothing promises coverage. Two cautions shape the timing. First, Dec 14 to 27 is the slowest pitching fortnight of the year (holiday gift guides are closed and many editors are away), so the plan sends a first wave Dec 15 to 17 and makes its single follow-up Jan 5 to 7, when "simplify your routine" stories are being written. Second, no journalist should be sent to the site until three things are settled: the over-strong claims on the home page are fixed, the owner holds written proof of the 1% figure from the manufacturer, and the "621 Reviews" count is confirmed genuine. With 3 orders in the last 90 days, a reporter will ask about that number. Total cash asked for is small: about USD $0 to $149 for an optional wire release (estimate) plus the product and postage for about 30 seeded bottles.
+Glassier Skin has one honest story a beauty writer can use: a Korean-made salmon-DNA PDRN serum that prints its concentration (1%, 10,000 ppm) on the pack and comes in a 100 mL bottle, in a category where shoppers often cannot find the amount at all. This part contains a send-ready press release on that angle, a 25-outlet target list, three written pitches, a 15-source link and mention plan for Dec 14 to 27, and a product seeding plan with disclosure wording. Nothing here buys a link, swaps a link or uses a directory or guest-post scheme, and nothing promises coverage. Two cautions shape the timing. First, Dec 14 to 27 is the slowest pitching fortnight of the year (holiday gift guides are closed and many editors are away), so nothing is pitched, seeded or sent inside the window: there is one press wave on Jan 5 to 7, when "simplify your routine" stories are being written, with one follow-up three to five business days later. Second, no journalist should be sent to the site until three things are settled: the over-strong claims on the home page are fixed, the owner holds written proof of the 1% figure from the manufacturer, and the "621 Reviews" count is confirmed genuine. With 3 orders in the last 90 days, a reporter will ask about that number. Total cash asked for is small: about USD $0 to $149 for an optional wire release (estimate) plus the product and postage for 5 seeded bottles in January.
+
+Round three changes (Reality Checker's fixes, part 07): no pitches, podcast pitches, request scanning or seeding messages in Dec 14 to 27; one wave Jan 5 to 7; seeding cut from 30 bottles to 5, in January; a mailing address and an opt-out line added to pitches A and B and the creator message for Canada's anti-spam law; "over the past two years" and all husband, wife and couple wording removed; "Canadian" as a nationality replaced by "Canada-based"; "10 peptides" restored (owner decision: Tripeptide-1 appears plain and copper-bound and is counted once); the "1% PDRN" figure, the review count and the micro-stamp stay gated; section 4 follows the checker's reconciled schedule. Where older text below disagrees with this paragraph, this paragraph and the checker's schedule win.
 
 Round two changes: prices and peptide wording now match the coordinator's confirmed facts, every pitch points to the fact sheet at /pages/glassier-skin-facts, shared off-site listings are marked as one task with the AI Citation Strategist, and section 6 adds the owner's city direction as a "PDRN Index" data story (method, blank table template, headline options, claim limits, a local pitch and 10 outlets, Bay Area first). The index has no data yet; every number in it is a marked blank until the owner exports from Google Trends.
 
@@ -17,6 +19,11 @@ How far I could check: page fetching was blocked in this session (whowhatwear.co
 - [OWNER TO CONFIRM] the date the serum first went on sale. If it has been on sale for months, keep the headline as written (it announces what the brand discloses, it does not say "launches").
 - [OWNER TO APPROVE WORDING] the founder quote. It is a draft in the founder's voice. It is not a real quote until Nicole or Dave approves it.
 - Site claims fixed first (see "Needs the owner's yes"). The release links to the product page, so the page must match the release.
+- Gate 1 (the checker's name for it): the manufacturer's written answer on whether the 1% is pure PDRN or a PDRN solution, and the printed ingredient name. Until it arrives the release is not sent. If the answer is "a solution", the headline, subhead, lead and every "1% PDRN" are reworded to the exact pack wording first.
+- [OWNER TO CONFIRM] that the founders are based in Canada as the release says. The release no longer calls them "Canadians", "a couple" or husband and wife, because the brief says only "Founders Dave and Nicole Dahl". Add any of those back only if the owner confirms it is true and wants it printed.
+- No registered-trademark symbol on the brand name anywhere in the release or pitches unless the owner supplies a registration number.
+- The second sentence of paragraph 2 ("Shoppers comparing PDRN serums can find...") is held until the label check page is live on Jan 4, and is then supported by that page. If the label check does not show it, cut the sentence.
+- A contact email on the store's own domain, and a mailing address, before any email is sent.
 
 ---
 
@@ -24,15 +31,15 @@ FOR IMMEDIATE RELEASE
 
 **Glassier Skin Prints Its PDRN Percentage on the Bottle**
 
-*Canadian-founded brand's Korean-made salmon DNA serum states 1% PDRN (10,000 ppm) on the pack and comes in a 100 mL size*
+*Canada-based brand's Korean-made salmon DNA serum states 1% PDRN (10,000 ppm) on the pack and comes in a 100 mL size*
 
-[CITY, PROVINCE], [Month Day, Year] — Glassier Skin, a skincare brand founded by Canadians Dave and Nicole Dahl, sells a Korean-made salmon DNA PDRN serum that states its concentration on the packaging: 1% PDRN, or 10,000 parts per million. The 100 mL serum is available now in the United States and Canada at myglassierskin.com for USD $79.99.
+[CITY, PROVINCE], [Month Day, Year] — Glassier Skin, a Canada-based skincare brand founded by Dave and Nicole Dahl, sells a Korean-made salmon DNA PDRN serum that states its concentration on the packaging: 1% PDRN, or 10,000 parts per million. The 100 mL serum is available now in the United States and Canada at myglassierskin.com for USD $79.99.
 
-PDRN (polydeoxyribonucleotide), an ingredient derived from salmon DNA, moved from Korean skincare into North American stores over the past two years. Shoppers comparing PDRN serums often find the ingredient named on the front of the pack with no amount given. Glassier Skin's position is simple: if an ingredient is the reason to buy a product, the label should say how much is in it.
+PDRN (polydeoxyribonucleotide) is an ingredient derived from salmon DNA that is used in Korean skincare. [HELD UNTIL THE JAN 4 LABEL CHECK IS LIVE, THEN LINK TO IT: Shoppers comparing PDRN serums can find the ingredient named on the front of the pack with no amount given.] Glassier Skin's position is simple: if an ingredient is the reason to buy a product, the label should say how much is in it.
 
 "[OWNER TO APPROVE WORDING] When we started reading PDRN labels, the thing we kept looking for was a number, and often there wasn't one. So we put ours on the bottle. One percent, written where you can see it. We would rather a customer compare us on facts and decide for herself," said Nicole Dahl, co-founder of Glassier Skin.
 
-The Glassier Skin Salmon DNA PDRN Serum is made in South Korea. Alongside 1% PDRN it contains niacinamide, sodium hyaluronate and peptides, including copper tripeptide-1, and it has no added fragrance. It is a cosmetic serum formulated to hydrate the skin and leave it looking smooth and dewy, the finish often called "glass skin". The full ingredient list is printed on the pack and published on the product page.
+The Glassier Skin Salmon DNA PDRN Serum is made in South Korea. Alongside 1% PDRN it contains niacinamide, sodium hyaluronate and 10 peptides, including copper tripeptide-1, and it has no added fragrance. It is a cosmetic serum formulated to hydrate the skin and leave it looking smooth and dewy, the finish often called "glass skin". The full ingredient list is printed on the pack and published on the product page.
 
 The brand built the product for people who want fewer steps. Its suggested routine has three: cleanse, treat, seal. The serum is sold in a 100 mL bottle; many facial serums are sold in 30 mL bottles. At $79.99, the price works out to about $0.80 per mL.
 
@@ -42,7 +49,7 @@ Product facts
 - Name: Glassier Skin Salmon DNA PDRN Serum
 - Size: 100 mL
 - PDRN: 1% (10,000 ppm), stated on the packaging
-- Also contains: niacinamide, sodium hyaluronate, peptides including copper tripeptide-1
+- Also contains: niacinamide, sodium hyaluronate, 10 peptides including copper tripeptide-1
 - No added fragrance
 - Made in: South Korea
 - Price: USD $79.99 for one bottle; $120.00 for two, $149.99 for three, $189.99 for four; free shipping to the US and Canada; 90-day money-back guarantee
@@ -62,7 +69,7 @@ Product samples, high-resolution images and the full ingredient list are availab
 
 **Round two alignment (2026-12-13)**
 - Prices match the coordinator's confirmed live prices: $79.99, $120.00, $149.99, $189.99. The store's "compare at" prices are unconfirmed as real past prices, so no "was" price and no percent-off appears in the release, the pitches or the seeding notes. Keep it that way.
-- The peptide count is removed everywhere (the pack says 10, the store's ingredient list names 11). Use "peptides, including copper tripeptide-1" until the owner settles it.
+- Peptides (updated in round three): the owner has settled it as "10 peptides". The ingredient list shows eleven peptide names because Tripeptide-1 appears both plain and as Copper Tripeptide-1, and it is counted once. The release and pitches say "10 peptides, including copper tripeptide-1". If a reporter counts eleven, give that one-line explanation.
 - What "1% PDRN (10,000 ppm)" refers to (pure PDRN, or a PDRN solution) and its printed ingredient-list name are still unsettled. The release says only that the pack states 1%. If the owner's answer is "1% of a PDRN solution", change every "1% PDRN" in the release and pitches to the exact pack wording before sending. The headline still stands, because it is about printing the number.
 - The fact sheet page the AI Citation Strategist wrote (/pages/glassier-skin-facts) is the single source every pitch points to. It must be live, and must match the release line for line, before the first email goes out.
 
@@ -89,7 +96,7 @@ Distribution options (all prices are estimates from third-party 2026 listings; I
 | PR Newswire or Business Wire | about $350 to $800 and up per release, plus an annual membership of about $195 to $249 at PR Newswire (sources disagree); word-count and image fees extra | Newsroom feeds, larger reach | Not justified for this brand now |
 | Cision Canada (newswire.ca) | Quote only, not verified | Canadian newsroom feeds | Skip; pitch Canadian editors directly |
 
-Timing: if a wire is used, send Tuesday Jan 5 or Wednesday Jan 6, 2027, not in the Dec 21 to Jan 1 dead zone. The direct emails can start Dec 15.
+Timing: nothing is sent in the Dec 14 to 27 window. The direct emails go in one wave on Tuesday Jan 5 to Thursday Jan 7, 2027, once the fact sheet and the label check page are live. A paid wire is on the checker's cut list; if the owner still wants one, it goes the same week and not before.
 
 ---
 
@@ -125,11 +132,11 @@ Not a target: evenskyn.com/blogs ranks for these searches but is a competing bra
 
 | # | Outlet and writer | Why they fit | Angle | Public contact route | Check |
 |---|---|---|---|---|---|
-| 13 | Breaking Beauty Podcast, Carlene Higgins and Jill Dunn | Two former Canadian beauty editors; ran K-beauty episodes in 2026 | Canadian founders, Korean-made serum; sample for their "product of the week" style segments | Contact form on breakingbeautypodcast.com | Seen in search (2026 K-beauty episodes) |
+| 13 | Breaking Beauty Podcast, Carlene Higgins and Jill Dunn | Two former Canadian beauty editors; ran K-beauty episodes in 2026 | Canada-based founders, Korean-made serum; sample for their "product of the week" style segments | Contact form on breakingbeautypodcast.com | Seen in search (2026 K-beauty episodes) |
 | 14 | The Korean Beauty Show, Lauren Lee | K-beauty only; 2026 episodes on K-beauty marketing habits that should end | Guest or mention: "print the percentage" as a marketing habit that should start | Contact on the show's site | Seen in search |
 | 15 | Gloss Angeles, Kirbie Johnson and Sara Tan | Beauty-news podcast with strong K-beauty and Asian-American audience | Sample plus the disclosure angle | Contact on glossangelespod.com | From knowledge |
 | 16 | Fifty Shades of Snail, Jude Chao | Long-running Asian skincare writer whose readers are adult enthusiasts, many over 35 | Sample offer, no ask; ingredient list supplied | Contact page on the blog | From knowledge; confirm still publishing |
-| 17 | The Skincare Edit, Michelle Villett | Canadian beauty editor's independent site; ingredient-first reviews | Canadian-founded brand, full ingredient list, fragrance-free | Contact page on theskincareedit.com | From knowledge |
+| 17 | The Skincare Edit, Michelle Villett | Canadian beauty editor's independent site; ingredient-first reviews | Canada-based brand, full ingredient list, no added fragrance | Contact page on theskincareedit.com | From knowledge |
 
 ### Asian-American and Asian-Canadian lifestyle media
 
@@ -146,10 +153,10 @@ Honesty note for 18 to 21: the founders' own background is not in the brief. Do 
 
 | # | Outlet and writer | Why they fit | Angle | Public contact route | Check |
 |---|---|---|---|---|---|
-| 22 | The Kit (Toronto Star). Beauty editor: confirm on the masthead | Canada's main beauty and style title | Canadian founders, Korean-made PDRN serum, ships free in Canada | Masthead or contact page on thekit.ca | From knowledge |
+| 22 | The Kit (Toronto Star). Beauty editor: confirm on the masthead | Canada's main beauty and style title | Canada-based founders, Korean-made PDRN serum, ships free in Canada | Masthead or contact page on thekit.ca | From knowledge |
 | 23 | FASHION Magazine (Canada). Beauty editor: confirm on the masthead | National; runs ingredient explainers and new-product pages | Product for consideration; January "simplify your routine" pieces | Masthead on fashionmagazine.com | From knowledge |
 | 24 | Elle Canada. Beauty editor: confirm on the masthead | National; English and French editions | Same, with the 100 mL size as the detail | Masthead on ellecanada.com | From knowledge |
-| 25 | Chatelaine. Style or beauty editor: confirm on the masthead | Readers are Canadian women 35 and over, the brief's core buyer | Founder story: a couple who cut a long routine to one bottle | Masthead on chatelaine.com | From knowledge |
+| 25 | Chatelaine. Style or beauty editor: confirm on the masthead | Readers are Canadian women 35 and over, the brief's core buyer | Founder story: two founders who built one product around three steps. Any detail about their relationship or their own routine goes in only if the owner confirms it is true | Masthead on chatelaine.com | From knowledge |
 
 One Canadian point to raise only if asked: Canadian editors will want to know the product can legally be sold in Canada. See "Needs the owner's yes", item 5.
 
@@ -157,7 +164,9 @@ One Canadian point to raise only if asked: Canadian editors will want to know th
 
 ## 3. Three pitch emails
 
-Rules that apply to all three: send from a founder's real address, one journalist per email, no attachment on first contact, Tuesday to Thursday, one follow-up three to five business days later (for the Dec 15 to 17 sends, follow up Jan 5 to 7), then stop. Fill the first paragraph by hand every time. A sample is a gift with no condition attached.
+Rules that apply to all three: nothing is sent before Jan 5. Send from a founder's address on the store's own domain (not the free webmail address the store account uses now), one journalist per email, no attachment on first contact, Tuesday to Thursday, one follow-up three to five business days later, then stop. Fill the first paragraph by hand every time. A sample is a gift with no condition attached.
+
+Anti-spam (Canada's CASL, and CAN-SPAM in the US): pitches A and B and the creator message are commercial messages sent from Canada. Each carries the sender's name, a mailing address and a plain opt-out line, as written below. Email only an address the person publishes for work or for pitches. Do not send direct messages on social platforms to Canadian creators or writers; use a published work email or their contact form. Anyone who replies "no thanks" goes on a do-not-contact list the same day. This is the Reality Checker's reading of the law and mine; confirm with counsel or against the regulators' own guidance before the first send. Pitch C answers a journalist's own request and is unchanged.
 
 ### Pitch A: roundup inclusion with a sample offer
 
@@ -167,11 +176,11 @@ Hi [First name],
 
 I read your [exact article title] and noticed [one specific thing: for example, that you list the ppm for each pick / that you flagged which ones are plant-derived]. That detail is the reason I'm writing.
 
-I'm Nicole, co-founder of Glassier Skin. We make one product, a Korean-made salmon DNA PDRN serum, and we print the concentration on the pack: 1% PDRN, 10,000 ppm. It also comes in a 100 mL bottle, where most of the serums in your list are 30 mL.
+I'm Nicole, co-founder of Glassier Skin. We make one product, a Korean-made salmon DNA PDRN serum, and we print the concentration on the pack: 1% PDRN, 10,000 ppm. It also comes in a 100 mL bottle. [FILL BY HAND ONLY AFTER READING THEIR ARTICLE, AND ONLY IF TRUE OF IT: one sentence comparing that size with the sizes in their list. Otherwise leave this out.]
 
 The short facts, in case you update the piece:
 - 1% PDRN (10,000 ppm), stated on the packaging
-- Niacinamide, sodium hyaluronate, peptides including copper tripeptide-1
+- Niacinamide, sodium hyaluronate, 10 peptides including copper tripeptide-1
 - No added fragrance
 - 100 mL, USD $79.99 (about $0.80 per mL), free shipping in the US and Canada
 - Made in South Korea
@@ -184,10 +193,12 @@ Thank you for your time,
 Nicole Dahl
 Co-founder, Glassier Skin
 [phone] | myglassierskin.com
+[MAILING ADDRESS]
+Reply "no thanks" and I won't write again.
 
 ### Pitch B: founder story
 
-Subject: Canadian couple, one Korean-made serum, one number
+Subject: Two founders, one Korean-made serum, one number
 
 Hi [First name],
 

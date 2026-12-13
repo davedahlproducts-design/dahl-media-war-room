@@ -20,7 +20,7 @@ This part sets up a Glassier Skin YouTube channel and gives it six search-led lo
 
 ### Channel description (paste as written)
 
-> Glassier Skin is a small Korean-skincare brand run by founders Dave and Nicole Dahl. We make one product, a Korean-made Salmon DNA PDRN serum with 1% PDRN (10,000 ppm) stated on the packaging, and we use this channel to explain PDRN in plain language.
+> Glassier Skin is a small Korean-skincare brand run by founders Dave and Nicole Dahl. We make one product, a Korean-made Salmon DNA PDRN serum in a 100 mL bottle, and we use this channel to explain PDRN in plain language.
 >
 > What you will find here: what PDRN is and what a serum can and cannot do, how to read a PDRN label (percent vs ppm), how to use a PDRN serum, how it compares with niacinamide, and a simple 3-step routine (cleanse, treat, seal) for skin after 40.
 >
@@ -30,6 +30,8 @@ This part sets up a Glassier Skin YouTube channel and gives it six search-led lo
 >
 > Shop and read the Journal: https://myglassierskin.com
 > Questions: use the contact page on our site.
+
+Held out on the Reality Checker's fix 2: the clause "with 1% PDRN (10,000 ppm) stated on the packaging". Add it back after "PDRN serum" only when the manufacturer has answered in writing what the 1% refers to (gate 1), and word it to match that answer.
 
 ### Links (channel profile links, in this order)
 
@@ -117,15 +119,19 @@ The serum: https://myglassierskin.com/products/glassier-skin-serum-korean-glass-
 
 | Video | Matching article | Article status and date | Video date |
 |---|---|---|---|
-| 1. What is PDRN | `https://myglassierskin.com/blogs/journal/what-is-salmon-dna-pdrn` | Live (June article). The SEO Specialist is rewriting it in place to remove repair language; the rewrite must be published before this video links to it. If it is not ready by Dec 15, link `https://myglassierskin.com/blogs/journal/salmon-dna-for-your-face-what-pdrn-really-does-and-what-it-cant` instead | Dec 15 |
-| 2. How to use | `https://myglassierskin.com/blogs/journal/how-to-use-pdrn-serum-and-what-to-pair-it-with` | Live | Dec 19 |
-| 3. 1% / label | `https://myglassierskin.com/blogs/journal/pdrn-serum-concentration-which-brands-disclose` (SEO article A), with a second link to `https://myglassierskin.com/pages/pdrn-ingredient-report`, which owns "what 1% / 10,000 ppm means" | New, Dec 15. The Content Creator's Article A (how to read a label) covers the same ground; whichever of the two the team publishes at this slug is the embed target | Dec 17 |
-| 4. vs niacinamide | `https://myglassierskin.com/blogs/journal/pdrn-vs-niacinamide-use-together` | Live | Dec 21 |
-| 5. Routine after 40 | `https://myglassierskin.com/blogs/journal/pdrn-serum-after-40` (SEO article D), with a second link to `https://myglassierskin.com/blogs/journal/3-step-korean-skincare-routine` | New, Dec 21. The 3-step article is a June article being rewritten in place | Dec 23 (or Dec 30 if Video 7 takes its slot; see section 4) |
-| 6. Mistakes | `https://myglassierskin.com/blogs/journal/pdrn-serum-faq` (SEO article F) | New, Dec 26 | Dec 27 |
-| 7. Clinic treatment vs serum (new) | The San Francisco Bay Area clinic-treatment page when it exists (URL not yet set by the team); until then `https://myglassierskin.com/blogs/journal/salmon-dna-for-your-face-what-pdrn-really-does-and-what-it-cant` | Live (fallback) | Dec 23 (see section 4) |
+| 1. What is PDRN | `https://myglassierskin.com/blogs/journal/salmon-dna-for-your-face-what-pdrn-really-does-and-what-it-cant` | Live. (The June article `what-is-salmon-dna-pdrn` is being unpublished and redirected here, so it is no longer the target.) | Sat Dec 19 |
+| 2. How to use | `https://myglassierskin.com/blogs/journal/how-to-use-pdrn-serum-and-what-to-pair-it-with` | Live | Wed Dec 23 if gate 1 is still open; otherwise January |
+| 3. 1% / label | `https://myglassierskin.com/blogs/journal/how-to-read-a-pdrn-serum-label` (the Content Creator's label guide), with a second link to `https://myglassierskin.com/pages/pdrn-ingredient-report` | New, Tue Dec 22, only if gate 1 is cleared | Wed Dec 23 if gate 1 is cleared; otherwise January, after the label guide is live |
+| 4. vs niacinamide | `https://myglassierskin.com/blogs/journal/pdrn-vs-niacinamide-use-together` | Live | January |
+| 5. Routine after 40 | `https://myglassierskin.com/blogs/journal/korean-skincare-routine-after-40` (Article B), with a second link to `https://myglassierskin.com/blogs/journal/3-step-korean-skincare-routine`. There is no `/blogs/journal/pdrn-serum-after-40` | New, Thu Dec 17 | January |
+| 6. Mistakes | `https://myglassierskin.com/blogs/journal/pdrn-serum-faq` (SEO article F) | Not live until Jan 11 | January, on or after Jan 11. If filmed earlier, link the how-to article until then |
+| 7. Clinic treatment vs serum | `https://myglassierskin.com/pages/pdrn-treatments-san-francisco-bay-area` when it exists; until then `https://myglassierskin.com/blogs/journal/salmon-dna-for-your-face-what-pdrn-really-does-and-what-it-cant` | Bay Area page: January, when its research is complete | January, last, only after the stamp question is closed |
 
-- **Prices and wording, confirmed in round two.** One bottle $79.99 ($0.80 per mL), two $120.00 ($0.60), three $149.99 ($0.50), four $189.99 ($0.475). Never quote a "was" price or a percent-off. Say "peptides" with no number (the store lists 11, the packaging says 10; unsettled). No script in this part uses a peptide count.
+Rule for every description: link only to URLs that are live on upload day. "Gate 1" means the manufacturer's written answer on what the 1% refers to and the printed ingredient name.
+
+- **Prices and wording.** One bottle $79.99 ($0.80 per mL), two $120.00 ($0.60), three $149.99 ($0.50), four $189.99 ($0.475). Never quote a "was" price or a percent-off. Say "10 peptides" (owner decision: the list shows eleven peptide names because Tripeptide-1 appears both plain and copper-bound, and it is counted once).
+- **Amount per use:** 5 to 10 drops, as the store record states. If the printed label directions differ, the label wins.
+- **Founders:** scripts say "co-founder" only. No husband or wife wording unless the owner confirms it and wants it said.
 
 - **Two facts the owner must confirm before filming** (they appear as `[CONFIRM]` in the scripts):
   1. How PDRN is named on Glassier's own ingredient list (commonly "Sodium DNA"; some brands use "Hydrolyzed DNA" or "DNA").
@@ -144,7 +150,7 @@ The serum: https://myglassierskin.com/products/glassier-skin-serum-korean-glass-
 - **Presenter:** Nicole
 - **Thumbnail concept:** Nicole, shoulders up, holding the bottle beside her face, raised-eyebrow "really?" expression. Left third: a simple salmon-pink DNA helix graphic. Text, 2 words, bold white on deep teal: **SALMON DNA?** Bottle label legible. No skin retouching.
 - **Hook (first 15 seconds, word for word):**
-  > "PDRN is DNA from salmon, and it's in half the Korean serums launching right now. Here's the part most brands skip: almost all the research is on injections, not on serums. We make a PDRN serum, and I'm going to tell you what it can honestly do, and what it can't."
+  > "PDRN is DNA from salmon, and it's showing up in a lot of Korean serums. Here's the part most brands skip: almost all the research is on injections, not on serums. We make a PDRN serum, and I'm going to tell you what it can honestly do, and what it can't."
   On-screen text: "PDRN = salmon DNA fragments" then "Research: mostly injections" then "What a serum can and can't do".
 
 - **Beat-by-beat outline**
@@ -152,11 +158,11 @@ The serum: https://myglassierskin.com/products/glassier-skin-serum-korean-glass-
 | Time | Beat | What is said (outline) | On-screen text / visual |
 |---|---|---|---|
 | 0:00 | Hook | As above | As above; fast cuts, bottle close-up |
-| 0:15 | Who is talking | "I'm Nicole, I co-founded Glassier Skin with my husband Dave. We sell a PDRN serum, so weigh what I say accordingly. I'll show you where the evidence stops." | Lower third: "Nicole Dahl, co-founder, Glassier Skin" / "We make a PDRN serum" |
+| 0:15 | Who is talking | "I'm Nicole, I co-founded Glassier Skin with Dave. We sell a PDRN serum, so weigh what I say accordingly. I'll show you where the evidence stops." | Lower third: "Nicole Dahl, co-founder, Glassier Skin" / "We make a PDRN serum" |
 | 0:35 | What PDRN is | PDRN stands for polydeoxyribonucleotide: purified fragments of DNA, traditionally from salmon. On an ingredient list it usually appears as Sodium DNA. | Word broken into syllables; "On the label: Sodium DNA" |
 | 1:20 | Where it came from | It became known through clinic treatments in Korea and Europe where it is injected by professionals. That is a medical procedure, a different thing from a serum. | Split card: "Clinic: injected" vs "Home: applied on top" |
 | 2:10 | The honest gap | PDRN is a large molecule. Intact skin is built to keep large molecules out. Published reviews note that results from injections or from in-clinic microneedling should not be assumed for a serum on intact skin, and that data on topical use is limited. | "Big molecule. Skin is a barrier." / "Topical evidence: limited" |
-| 3:10 | So what does a serum do | What a PDRN serum does on the surface is cosmetic: it is a humectant-rich, hydrating formula. Well-made ones leave skin feeling comfortable and looking dewy and smoother. Much of that comes from the whole formula (in ours: sodium hyaluronate, niacinamide, peptides), not from one hero ingredient. | "Hydrates" "Looks dewy" "Feels smoother" as ticks; "Will not: act like an injection" as a cross |
+| 3:10 | So what does a serum do | What a PDRN serum does on the surface is cosmetic: it is a humectant-rich, hydrating formula. Well-made ones leave skin feeling comfortable and looking dewy and smoother. Much of that comes from the whole formula (in ours: sodium hyaluronate, niacinamide, 10 peptides), not from one hero ingredient. | "Hydrates" "Looks dewy" "Feels smoother" as ticks; "Will not: act like an injection" as a cross |
 | 4:10 | Who it suits | People who like a light, hydrating, fragrance-free step and a short routine. Who should pause: anyone with a fish allergy or a skin condition should check with a doctor; everyone should patch test. | "Patch test first" / "Fish allergy? Ask your doctor" |
 | 4:50 | How to judge one | Three checks: is the PDRN amount stated, how big is the bottle, what else is in the formula. | "1. Amount stated? 2. Bottle size? 3. Rest of formula?" |
 | 5:30 | Payoff | One-sentence definition to remember: "PDRN in a serum is a hydrating cosmetic ingredient with a clinic reputation. Buy it for how it makes your skin look and feel, not for what injections do." | Sentence on screen in full |
@@ -169,7 +175,7 @@ What is PDRN? PDRN (polydeoxyribonucleotide) is purified DNA fragments, traditio
 
 Glassier Skin makes and sells the PDRN serum shown in this video.
 
-Read the full written guide: https://myglassierskin.com/blogs/journal/what-is-salmon-dna-pdrn?utm_source=youtube&utm_medium=video&utm_campaign=what-is-pdrn
+Read the full written guide: https://myglassierskin.com/blogs/journal/salmon-dna-for-your-face-what-pdrn-really-does-and-what-it-cant?utm_source=youtube&utm_medium=video&utm_campaign=what-is-pdrn
 
 Chapters
 00:00 PDRN in 15 seconds
@@ -214,9 +220,9 @@ How to use a PDRN serum: [VIDEO 2 LINK]
 |---|---|---|---|
 | 0:00 | Hook | As above (answer first) | As above |
 | 0:15 | Bias line | "I'm Nicole from Glassier Skin. We make the serum I'm using, and this order works for any PDRN serum." | Lower third + "Works for any PDRN serum" |
-| 0:30 | Before you start | Patch test: a small amount on the inner arm or behind the ear for 24 hours. Fish allergy or a skin condition: ask a doctor first. | "Patch test: 24 hours" |
+| 0:30 | Before you start | Patch test: a small amount on the inner arm or behind the ear, for as long as the label directions say (owner to read the label; no duration is said until then). Fish allergy or a skin condition: ask a doctor first. | "Patch test first" |
 | 1:00 | Step 1 Cleanse | Gentle cleanser, lukewarm water, pat until skin is damp, not dripping. | "STEP 1: CLEANSE" / "Leave skin damp" |
-| 1:40 | Step 2 Treat | One to two pumps or about half a dropper for face and neck (adjust to your product's directions). Press in with palms, do not rub hard. Wait about 30 to 60 seconds. | "STEP 2: TREAT" / "Press, don't rub" / real-time demo |
+| 1:40 | Step 2 Treat | 5 to 10 drops for face and neck (for any other brand, follow its own directions). Press in with palms, do not rub hard. Wait about 30 to 60 seconds. | "STEP 2: TREAT" / "Press, don't rub" / real-time demo |
 | 2:40 | Step 3 Seal | Moisturizer on top to hold the hydration in. Morning: sunscreen as the last step, every day. | "STEP 3: SEAL" / "AM: sunscreen last" |
 | 3:20 | Layering chart | Thinnest to thickest. Vitamin C in the morning goes before PDRN serum. Retinol at night: PDRN serum first, then retinol, then moisturizer; or alternate nights if your skin is easily irritated. Exfoliating acids: not on the same night you are starting something new. | Remotion chart: AM column, PM column |
 | 4:30 | How often, how long | Twice daily is typical. Hydration and a dewy look are noticeable quickly because that is what humectants do. Give any new routine several weeks before judging how your skin looks overall, and take a no-filter photo on day one in the same light. | "Day 1 photo. Same light. No filter." |
@@ -236,7 +242,7 @@ Written step-by-step guide: https://myglassierskin.com/blogs/journal/how-to-use-
 Chapters
 00:00 The short answer
 00:30 Patch test first
-01:00 Step 1: Cleanse
+01:00 Step 1: Cleanse (use 5 to 10 drops in step 2)
 01:40 Step 2: Treat (how much PDRN serum to use)
 02:40 Step 3: Seal (and sunscreen)
 03:20 Layering with vitamin C, retinol and acids
@@ -259,6 +265,8 @@ What is PDRN: [VIDEO 1 LINK]
 
 ### Video 3: 1% PDRN and how to read a label (FULL SCRIPT in section 2a)
 
+**Gated on gate 1.** Nothing in this video, its title, its description (including "Ours states 1% PDRN (10,000 ppm) on the packaging") or its pinned comment is filmed or published until the manufacturer has answered in writing. If the answer is "a solution", the title, description and script are reworded first.
+
 - **Target search:** "PDRN ppm" / "PDRN percentage" / "1% PDRN" / "how much PDRN in serum" / "10000 ppm PDRN"
 - **Title (50 chars):** 1% PDRN? How to Read a PDRN Serum Label (ppm vs %)
 - **Alternates:**
@@ -275,8 +283,8 @@ How much PDRN is actually in a PDRN serum? This video shows how to read a PDRN s
 
 Glassier Skin makes and sells the PDRN serum shown in this video. Ours states 1% PDRN (10,000 ppm) on the packaging and comes in a 100 mL bottle.
 
-Which PDRN serums state their concentration (written guide): https://myglassierskin.com/blogs/journal/pdrn-serum-concentration-which-brands-disclose?utm_source=youtube&utm_medium=video&utm_campaign=pdrn-label
-What 1% PDRN (10,000 ppm) means: https://myglassierskin.com/pages/pdrn-ingredient-report?utm_source=youtube&utm_medium=video&utm_campaign=pdrn-label
+How to read a PDRN serum label (written guide): https://myglassierskin.com/blogs/journal/how-to-read-a-pdrn-serum-label?utm_source=youtube&utm_medium=video&utm_campaign=pdrn-label
+PDRN ingredient report: https://myglassierskin.com/pages/pdrn-ingredient-report?utm_source=youtube&utm_medium=video&utm_campaign=pdrn-label
 
 Chapters
 00:00 Why the number is hard to find
