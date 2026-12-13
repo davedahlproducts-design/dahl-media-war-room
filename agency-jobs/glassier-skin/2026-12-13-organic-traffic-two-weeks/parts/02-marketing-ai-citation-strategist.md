@@ -6,6 +6,19 @@ Prepared 2026-12-13 for the plan window Dec 14 to Dec 27, 2026.
 
 Glassier Skin is currently invisible to AI answer engines: the brief records no web result for the brand, 5 search sessions in 30 days, and the model writing this had no knowledge of the brand before reading the brief. This part gives the owner the pieces that make the brand findable and quotable as an entity: 20 buyer prompts mapped to the page that should answer each, a full brand fact sheet page ready to publish, 10 answer blocks of 49 to 59 words with FAQPage JSON-LD, Organization, Brand and WebSite markup for the home page, a source-by-source off-site plan, an honest note on /llms.txt, and a 30 to 40 minute weekly citation test. Realistic expectation for two weeks: engines that search the live web (Perplexity, ChatGPT with search, Gemini, Google AI Overviews) can start answering brand-name prompts correctly once the pages are indexed; unbranded "best PDRN serum" prompts are won mostly through third-party roundups, Reddit and YouTube and will take longer, and nothing here can be promised. Three things were found that the owner must settle before publishing, because AI engines repeat inconsistencies: the store's ingredient list names 11 peptides while the packaging claim is 10; the brand name is one letter away from Glossier and will be auto-corrected by people and machines; and the per-mL price of a single bottle (about $0.80) is level with Medicube, not below it, so the honest value angle is bottle size, a stated concentration and the bundle price, not "cheapest".
 
+## Round three: what changed after the Reality Checker's review
+
+Where the summary above and this list differ, this list is current.
+
+- "1% PDRN (10,000 ppm)" is held out of the fact sheet, answer block Q1, the home page markup and the lines given to PR and video, behind marked blanks, until the manufacturer answers in writing. The fact sheet does not go live before that.
+- Every micro-stamp mention is removed from publishable copy.
+- The competitor price table, answer block Q6 (per-mL comparison) and Q7 (bottle life) are withdrawn. Eight answer blocks remain. Brand comparisons live on one page, the label check, planned Jan 4.
+- Q2 is replaced with the Content Creator's own FAQ answer so the site says one thing.
+- The claim is "10 peptides" everywhere, with one explanatory line on the fact sheet.
+- Amount per use is "5 to 10 drops" everywhere.
+- No FAQPage markup on the product page; Q9 lives on one page.
+- The schedule, the PDRN Index method and the Bay Area page follow the checker's reconciled plan.
+
 ## How this was researched, and its limits
 
 - myglassierskin.com could not be opened from this work session (the host is outside the session's allowed network). The live pages, the theme's existing structured data and the content of /llms.txt were not seen. To check them, the site has to be allowed in the session's network settings.
@@ -538,24 +551,26 @@ What Trends data is, stated on the page so nobody over-reads it: Google Trends d
 
 Method template (publish this on the page, filled in):
 
+This is the reconciled method (the Content Creator's, adopted by the Reality Checker): two terms, two pulls, two rankings, no blended score.
+
 - Source: Google Trends, United States, by metro, web search.
 - Period: [START DATE] to [END DATE] (suggest the latest full 12 months).
-- Terms, each exported separately: [PDRN], [salmon DNA facial], [Rejuran], [microneedling]. State for each whether a "search term" or a Trends "topic" was used.
-- Exported on: [DATE], by [NAME]. The raw export files are published with the page.
-- Score: for each metro, the [average of its scores across the terms]. Metros missing a score for any term are [left out / scored 0], stated plainly.
-- Limits: relative interest only; sampled data; small metros missing; search interest is not the same as buying or as treatment numbers; a single term such as "microneedling" may dominate the score.
+- Terms: [PDRN] and [microneedling], each exported alone. State for each whether a "search term" or a Trends "topic" was used. Export [Rejuran] and [salmon DNA facial] as well, but report them only if Trends returns metro data for them.
+- Two pulls of each export on different days (planned Dec 18 and Dec 22): [DATE 1] and [DATE 2], by [NAME]. Publish only if the two pulls agree closely; say how any difference was handled. The raw export files are published with the page.
+- Two separate rankings, one per term. No average and no combined "Index score".
+- Limits: relative interest only; sampled data; small metros missing; search interest is not the same as buying or as treatment numbers.
 
 Page structure, in this order:
 
-1. Title: "The Glassier Skin PDRN Index [YEAR]: US metro areas ranked by search interest in PDRN and microneedling". The brand name in the title is what ties a quoted figure back to the brand.
+1. Title tag as typed: "PDRN Index: US Metros by Search Interest" (the SEO Specialist's title; the theme adds the brand name). In the page's first sentence, in the "How to cite this" line and in the Dataset markup name, write "Glassier Skin PDRN Index", because those are the places a quoted figure is tied back to the brand and the theme adds nothing there.
 2. One headline sentence that stands alone when lifted: "[METRO] had the highest relative search interest in PDRN of any US metro area between [START] and [END], according to Google Trends data analysed by Glassier Skin."
 3. Three to five key findings as single sentences, each with the metro, the score, the period and the source in the same sentence. A sentence that needs the one before it to make sense will not be quoted correctly.
-4. The full ranked table as real HTML text, not an image: Rank, Metro area, PDRN score, Salmon DNA facial score, Rejuran score, Microneedling score, Index score.
+4. Two full ranked tables as real HTML text, not images: one for PDRN and one for microneedling, each with Rank, Metro area and Score. No combined score column.
 5. One short paragraph per top-10 metro, each starting with the metro name and its rank, so a local reporter or an engine answering about one city finds a complete statement.
 6. Method and limits, as above, under a heading with those words.
 7. Download: the table as a CSV file, and the raw Trends exports.
 8. "How to cite this": "Source: Glassier Skin PDRN Index [YEAR], based on Google Trends data, [URL]."
-9. Published date, last updated date, author, contact for corrections. Say when it will next be updated (suggest every six months) and keep old editions reachable.
+9. Published date, last updated date, author, contact for corrections. Say when it will next be updated (quarterly, as the team agreed) and keep old editions reachable. Publication is January at the earliest, with the Jan 5 to 7 press wave, and only if two clean pulls exist.
 
 Dataset markup for the Index page (fill the capitals, delete what cannot be filled):
 
@@ -566,7 +581,7 @@ Dataset markup for the Index page (fill the capitals, delete what cannot be fill
   "@type": "Dataset",
   "@id": "REPLACE_WITH_INDEX_PAGE_URL#dataset",
   "name": "Glassier Skin PDRN Index REPLACE_YEAR",
-  "description": "US metro areas ranked by relative Google Trends search interest in PDRN, salmon DNA facials, Rejuran and microneedling, REPLACE_START_DATE to REPLACE_END_DATE. Scores show share of searches within each metro, not search counts.",
+  "description": "US metro areas ranked by relative Google Trends search interest in PDRN and, separately, in microneedling, REPLACE_START_DATE to REPLACE_END_DATE. Scores show share of searches within each metro, not search counts.",
   "url": "REPLACE_WITH_INDEX_PAGE_URL",
   "creator": { "@id": "https://myglassierskin.com/#organization" },
   "publisher": { "@id": "https://myglassierskin.com/#organization" },
@@ -575,8 +590,8 @@ Dataset markup for the Index page (fill the capitals, delete what cannot be fill
   "temporalCoverage": "REPLACE_START_YYYY-MM-DD/REPLACE_END_YYYY-MM-DD",
   "spatialCoverage": { "@type": "Place", "name": "United States" },
   "isBasedOn": "https://trends.google.com/",
-  "measurementTechnique": "Google Trends interest by metro, each term exported separately, averaged per metro",
-  "variableMeasured": ["PDRN", "salmon DNA facial", "Rejuran", "microneedling"],
+  "measurementTechnique": "Google Trends interest by metro, each term exported alone on two dates, ranked separately with no combined score",
+  "variableMeasured": ["PDRN", "microneedling"],
   "isAccessibleForFree": true,
   "distribution": {
     "@type": "DataDownload",
@@ -589,22 +604,25 @@ Dataset markup for the Index page (fill the capitals, delete what cannot be fill
 
 Two cautions. If San Francisco does not come out near the top, the page says so; the Index is only worth quoting if it reports what the data shows. And the Index page carries no product claims: it is a data page with one line saying who made it, linking to the fact sheet.
 
-Additions to the weekly test (section 6) once the metro page or the Index is live, run on the same five engines: C2, C7 and C10 exactly as worded above. That makes 13 prompts and 65 checks a week.
+The weekly test (section 6) stays at 10 prompts on Dec 14, 21 and 28. From January, and only once the Bay Area page or the Index is live, add C2, C7 and C10 exactly as worded above.
 
 ---
 
 ## Two-week order of work for this part
 
-| When | What | Who |
+This table follows the Reality Checker's reconciled schedule (part 07, section 2), which replaces my round-one and round-two dates. "Gate 1" is the manufacturer's written answer on what the PDRN figure refers to and the printed ingredient name.
+
+| When | What from this part | Gated on |
 |---|---|---|
-| Dec 14 | Run the baseline test (section 6). Settle the open facts: peptide count, the basis of the 1% figure, founding year, contact email, trademark symbol | Owner |
-| Dec 14 to 16 | Publish the fact sheet and link it from the footer, about and product pages. Correct the home page claims that contradict it | Owner with Claude and Shopify; SEO Specialist for claims |
-| Dec 15 to 17 | Add answer blocks and FAQPage markup to the product page and the PDRN articles. Add Organization, Brand and WebSite markup to the home page. Test each page in Google's Rich Results Test and the Schema.org validator | Owner; SEO Specialist |
-| Dec 16 to 18 | Bing Webmaster Tools and sitemap. LinkedIn and Crunchbase profiles. Fill sameAs | Owner |
-| Dec 17 to 20 | Ingredient database submissions | Owner |
-| Dec 21 and Dec 28 | Weekly test. Pass the list of cited roundups to the PR Manager | Owner |
-| Dec 18 to 27 | Round two: Trends export and Bay Area clinic price collection; publish the Index and the metro page only when their data is real and complete, even if that is after Dec 27 | Owner; Content Creator |
-| After Dec 27 | Keep the fact sheet date current whenever a price or fact changes. Revisit Wikidata after independent coverage exists. Recheck the prompt set each week | Owner |
+| Mon Dec 14 | Baseline citation test, 10 prompts on 5 engines. Email the manufacturer. Check how the reviews arrived. Decide compare-at prices and the trademark symbol. Bing Webmaster Tools and sitemap, alongside Search Console | Nothing |
+| Tue Dec 15 to Thu Dec 17 | Nothing new from this part. Visible answers Q4, Q5 and Q10 can be added to the product page during the Dec 16 claims read of that page; Q9 goes into Article B on Dec 17 | Owner's yes; Q1 waits for gate 1 |
+| Fri Dec 18 | Fact sheet at /pages/glassier-skin-facts, linked from footer, about and product pages. Organization, Brand and WebSite markup on the home page. LinkedIn company page. Google Trends export, first pull | Fact sheet: gate 1, ingredient list read from the bottle, brackets filled, trademark symbol settled. If gate 1 is open, the fact sheet waits and only the markup, LinkedIn and Trends happen |
+| Mon Dec 21 | Citation test, week 1 | Nothing |
+| Tue Dec 22 | Trends export, second pull. Q2 goes live inside the label guide if that article publishes | Label guide: gate 1 |
+| Wed Dec 23 | Ingredient database submissions | Printed PDRN name confirmed; photo of the printed list |
+| Thu Dec 24 to Sat Dec 26 | Nothing | |
+| Mon Dec 28 | Citation test, week 2. Pass the list of cited roundups to the PR Manager for January | Nothing |
+| January | Jan 4, label check page (the only cross-brand comparison). Jan 5 to 7, one press wave, plus the PDRN Index if two clean pulls exist. Then five seeded bottles, the one Bay Area page when its research is complete, Crunchbase, and anything about microneedling or the stamp only after the stamp question is closed. Revisit Wikidata after independent coverage exists | As stated |
 
 ---
 
@@ -613,9 +631,9 @@ Additions to the weekly test (section 6) once the metro page or the Index is liv
 | # | Decision | Cost |
 |---|---|---|
 | 1 | Publish the fact sheet page at /pages/glassier-skin-facts and link it from the footer, about and product pages. Needs the bracketed facts filled in: manufacturer name (or agreement to leave it out), founding year, contact email, city if wanted | $0. About 30 minutes |
-| 2 | Decide the peptide number. The store's ingredient list names 11 peptides; the packaging claim is 10. Check the bottle and use one number everywhere | $0 |
+| 2 | Settled by the owner: "10 peptides" everywhere (Tripeptide-1 appears plain and copper-bound, counted once). Still to do: read the full ingredient list against the physical bottle before the fact sheet goes live | $0 |
 | 3 | Ask the manufacturer two questions: is the 1% pure PDRN or a PDRN solution, and what is the official INCI name on the formula sheet (commonly "Sodium DNA")? Publish the answer on the fact sheet | $0 |
-| 4 | Add the 10 answer blocks and the FAQPage markup to the product page, the PDRN articles and the routine pages. Confirm the "three to six months" bottle-life estimate from real use first, or drop Q7 | $0. About 1 hour |
+| 4 | Add the eight remaining answer blocks: Q1, Q4, Q5 and Q10 as visible text on the product page with no FAQPage markup (Q1 only after the manufacturer's answer); Q3, Q8 and Q9 into their one journal article each, with markup; Q2 is already inside the label guide. Q6 and Q7 are withdrawn. Confirm the dispenser type and that the label says 5 to 10 drops | $0. About 45 minutes |
 | 5 | Add the Organization, Brand and WebSite markup to the home page, including the founders' names in public data, and supply the real social profile URLs for sameAs | $0. About 30 minutes |
 | 6 | Remove or rewrite the home page statements that contradict the fact sheet ("8 forms of hyaluronic acid", "repairs ... rebuilds", "clinically studied. independently verified.", "Replaces your entire routine") | $0 |
 | 7 | Confirm the registered-trademark symbol is backed by an actual registration, and approve the "not affiliated with Glossier, Inc." line. The name is one letter from Glossier; a short conversation with a trademark lawyer is worth considering. This is not legal advice | $0 to confirm. A lawyer consult is an estimated $300 to $1,500 (estimate, optional) |
@@ -623,15 +641,15 @@ Additions to the weekly test (section 6) once the metro page or the Index is liv
 | 9 | Set up a brand contact email on the store's own domain. The store's current account email is a free webmail address under a different business name, which should not appear on brand pages or profiles | Estimated $0 to $8 per month (estimate) |
 | 10 | Submit the product to INCIDecoder, Skincarisma, SkinSort and CosDNA | $0 (estimate; verify at sign-up). About 1 hour |
 | 11 | Create a LinkedIn company page and a free Crunchbase profile; verify the site in Bing Webmaster Tools and submit the sitemap | $0. About 1 hour |
-| 12 | Send sample bottles to roundup editors and YouTube reviewers if the PR Manager's pitches get a reply | One bottle at cost plus an estimated $10 to $25 shipping per parcel (estimate). Suggest a cap of 5 parcels |
+| 12 | Send sample bottles to roundup editors and YouTube reviewers, in January only, after the stamp and review questions are closed | One bottle at cost plus an estimated $10 to $25 shipping per parcel (estimate). Five parcels |
 | 13 | Agree not to create a Wikipedia article or Wikidata item now, and not to post undisclosed brand content on Reddit | $0 |
 | 14 | Leave /llms.txt as it is, and buy no app for it | $0 |
 | 15 | Run the weekly citation test, starting with a baseline on Dec 14 | $0. 30 to 40 minutes a week |
 | 16 | Allow myglassierskin.com in this work session's network settings so the live pages, existing structured data and /llms.txt can be checked before anything is published (the coordinator can reach the site; this session could not) | $0 |
 | 17 | Round two. Say what the free micro-stamp is and whether it pierces skin. If it does, decide whether it stays in every order, given that the brand's own microneedling wording advises professional guidance first | $0 to decide. Any change to what ships is the owner's cost to work out |
 | 18 | Round two. Approve the cautious microneedling paragraph in section 7 as the brand's one position, used word for word wherever the topic comes up | $0 |
-| 19 | Round two. Export the Google Trends metro data for the four terms (one 12-month period, each term separately) and save the raw files, so the PDRN Index can be filled in. Accept that the Index publishes whatever the data shows, including if San Francisco is not near the top | $0. About 1 hour (estimate) |
-| 20 | Round two. Collect published clinic prices for the San Francisco Bay Area metro page from clinics' own price pages, with link and date for each. No page goes live without its own real price table, and no LocalBusiness markup or city address is added | $0. An estimated 2 to 3 hours per metro (estimate) |
+| 19 | Round two, method updated in round three. Export the Google Trends metro data for PDRN and microneedling, each alone, twice (Dec 18 and Dec 22), plus Rejuran and salmon DNA facial in case Trends returns metro data, and save the raw files, so the PDRN Index can be filled in. Accept that the Index publishes whatever the data shows, including if San Francisco is not near the top | $0. About 1 hour (estimate) |
+| 20 | Round two. Collect published clinic prices for the San Francisco Bay Area metro page from clinics' own price pages, with link and date for each. No page goes live without its own real price table, and no LocalBusiness markup or city address is added | $0. Plan for 6 hours (the Reality Checker's figure). One page only, in January; no further metro pages approved in advance |
 
 ## Sources read on 2026-12-13
 
