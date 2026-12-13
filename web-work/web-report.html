@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Website Check: myglassierskin.com</title>
+<style>
+:root {
+  --ground: #f4f3ef; --surface: #fcfcfa; --ink: #1c2321; --muted: #59625f; --line: #e2e0d9; --soft: #eceae4;
+  --accent: #0b6e4f; --accent-ink: #ffffff; --bad: #b03a26; --good: #2c7a4b; --wait: #9a6a06;
+  --s1: 4px; --s2: 8px; --s3: 16px; --s4: 24px; --s5: 32px; --s6: 48px;
+  --radius: 12px; --font: -apple-system, "Segoe UI", system-ui, Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 16px/1.5 var(--font); }
+a { color: var(--accent); }
+a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 var(--s4); }
+.bar { border-bottom: 1px solid var(--line); background: var(--surface); }
+.bar .wrap { display: flex; align-items: center; justify-content: space-between; gap: var(--s3); min-height: 56px; }
+.bar b { font-size: 15px; letter-spacing: .01em; }
+.bar span { color: var(--muted); font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+h1, h2, h3 { margin: 0; line-height: 1.2; }
+h2 { font-size: 22px; margin-bottom: var(--s3); }
+.hero { display: grid; grid-template-columns: 1fr 1.15fr; gap: var(--s4); margin: var(--s5) 0 var(--s4); }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.score { padding: var(--s5); display: flex; flex-direction: column; gap: var(--s3); }
+.score .site { color: var(--muted); font-size: 15px; margin: 0; }
+.big { font-size: 64px; font-weight: 700; letter-spacing: -.02em; line-height: 1; font-variant-numeric: tabular-nums; }
+.big small { font-size: 28px; font-weight: 600; color: var(--muted); letter-spacing: 0; }
+.score .label { font-size: 17px; font-weight: 600; margin: 0; }
+.meter { display: flex; gap: 3px; height: 10px; }
+.meter i { flex: 1; border-radius: 3px; background: var(--bad); opacity: .85; }
+.meter i.ok { background: var(--good); }
+.meter i.na { background: var(--soft); }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 var(--s4); border-radius: 999px;
+       background: var(--accent); color: var(--accent-ink); font-weight: 600; text-decoration: none; align-self: flex-start; }
+.first { padding: var(--s5); }
+.first h2 { font-size: 15px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin-bottom: var(--s3); }
+.first ol { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s3); }
+.first li { display: grid; grid-template-columns: 36px 1fr; gap: var(--s3); align-items: start; }
+.n { width: 32px; height: 32px; border-radius: 50%; background: var(--soft); display: grid; place-items: center; font-weight: 700;
+     font-variant-numeric: tabular-nums; font-size: 15px; }
+.first li:first-child .n { background: var(--accent); color: var(--accent-ink); }
+.first strong { display: block; font-size: 17px; line-height: 1.3; }
+.first p { margin: var(--s1) 0 0; color: var(--muted); font-size: 15px; }
+.away { padding: var(--s4) var(--s5); margin: var(--s5) 0 0; border-left: 4px solid var(--wait); }
+.away h2 { font-size: 18px; margin-bottom: var(--s2); }
+.away p { margin: 0 0 var(--s2); max-width: 75ch; }
+.away p:last-child { margin-bottom: 0; color: var(--muted); }
+.groups { display: grid; grid-template-columns: repeat(5, 1fr); gap: var(--s3); margin-bottom: var(--s6); }
+.group { padding: var(--s3); }
+.group b { display: block; font-size: 14px; line-height: 1.3; min-height: 36px; }
+.group span { display: block; margin-top: var(--s2); font-size: 26px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.group span small { font-size: 14px; color: var(--muted); font-weight: 600; }
+section.block { margin-bottom: var(--s6); }
+.fixes { list-style: none; margin: 0; padding: 0; }
+.fix { border-bottom: 1px solid var(--line); }
+.fix:last-child { border-bottom: 0; }
+.fix summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 40px 1fr auto auto; gap: var(--s3);
+               align-items: center; padding: var(--s3) var(--s4); min-height: 60px; }
+.fix summary::-webkit-details-marker { display: none; }
+.fix .n { width: 30px; height: 30px; font-size: 14px; }
+.fix .t { font-weight: 600; font-size: 16px; }
+.fix .t small { display: block; color: var(--muted); font-weight: 400; font-size: 13px; margin-top: 2px; }
+.tag { font-size: 13px; color: var(--muted); white-space: nowrap; }
+.tag.re { color: var(--good); }
+.tag.you { color: var(--wait); }
+.more { font-size: 13px; color: var(--accent); white-space: nowrap; }
+.rest > summary { list-style: none; cursor: pointer; padding: var(--s3) var(--s4); color: var(--accent); font-weight: 600; border-top: 1px solid var(--line); }
+.rest > summary::-webkit-details-marker { display: none; }
+.rest[open] > summary { display: none; }
+details[open] .more { visibility: hidden; }
+.body { padding: 0 var(--s4) var(--s4) calc(40px + var(--s4) + var(--s3)); color: var(--ink); }
+.body p { margin: 0 0 var(--s2); max-width: 70ch; }
+.body .how { color: var(--muted); }
+.body ul { margin: var(--s2) 0; padding-left: 18px; color: var(--muted); font-size: 14px; }
+.body .src { font-size: 13px; color: var(--muted); }
+.dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; vertical-align: 1px; background: var(--bad); }
+.dot.pass { background: var(--good); }
+.dot.na { background: #a9aca6; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; }
+th, td { text-align: left; padding: 12px var(--s3); border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-size: 13px; color: var(--muted); font-weight: 600; white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+td.page { max-width: 340px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bad { color: var(--bad); font-weight: 600; }
+.ok { color: var(--good); }
+.rules { columns: 2; column-gap: var(--s4); }
+.rgroup { break-inside: avoid; margin-bottom: var(--s4); padding: var(--s3) var(--s4); }
+.rgroup h3 { font-size: 15px; margin-bottom: var(--s2); }
+.rgroup ul { list-style: none; margin: 0; padding: 0; }
+.rgroup li { display: flex; justify-content: space-between; gap: var(--s3); padding: 6px 0; font-size: 14px; border-top: 1px solid var(--soft); }
+.rgroup li:first-child { border-top: 0; }
+.rgroup li span:last-child { color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.notes { margin: 0; padding-left: 18px; color: var(--muted); }
+.notes li { margin-bottom: var(--s2); }
+.sources { font-size: 13px; color: var(--muted); }
+.sources a { color: var(--muted); }
+footer { padding: var(--s5) 0 var(--s6); color: var(--muted); font-size: 13px; }
+@media (max-width: 900px) {
+  .hero { grid-template-columns: 1fr; }
+  .groups { grid-template-columns: repeat(2, 1fr); }
+  .rules { columns: 1; }
+}
+@media (max-width: 640px) {
+  .wrap { padding: 0 var(--s3); }
+  .score, .first { padding: var(--s4); }
+  .big { font-size: 52px; }
+  .groups { grid-template-columns: 1fr; gap: 0; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+  .group { border: 0; border-radius: 0; border-top: 1px solid var(--soft); display: flex; justify-content: space-between; align-items: center; padding: 12px var(--s3); }
+  .group:first-child { border-top: 0; }
+  .group b { min-height: 0; }
+  .group span { margin: 0; font-size: 18px; white-space: nowrap; }
+  .fix summary { grid-template-columns: 34px 1fr; padding: var(--s3); row-gap: 4px; }
+  .fix summary .tag { grid-column: 2; }
+  .fix summary .more { display: none; }
+  .body { padding: 0 var(--s3) var(--s3) var(--s3); }
+  table.speed thead { display: none; }
+  table.speed tr { display: block; padding: var(--s3); border-bottom: 1px solid var(--line); }
+  table.speed td { display: flex; justify-content: space-between; border: 0; padding: 3px 0; }
+  table.speed td::before { content: attr(data-label); color: var(--muted); font-size: 13px; }
+  table.speed td.page { max-width: none; font-weight: 600; }
+  table.speed td.page::before { content: none; }
+}
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap"><b>Website Check</b><span>myglassierskin.com &middot; read 2026-12-13</span></div></div>
+<main class="wrap">
+<div class="hero">
+  <div class="card score">
+    <p class="site">myglassierskin.com</p>
+    <div class="big">18<small> of 31</small></div>
+    <p class="label">Of the 31 rules I could check. 2 not checked</p>
+    <div class="meter" aria-hidden="true"><i class="ok"></i><i class=""></i><i class=""></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class=""></i><i class=""></i><i class=""></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="na"></i><i class=""></i><i class="ok"></i><i class="ok"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="na"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class=""></i><i class=""></i><i class=""></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i><i class="ok"></i></div>
+  </div>
+  <div class="card first">
+    <h2>Fix First</h2>
+    <ol>
+      <li><span class="n">1</span><div><strong>9 Pages Have No Summary Of Their Own For Google</strong><p>What Shows In The Search Results. 9 pages, home page included.</p></div></li>
+      <li><span class="n">2</span><div><strong>1 Page Hidden From Google</strong><p>Google Can Find And List It. 1 page.</p></div></li>
+      <li><span class="n">3</span><div><strong>31 Titles Too Long Or Too Short</strong><p>What Shows In The Search Results. 31 pages, home page included.</p></div></li>
+    </ol>
+  </div>
+</div>
+<div class="groups">
+  <div class="card group"><b>Google Can Find And List It</b><span>4<small> of 7</small></span></div>
+  <div class="card group"><b>What Shows In The Search Results</b><span>2<small> of 4</small></span></div>
+  <div class="card group"><b>Fast And Easy On A Phone</b><span>4<small> of 5</small></span></div>
+  <div class="card group"><b>Clear For People</b><span>0<small> of 4</small></span></div>
+  <div class="card group"><b>Built With Current Code</b><span>8<small> of 11</small></span></div>
+</div>
+<section class="block"><h2>Every Fix, Ranked</h2><div class="card"><ol class="fixes">
+  <li class="fix"><details>
+    <summary><span class="n">1</span><span class="t">9 Pages Have No Summary Of Their Own For Google<small>What Shows In The Search Results &middot; 9 pages, home page included</small></span><span class="tag re">Fixed in the rebuild</span><span class="more">Details</span></summary>
+    <div class="body">
+      <p>9 pages have no description. Google then picks a line from the page, often one that does not sell the click.</p>
+      <p class="how">Write one or two plain sentences for each page: what it offers and why choose you. About 150 characters.</p>
+      
+      <ul><li>/</li><li>/pages/contact</li><li>/collections/all</li><li>/blogs/journal</li><li>/policies/shipping-policy</li><li>/policies/refund-policy</li><li>/pages/routine-guide</li><li>/collections/frontpage</li><li>/blogs/news</li></ul>
+      <p class="src">Rule R11, from <a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide">SEO Starter Guide</a></p>
+    </div>
+  </details></li>
+  <li class="fix"><details>
+    <summary><span class="n">2</span><span class="t">1 Page Hidden From Google<small>Google Can Find And List It &middot; 1 page</small></span><span class="tag re">Fixed in the rebuild</span><span class="more">Details</span></summary>
+    <div class="body">
+      <p>This page carries a noindex tag, so it cannot show up in search. It looks like a page you want found.</p>
+      <p class="how">Remove the noindex tag from each, unless it is hidden on purpose.</p>
+      
+      <ul><li>/pages/bottle-arrived</li></ul>
+      <p class="src">Rule R03, from <a href="https://developers.google.com/search/docs/essentials/technical">Search Essentials: technical requirements</a></p>
+    </div>
+  </details></li>
+  <li class="fix"><details>
+    <summary><span class="n">3</span><span class="t">31 Titles Too Long Or Too Short<small>What Shows In The Search Results &middot; 31 pages, home page included</small></span><span class="tag re">Fixed in the rebuild</span><span class="more">Details</span></summary>
+    <div class="body">
+      <p>30 titles will likely be cut off in Google; 1 title says very little.</p>
+      <p class="how">Keep each title clear and under about 60 characters.</p>
+      
+      <ul><li>/products/glassier-skin-serum-korean-glass-skin-formula</li><li>/blogs/journal/3-step-korean-skincare-routine</li><li>/blogs/journal/morning-vs-night-skincare-routine</li><li>/blogs/journal/skincare-routine-by-skin-type</li><li>/blogs/journal/do-you-need-10-step-korean-skincare-routine</li><li>/blogs/journal/skincare-for-beginners-one-product-at-a-time</li><li>/blogs/journal/how-to-use-pdrn-serum-and-what-to-pair-it-with</li><li>/blogs/journal/niacinamide-and-retinol-together</li><li>/blogs/journal/cosrx-niacinamide-15-serum-guide</li><li>/pages/busy-moms</li><li>/pages/women-in-their-40s</li><li>/pages/sensitive-skin</li><li>and 19 more</li></ul>
+      <p class="src">Rule R10, from <a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide">SEO Starter Guide</a></p>
+    </div>
+  </details></li>
+  <li class="fix"><details>
+    <summary><span class="n">4</span><span class="t">7 Pages Jump Around While Loading<small>Fast And Easy On A Phone &middot; 7 pages, home page included</small></span><span class="tag re">Fixed in the rebuild</span><span class="more">Details</span></summary>
+    <div class="body">
+      <p>On 7 pages, pictures have no width and height set, so the page jumps as each one arrives and people tap the wrong thing.</p>
+      <p class="how">Give every picture its width and height, and keep space for anything that loads late.</p>
+      
+      <ul><li>/</li><li>/products/glassier-skin-serum-korean-glass-skin-formula</li><li>/pages/busy-moms</li><li>/pages/women-in-their-40s</li><li>/pages/sensitive-skin</li><li>/pages/busy-professionals</li><li>/pages/pdrn-ingredient-report</li></ul>
+      <p class="src">Rule R23, from <a href="https://developers.google.com/search/docs/appearance/core-web-vitals">Core Web Vitals</a></p>
+    </div>
+  </details></li>
+  <li class="fix"><details>
+    <summary><span class="n">5</span><span class="t">1 Broken Page On Your Site<small>Google Can Find And List It &middot; 1 page</small></span><span class="tag re">Fixed in the rebuild</span><span class="more">Details</span></summary>
+    <div class="body">
+      <p>1 address answer with an error, and 1 is linked from your own pages. Google drops error pages, and a visitor who clicks lands on a dead end.</p>
+      <p class="how">Bring each page back, or send its address to the closest live page with a permanent redirect. The rebuilt site has no broken links.</p>
+      
+      <ul><li>/products/glassier-skin-salmon-dna-pdrn-serum</li></ul>
+      <p class="src">Rule R02, from <a href="https://developers.google.com/search/docs/essentials/technical">Search Essentials: technical requirements</a></p>
+    </div>
+  </details></li>
+  <li class="fix"><details>
+    <summary><span class="n">6</span><span class="t">12 Pages That Nothing Links To<small>Google Can Find And List It &middot; 12 pages</small></span><span class="tag re">Fixed in the rebuild</span><span class="more">Details</span></summary>
+    <div class="body">
+      <p>Google finds pages through links. A page no other page links to looks unimportant, and may not be found.</p>
+      <p class="how">Link to each from a related page. The rebuilt site links every page from its menu or a related page.</p>
+      
+      <ul><li>/pages/about</li><li>/pages/real-results</li><li>/pages/data-sharing-opt-out</li><li>/pages/busy-moms</li><li>/pages/women-in-their-40s</li><li>/pages/sensitive-skin</li><li>/pages/busy-professionals</li><li>/pages/pdrn-ingredient-report</li><li>/pages/routine-guide</li><li>/collections/frontpage</li><li>/collections/the-glass-skin-routine</li><li>/blogs/news</li></ul>
+      <p class="src">Rule R07, from <a href="https://developers.google.com/search/docs/essentials">Search Essentials</a></p>
+    </div>
+  </details></li>
+  <li class="fix"><details>
+    <summary><span class="n">7</span><span class="t">10 Summaries Too Long Or Too Short<small>What Shows In The Search Results &middot; 10 pages</small></span><span class="tag re">Fixed in the rebuild</span><span class="more">Details</span></summary>
+    <div class="body">
+      <p>Too long gets cut off, and too short says little.</p>
+      <p class="how">Aim for about 150 characters.</p>
+      
+      <ul><li>/blogs/journal/3-step-korean-skincare-routine</li><li>/pages/about</li><li>/pages/real-results</li><li>/pages/data-sharing-opt-out</li><li>/blogs/journal/our-story</li><li>/blogs/journal/what-is-salmon-dna-pdrn</li><li>/blogs/journal/retinol-skin-barrier-damage-fix</li><li>/blogs/journal/what-is-glass-skin-how-to-get-it</li><li>/blogs/journal/best-serum-dry-irritated-skin-review</li><li>/blogs/journal/dave-nicole-glassier-skin-story</li></ul>
+      <p class="src">Rule R11, from <a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide">SEO Starter Guide</a></p>
+    </div>
+  </details></li>
+  <li class="fix"><details>
+    <summary><span class="n">8</span><span class="t">12 Pages Without One Clear Main Heading<small>Clear For People &middot; 12 pages</small></span><span class="tag re">Fixed in the rebuild</span><span class="more">Details</span></summary>
+    <div class="body">
+      <p>12 pages have several. Google&#x27;s guide says to put the words people search in the title and the main heading.</p>
+      <p class="how">One heading at the top of each page that says what it is.</p>
+      
+      <ul><li>/blogs/journal/3-step-korean-skincare-routine</li><li>/pages/about</li><li>/pages/real-results</li><li>/pages/busy-moms</li><li>/pages/women-in-their-40s</li><li>/pages/sensitive-skin</li><li>/pages/busy-professionals</li><li>/blogs/journal/our-story</li><li>/blogs/journal/what-is-salmon-dna-pdrn</li><li>/blogs/journal/retinol-skin-barrier-damage-fix</li><li>/blogs/journal/what-is-glass-skin-how-to-get-it</li><li>/blogs/journal/best-serum-dry-irritated-skin-review</li></ul>
+      <p class="src">Rule R30, from <a href="https://developers.google.com/search/docs/essentials">Search Essentials</a></p>
+    </div>
+  </details></li>
+  <li class="fix"><details>
+    <summary><span class="n">9</span><span class="t">47 Pages Run Scripts From Other Sites Unchecked<small>Built With Current Code &middot; 47 pages, home page included</small></span><span class="tag re">Fixed in the rebuild</span><span class="more">Details</span></summary>
+    <div class="body">
+      <p>Scripts from other companies&#x27; servers run with no check that they are what you expect. If that server is ever changed, so is your site.</p>
+      <p class="how">Remove the ones you do not need, and lock the rest with an integrity check.</p>
+      
+      <ul><li>/</li><li>/pages/contact</li><li>/collections/all</li><li>/products/glassier-skin-serum-korean-glass-skin-formula</li><li>/blogs/journal/3-step-korean-skincare-routine</li><li>/blogs/journal/morning-vs-night-skincare-routine</li><li>/blogs/journal/skincare-routine-by-skin-type</li><li>/blogs/journal/do-you-need-10-step-korean-skincare-routine</li><li>/blogs/journal/skincare-for-beginners-one-product-at-a-time</li><li>/blogs/journal/how-to-use-pdrn-serum-and-what-to-pair-it-with</li><li>/blogs/journal/niacinamide-and-retinol-together</li><li>/blogs/journal/how-much-serum-should-you-use</li><li>and 35 more</li></ul>
+      <p class="src">Rule R45, from <a href="https://developer.chrome.com/docs/modern-web-guidance">Modern Web Guidance</a></p>
+    </div>
+  </details></li>
+  <li class="fix"><details>
+    <summary><span class="n">10</span><span class="t">47 Pages Carry Workarounds For Internet Explorer<small>Built With Current Code &middot; 47 pages, home page included</small></span><span class="tag re">Fixed in the rebuild</span><span class="more">Details</span></summary>
+    <div class="body">
+      <p>Code written for browsers retired years ago. It does nothing now except add weight.</p>
+      <p class="how">Remove it.</p>
+      
+      <ul><li>/</li><li>/pages/contact</li><li>/collections/all</li><li>/products/glassier-skin-serum-korean-glass-skin-formula</li><li>/blogs/journal/3-step-korean-skincare-routine</li><li>/blogs/journal/morning-vs-night-skincare-routine</li><li>/blogs/journal/skincare-routine-by-skin-type</li><li>/blogs/journal/do-you-need-10-step-korean-skincare-routine</li><li>/blogs/journal/skincare-for-beginners-one-product-at-a-time</li><li>/blogs/journal/how-to-use-pdrn-serum-and-what-to-pair-it-with</li><li>/blogs/journal/niacinamide-and-retinol-together</li><li>/blogs/journal/how-much-serum-should-you-use</li><li>and 35 more</li></ul>
+      <p class="src">Rule R43, from <a href="https://developer.chrome.com/docs/modern-web-guidance">Modern Web Guidance</a></p>
+    </div>
+  </details></li>
+</ol><details class="rest"><summary>Show 4 more fixes</summary><ol class="fixes" start="11">
+  <li class="fix"><details>
+    <summary><span class="n">11</span><span class="t">47 Pages Put Scripts Inside The Page&#x27;s Tags<small>Built With Current Code &middot; 47 pages, home page included</small></span><span class="tag re">Fixed in the rebuild</span><span class="more">Details</span></summary>
+    <div class="body">
+      <p>Code like onclick written into the page&#x27;s tags. Google&#x27;s guide moves this into separate files, which also lets the site turn on stronger security.</p>
+      <p class="how">Move it into a script file, or drop it. The rebuilt site has none.</p>
+      
+      <ul><li>/</li><li>/pages/contact</li><li>/collections/all</li><li>/products/glassier-skin-serum-korean-glass-skin-formula</li><li>/blogs/journal/3-step-korean-skincare-routine</li><li>/blogs/journal/morning-vs-night-skincare-routine</li><li>/blogs/journal/skincare-routine-by-skin-type</li><li>/blogs/journal/do-you-need-10-step-korean-skincare-routine</li><li>/blogs/journal/skincare-for-beginners-one-product-at-a-time</li><li>/blogs/journal/how-to-use-pdrn-serum-and-what-to-pair-it-with</li><li>/blogs/journal/niacinamide-and-retinol-together</li><li>/blogs/journal/how-much-serum-should-you-use</li><li>and 35 more</li></ul>
+      <p class="src">Rule R44, from <a href="https://developer.chrome.com/docs/modern-web-guidance">Modern Web Guidance</a></p>
+    </div>
+  </details></li>
+  <li class="fix"><details>
+    <summary><span class="n">12</span><span class="t">1 Page Barely Says Anything<small>Clear For People &middot; 1 page</small></span><span class="tag you">Your words</span><span class="more">Details</span></summary>
+    <div class="body">
+      <p>Google has no word count target, but a page that says almost nothing rarely helps anyone, and rarely shows up.</p>
+      <p class="how">Say what a customer needs to know: what it is, who it is for, what it costs or how it works, and what to do next. Only facts you confirm; nothing made up.</p>
+      
+      <ul><li>/blogs/news</li></ul>
+      <p class="src">Rule R31, from <a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content">Helpful content</a></p>
+    </div>
+  </details></li>
+  <li class="fix"><details>
+    <summary><span class="n">13</span><span class="t">12 Pictures With No Description<small>Clear For People &middot; 1 page</small></span><span class="tag re">Fixed in the rebuild</span><span class="more">Details</span></summary>
+    <div class="body">
+      <p>Across 1 page. Google cannot see a picture, and neither can someone using a screen reader.</p>
+      <p class="how">Add a short plain description to each picture.</p>
+      
+      <ul><li>/products/glassier-skin-serum-korean-glass-skin-formula</li></ul>
+      <p class="src">Rule R32, from <a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide">SEO Starter Guide</a></p>
+    </div>
+  </details></li>
+  <li class="fix"><details>
+    <summary><span class="n">14</span><span class="t">1 Page Uses Link Words Like Click Here<small>Clear For People &middot; 1 page</small></span><span class="tag re">Fixed in the rebuild</span><span class="more">Details</span></summary>
+    <div class="body">
+      <p>Google&#x27;s guide says link words should say what the linked page is. Click here tells nobody anything.</p>
+      <p class="how">Write the link as what it leads to, like See our whitening prices.</p>
+      
+      <ul><li>/blogs/journal</li></ul>
+      <p class="src">Rule R33, from <a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide">SEO Starter Guide</a></p>
+    </div>
+  </details></li>
+</ol></details></div></section>
+<section class="block"><h2>Every Rule</h2><div class="rules">
+<div class="card rgroup"><h3>Google Can Find And List It</h3><ul>
+<li><span><span class="dot pass"></span>Google is allowed to read the site</span><span>Passed</span></li>
+<li><span><span class="dot "></span>Every page loads, with no broken pages or links</span><span>1 of 50</span></li>
+<li><span><span class="dot "></span>No page you want found tells Google to hide it</span><span>1 of 48</span></li>
+<li><span><span class="dot pass"></span>The words are in the page, not only built by scripts</span><span>Passed</span></li>
+<li><span><span class="dot pass"></span>One address for each page</span><span>Passed</span></li>
+<li><span><span class="dot pass"></span>A sitemap lists the pages</span><span>Passed</span></li>
+<li><span><span class="dot "></span>Every page is linked from the rest of the site</span><span>12 of 47</span></li>
+</ul></div>
+<div class="card rgroup"><h3>What Shows In The Search Results</h3><ul>
+<li><span><span class="dot "></span>Every page has its own clear title</span><span>31 of 47</span></li>
+<li><span><span class="dot "></span>Every page has its own short summary for the results</span><span>19 of 47</span></li>
+<li><span><span class="dot pass"></span>The business details are written in a form Google reads</span><span>Passed</span></li>
+<li><span><span class="dot pass"></span>Page addresses use words, not codes</span><span>Passed</span></li>
+</ul></div>
+<div class="card rgroup"><h3>Fast And Easy On A Phone</h3><ul>
+<li><span><span class="dot pass"></span>Pages are built for phone screens</span><span>Passed</span></li>
+<li><span><span class="dot pass"></span>Pages are served securely</span><span>Passed</span></li>
+<li><span><span class="dot na"></span>The main content appears within 2.5 seconds</span><span>Not checked</span></li>
+<li><span><span class="dot "></span>Nothing jumps around while the page loads</span><span>7 of 47</span></li>
+<li><span><span class="dot pass"></span>The page responds quickly, with no scripts holding it up</span><span>Passed</span></li>
+<li><span><span class="dot pass"></span>Pages and pictures are light enough for a phone</span><span>Passed</span></li>
+</ul></div>
+<div class="card rgroup"><h3>Clear For People</h3><ul>
+<li><span><span class="dot "></span>Each page has one main heading that says what it is</span><span>12 of 47</span></li>
+<li><span><span class="dot "></span>Each page says enough to be useful</span><span>1 of 47</span></li>
+<li><span><span class="dot "></span>Pictures have a short description</span><span>1 of 47</span></li>
+<li><span><span class="dot "></span>Link words say where the link goes</span><span>1 of 47</span></li>
+<li><span><span class="dot na"></span>Text is big enough to read on a phone</span><span>Not checked</span></li>
+</ul></div>
+<div class="card rgroup"><h3>Built With Current Code</h3><ul>
+<li><span><span class="dot pass"></span>No script library from years ago</span><span>Passed</span></li>
+<li><span><span class="dot pass"></span>No document.write</span><span>Passed</span></li>
+<li><span><span class="dot pass"></span>No retired HTML tags or table layouts</span><span>Passed</span></li>
+<li><span><span class="dot "></span>No workarounds for retired browsers</span><span>47 of 47</span></li>
+<li><span><span class="dot "></span>No scripts written inside the page&#x27;s tags</span><span>47 of 47</span></li>
+<li><span><span class="dot "></span>Scripts from other sites are checked before they run</span><span>47 of 47</span></li>
+<li><span><span class="dot pass"></span>Forms have labels and fill themselves in</span><span>Passed</span></li>
+<li><span><span class="dot pass"></span>Keyboard users can see where they are</span><span>Passed</span></li>
+<li><span><span class="dot pass"></span>People can zoom in</span><span>Passed</span></li>
+<li><span><span class="dot pass"></span>Each page says its language</span><span>Passed</span></li>
+<li><span><span class="dot pass"></span>Google&#x27;s own scan finds no old patterns</span><span>Passed</span></li>
+</ul></div>
+</div></section>
+<section class="block"><h2>What This Could Not See</h2><ul class="notes"><li>I ran out of time for the site&#x27;s style and script files, so their sizes are partly missing.</li><li>The site has more than 40 of its own style and script files; I read the first 40.</li><li>No Search Console numbers, so fixes are ranked by how much each kind of problem costs a click, not by your own traffic.</li><li>Speed was measured on this computer, once per page, the way Google&#x27;s lab test does it. Google&#x27;s own scores and real visitors&#x27; speed come with a free PageSpeed key.</li><li>Google&#x27;s own scanner for old code needs Node.js, so only the old patterns this check reads itself are listed.</li></ul></section>
+<section class="block sources"><h2>Google's Rules, Read Live 2026-12-13</h2><p><a href="https://raw.githubusercontent.com/GoogleChrome/modern-web-guidance/main/package.json">Modern Web Guidance (version)</a> (1.0.4) &middot; <a href="https://developer.chrome.com/docs/modern-web-guidance">Modern Web Guidance (home)</a> &middot; <a href="https://developer.chrome.com/docs/modern-web-guidance/modernization-workflow">Modern Web Guidance (modernizing old sites)</a> (2026-11-10) &middot; <a href="https://developers.google.com/search/docs/essentials">Google Search Essentials</a> (2025-12-10) &middot; <a href="https://developers.google.com/search/docs/essentials/technical">Search Essentials: technical requirements</a> (2025-12-18) &middot; <a href="https://developers.google.com/search/docs/essentials/spam-policies">Search Essentials: spam policies</a> (2026-11-23) &middot; <a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide">SEO Starter Guide</a> (2026-12-01) &middot; <a href="https://developers.google.com/search/docs/appearance/page-experience">Page experience</a> (2026-09-22) &middot; <a href="https://developers.google.com/search/docs/appearance/core-web-vitals">Core Web Vitals</a> (2025-12-10) &middot; <a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content">Helpful content</a> (2026-10-05) &middot; <a href="https://developers.google.com/search/docs/appearance/title-link">Title links</a> (2025-12-10) &middot; <a href="https://developers.google.com/search/docs/appearance/snippet">Snippets</a> (2026-04-20) &middot; <a href="https://developers.google.com/search/docs/appearance/structured-data/local-business">Local business details</a> (2026-09-08) &middot; <a href="https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics">JavaScript and Search</a> (2026-03-04)</p></section>
+</main>
+<footer><div class="wrap">Estimates are for putting fixes in order, not promises of traffic or rankings. Google says meeting its rules makes a page eligible, not guaranteed.</div></footer>
+</body>
+</html>

@@ -1,0 +1,136 @@
+{
+ "checked_at": "2026-12-13 17:47 UTC",
+ "checklist_date": "2026-12-07",
+ "sources": [
+  {
+   "name": "Modern Web Guidance (version)",
+   "url": "https://raw.githubusercontent.com/GoogleChrome/modern-web-guidance/main/package.json",
+   "what": "Google Chrome's current rules for how websites are built, kept with the Edge, Firefox and MDN teams",
+   "checklist_from": "1.0.3",
+   "status": 200,
+   "now": "1.0.4",
+   "state": "newer"
+  },
+  {
+   "name": "Modern Web Guidance (home)",
+   "url": "https://developer.chrome.com/docs/modern-web-guidance",
+   "what": "The guide's home page on Chrome for Developers",
+   "checklist_from": "",
+   "status": 200,
+   "now": "400f3553ef5c",
+   "state": "read"
+  },
+  {
+   "name": "Modern Web Guidance (modernizing old sites)",
+   "url": "https://developer.chrome.com/docs/modern-web-guidance/modernization-workflow",
+   "what": "How the guide finds old code in a site that already exists",
+   "checklist_from": "2026-11-10",
+   "status": 200,
+   "now": "2026-11-10",
+   "state": "same"
+  },
+  {
+   "name": "Google Search Essentials",
+   "url": "https://developers.google.com/search/docs/essentials",
+   "what": "What makes a page eligible to show in Google Search",
+   "checklist_from": "2025-12-10",
+   "status": 200,
+   "now": "2025-12-10",
+   "state": "same"
+  },
+  {
+   "name": "Search Essentials: technical requirements",
+   "url": "https://developers.google.com/search/docs/essentials/technical",
+   "what": "The minimum Google needs from a page to list it",
+   "checklist_from": "2025-12-18",
+   "status": 200,
+   "now": "2025-12-18",
+   "state": "same"
+  },
+  {
+   "name": "Search Essentials: spam policies",
+   "url": "https://developers.google.com/search/docs/essentials/spam-policies",
+   "what": "What gets a page ranked lower or dropped",
+   "checklist_from": "2026-11-23",
+   "status": 200,
+   "now": "2026-11-23",
+   "state": "same"
+  },
+  {
+   "name": "SEO Starter Guide",
+   "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+   "what": "Google's own basics for being found and getting the click",
+   "checklist_from": "2026-12-01",
+   "status": 200,
+   "now": "2026-12-01",
+   "state": "same"
+  },
+  {
+   "name": "Page experience",
+   "url": "https://developers.google.com/search/docs/appearance/page-experience",
+   "what": "Speed, phones, security and pop-ups, as Google's ranking systems see them",
+   "checklist_from": "2026-09-22",
+   "status": 200,
+   "now": "2026-09-22",
+   "state": "same"
+  },
+  {
+   "name": "Core Web Vitals",
+   "url": "https://developers.google.com/search/docs/appearance/core-web-vitals",
+   "what": "The three speed measures and the lines for good",
+   "checklist_from": "2025-12-10",
+   "status": 200,
+   "now": "2025-12-10",
+   "state": "same"
+  },
+  {
+   "name": "Helpful content",
+   "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+   "what": "Content written for people first",
+   "checklist_from": "2026-10-05",
+   "status": 200,
+   "now": "2026-10-05",
+   "state": "same"
+  },
+  {
+   "name": "Title links",
+   "url": "https://developers.google.com/search/docs/appearance/title-link",
+   "what": "How Google picks the clickable title in results",
+   "checklist_from": "2025-12-10",
+   "status": 200,
+   "now": "2025-12-10",
+   "state": "same"
+  },
+  {
+   "name": "Snippets",
+   "url": "https://developers.google.com/search/docs/appearance/snippet",
+   "what": "How Google picks the text under the title",
+   "checklist_from": "2026-04-20",
+   "status": 200,
+   "now": "2026-04-20",
+   "state": "same"
+  },
+  {
+   "name": "Local business details",
+   "url": "https://developers.google.com/search/docs/appearance/structured-data/local-business",
+   "what": "Business details in a form Google reads",
+   "checklist_from": "2026-09-08",
+   "status": 200,
+   "now": "2026-09-08",
+   "state": "same"
+  },
+  {
+   "name": "JavaScript and Search",
+   "url": "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
+   "what": "How Google reads pages built with scripts",
+   "checklist_from": "2026-03-04",
+   "status": 200,
+   "now": "2026-03-04",
+   "state": "same"
+  }
+ ],
+ "changed": [
+  "Modern Web Guidance (version)"
+ ],
+ "unreadable": []
+}
