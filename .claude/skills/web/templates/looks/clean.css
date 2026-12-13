@@ -1,0 +1,10 @@
+.eyebrow::before { content: ""; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--accent); }
+.hero { background: var(--ground); }
+.hero-art-drawn { background: var(--soft); border: 1px solid var(--line); }
+.art-shape-1 { opacity: 0.14; }
+.art-badge { border-radius: 30%; }
+.card { transition: border-color 0.15s, box-shadow 0.15s; }
+.card:hover { border-color: var(--line-strong); box-shadow: var(--shadow-lg); }
+.trust { background: var(--ground); }
+.section-soft .card, .section-soft .info-block, .section-soft .faq-item { border-color: transparent; }
+.page-hero { background: var(--soft); }

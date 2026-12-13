@@ -1,0 +1,39 @@
+body { background: var(--ground); }
+.eyebrow { gap: 0.4em; font-family: var(--font-head); font-size: var(--step-1); font-style: italic; font-weight: 500; letter-spacing: 0; text-transform: none; }
+h1, h2 { font-optical-sizing: auto; }
+.brand-mark { border-radius: 50%; font-family: var(--font-head); }
+.site-nav a[aria-current="page"] { background: transparent; box-shadow: inset 0 -2px 0 var(--accent); border-radius: 0; }
+.hero-art, .hero-art img { border-radius: 999px 999px var(--radius-lg) var(--radius-lg); }
+.hero-art img, .hero-art-drawn { aspect-ratio: 4 / 4.4; }
+.hero-art-drawn { background: var(--accent-soft); }
+.art-shape-1 { opacity: 0.2; }
+.art-shape-2 { opacity: 0.14; }
+.art-badge { top: 19%; right: 50%; border-radius: 50%; transform: translateX(50%); }
+.info-card { left: 50%; width: max-content; max-width: 84%; border-radius: 18px; transform: translateX(-50%); }
+@media (max-width: 520px) {
+  .hero-art img, .hero-art-drawn { aspect-ratio: 4 / 4.2; }
+  .info-card { left: 6%; right: 6%; width: auto; transform: none; }
+}
+.trust { border: 0; background: var(--soft); }
+.trust-list .icon { padding: 0.3rem; width: 1.9rem; height: 1.9rem; border-radius: 50%; background: var(--surface); }
+.section-head { margin-inline: auto; text-align: center; }
+.section-head .section-sub { margin-inline: auto; }
+.split .section-head, .split-copy .eyebrow { text-align: left; }
+.section-more { text-align: center; }
+.card, .info-block, .service, .contact-card, .faq-item, .post-list li { border-color: transparent; }
+@media (min-width: 640px) {
+  .card { text-align: center; align-items: center; }
+}
+.card-icon { border-radius: 50%; }
+.split-media img { border-radius: var(--radius-lg) var(--radius-lg) var(--radius-lg) 6px; }
+.quote-panel { border-radius: var(--radius-lg) var(--radius-lg) 6px var(--radius-lg); }
+.quote-panel blockquote { font-style: italic; font-weight: 500; }
+.faq-item summary { font-family: var(--font-head); font-weight: 600; }
+.cta-inner { text-align: center; justify-items: center; }
+.cta-inner .actions { justify-content: center; }
+@media (min-width: 900px) {
+  .cta-inner { grid-template-columns: 1fr; }
+}
+.page-hero { border-bottom: 0; text-align: center; }
+.page-hero h1, .page-hero .lead { margin-inline: auto; }
+.site-footer { border-radius: 36px 36px 0 0; }

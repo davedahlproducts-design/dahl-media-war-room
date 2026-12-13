@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{TITLE}}</title>
+  <meta name="description" content="{{DESCRIPTION}}">
+  <meta name="theme-color" content="{{THEME}}">
+  <link rel="icon" href="{{ROOT}}favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="{{ROOT}}images/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{TITLE}}">
+  <meta property="og:description" content="{{DESCRIPTION}}">
+  <meta property="og:image" content="{{ROOT}}images/social.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="{{ROOT}}style.css">
+{{HEAD_EXTRA}}</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="{{ROOT}}index.html">{{BRAND}}</a>
+      <nav class="site-nav" aria-label="Main">
+{{NAV}}
+      </nav>
+{{HEADER_ACTION}}
+    </div>
+  </header>
+
+  <main id="main"{{MAIN_CLASS}}>
+{{MAIN}}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="{{ROOT}}index.html">{{BRAND}}</a>
+          <p class="footer-line">{{FOOTER_LINE}}</p>
+        </div>
+        <div>
+          <h2 class="footer-title">{{VISIT_TITLE}}</h2>
+          {{FOOTER_VISIT}}
+        </div>
+        <div>
+          <h2 class="footer-title">Contact</h2>
+          <ul>
+            {{FOOTER_CONTACT}}
+          </ul>
+        </div>
+      </div>
+      <p class="footer-base">&copy; {{YEAR}} {{NAME}}</p>
+    </div>
+  </footer>
+</body>
+</html>
