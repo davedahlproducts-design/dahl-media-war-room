@@ -155,12 +155,16 @@ Our directions are 5 to 10 drops per use. How long a 100 mL bottle lasts depends
 
 **Sources**
 
-- FDA, Summary of Cosmetics Labeling Requirements: https://www.fda.gov/cosmetics/cosmetics-labeling-regulations/summary-cosmetics-labeling-requirements
-- FDA, Cosmetics Labeling Claims: https://www.fda.gov/cosmetics/cosmetics-labeling/cosmetics-labeling-claims
-- Health Canada, Cosmetic advertising, labelling and ingredients: https://www.canada.ca/en/health-canada/services/cosmetics/cosmetic-advertising-labelling-ingredients.html
-- Biomolecules (2025), review of PDRN and polynucleotides: https://www.mdpi.com/2218-273X/15/1/148
-- Journal of Cosmetic Dermatology (2025), The Effectiveness of Polynucleotides in Esthetic Medicine: A Systematic Review: https://pubmed.ncbi.nlm.nih.gov/39645667/
-- Pharmaceutics (2025), paper noting limits on PDRN skin penetration: https://www.mdpi.com/1999-4923/17/9/1136
+[[OPEN AND CONFIRM BEFORE PUBLISHING. Nobody on the team has opened these pages. For each one, a person opens the link, confirms the sentence in the article that cites it, and removes the sentence if it cannot be confirmed. Delete this note and the bracketed tags below when done.]]
+
+- FDA, Summary of Cosmetics Labeling Requirements: https://www.fda.gov/cosmetics/cosmetics-labeling-regulations/summary-cosmetics-labeling-requirements [open and confirm before publishing: descending order; 1% or less in any order]
+- FDA, Cosmetics Labeling Claims: https://www.fda.gov/cosmetics/cosmetics-labeling/cosmetics-labeling-claims [open and confirm before publishing: the cosmetic and drug line]
+- Health Canada, Cosmetic advertising, labelling and ingredients: https://www.canada.ca/en/health-canada/services/cosmetics/cosmetic-advertising-labelling-ingredients.html [open and confirm before publishing: INCI names, descending order, the 1% rule]
+- Biomolecules (2025), review of PDRN and polynucleotides: https://www.mdpi.com/2218-273X/15/1/148 [open and confirm before publishing: 50 to 1,500 kilodaltons; PDRN and PN used as synonyms]
+- Journal of Cosmetic Dermatology (2025), The Effectiveness of Polynucleotides in Esthetic Medicine: A Systematic Review: https://pubmed.ncbi.nlm.nih.gov/39645667/ [open and confirm before publishing: that the studies covered are of injected products]
+- Pharmaceutics (2025), paper noting limits on PDRN skin penetration: https://www.mdpi.com/1999-4923/17/9/1136 [open and confirm before publishing: molecular weight and charge restrict penetration]
+
+Also confirm from an opened source, or cut: "Sodium DNA" and "Hydrolyzed DNA" as the usual label names.
 
 *Editor's note, not for publication:* the "7 of 16 serums state no PDRN amount" figure is left out of this article on purpose. The SEO Specialist traced it to an EvenSkyn roundup (https://www.evenskyn.com/blogs/skin-beautyarticles/best-pdrn-serums-and-creams-2026), a company that sells its own PDRN products, and found another source that contradicts it on Medicube. The cross-brand comparison belongs in the SEO Specialist's Dec 15 article, where each brand's own listing is re-read and dated.
 
@@ -168,14 +172,12 @@ Our directions are 5 to 10 drops per use. How long a 100 mL bottle lasts depends
 
 ## 2. Article B
 
-**Role in the keyword map:** the main routine article. The SEO Specialist's map gives "3 step Korean skincare routine" and "minimalist Korean skincare routine" to the existing URL /blogs/journal/3-step-korean-skincare-routine and marks that June article "rewrite in place, keep URL". This article is that rewrite. It is also the written match for Video 5. The unpublished draft `3-step-korean-skincare-routine-simple` is then not needed as a second page: take anything useful from it into this text and delete the draft.
-**SEO title, the SEO Specialist's (34 characters, 50 with the suffix):** The 3-Step Korean Skincare Routine
-**Alternative if the owner prefers the age angle in the title (41, 57 with the suffix):** Korean Skincare Routine After 40: 3 Steps
+**Role in the keyword map:** the "after 40" routine article, at its own new URL. The existing June article at /blogs/journal/3-step-korean-skincare-routine stays the general routine page and is handled by the SEO part (the draft `3-step-korean-skincare-routine-simple` is pasted there after a claims read). This article is separate from it, keeps "after 40" in its title and H1, and links to it. It is the written match for Video 5 when that video is made in January.
+**SEO title (41 characters, 57 with the suffix):** Korean Skincare Routine After 40: 3 Steps
 **Meta description (about 140 characters):** A three-step Korean skincare routine for skin after 40: cleanse, treat, seal. What each step is for, what to skip, and what no serum can do.
-**URL:** https://myglassierskin.com/blogs/journal/3-step-korean-skincare-routine (existing; keep the handle; replace the body; keep one H1)
-**Publish:** Tue Dec 22, the day before Video 5.
-**Boundary with the SEO Specialist's Dec 21 article "PDRN Serum After 40":** that one is about the ingredient after 40 and links here for the routine; this one is about the routine and links there for the ingredient.
-**Structured data:** Article + FAQPage + Person, plus VideoObject once Video 5 is live.
+**URL (new):** /blogs/journal/korean-skincare-routine-after-40
+**Publish:** Thu Dec 17 (the Reality Checker's schedule), only after a person has opened and confirmed the six outbound links.
+**Structured data:** Article + FAQPage + Person.
 **Word count:** about 1,650 (estimate)
 
 ---

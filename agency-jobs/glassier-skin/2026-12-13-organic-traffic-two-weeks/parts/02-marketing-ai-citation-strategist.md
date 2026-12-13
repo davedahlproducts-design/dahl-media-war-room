@@ -69,17 +69,19 @@ Glassier Skin is currently invisible to AI answer engines: the brief records no 
 
 All journal URLs begin https://myglassierskin.com/blogs/journal/. Where this list differs from the tables above, this list wins.
 
-| Prompts | Cited page, now that the team's work is known |
+| Prompts | Cited page, after the Reality Checker's reconciled schedule (round three) |
 |---|---|
-| 4 (Glassier vs Medicube), 6 and 9 (which serums state an amount) | The PR Manager's dated "PDRN label check" page. One page should hold the comparison, so the fact sheet table, the label check and any article all show the same figures and the same "checked on" date |
-| 7 and 8 (is 1% a lot, what 10,000 ppm means) | The Content Creator's Article A (what 1% / 10,000 ppm PDRN means and how to read a label), with answer block Q2 as its first paragraph. The Video Specialist's label video should be embedded on it and say the same sentence aloud |
-| 13 and 14 (routine after 40, 3-step routine) | The Content Creator's Article B (three-step Korean routine after 40) for prompt 13; /blogs/journal/3-step-korean-skincare-routine for prompt 14, once its calmer draft (3-step-korean-skincare-routine-simple) replaces the June version. Answer block Q9 goes on Article B |
-| 17 (what is PDRN) | /blogs/journal/what-is-salmon-dna-pdrn is a June article with stronger claims; until it is rewritten, the better target is /blogs/journal/salmon-dna-for-your-face-what-pdrn-really-does-and-what-it-cant. Answer block Q3 goes there |
+| 3 (reviews) | Held. No page is pointed at reviews, no link to /pages/real-results is added and no rating markup is used until the owner has checked in Judge.me how the 621 reviews arrived |
+| 4 (Glassier vs Medicube), 6 and 9 (which serums state an amount), 10 (price per mL across brands) | The label check page, planned Jan 4 at the SEO Specialist's URL, with each brand's own listing opened and dated. It is the only page that compares brands. The fact sheet no longer carries a competitor table. Nothing answers these prompts inside the window |
+| 7 and 8 (is 1% a lot, what 10,000 ppm means) | The label guide, /blogs/journal/how-to-read-a-pdrn-serum-label (Content Creator's Article A, planned Dec 22, gated on the manufacturer's answer). Its own FAQ answer is answer block Q2. The label video (Video 3) is embedded on it |
+| 13 (routine after 40) | /blogs/journal/korean-skincare-routine-after-40 (Content Creator's Article B, planned Dec 17). Answer block Q9 goes on this page only |
+| 14 (3-step routine) | /blogs/journal/3-step-korean-skincare-routine, once its calmer draft has passed a claims read and been pasted in (Dec 16) |
+| 17 (what is PDRN) | /blogs/journal/salmon-dna-for-your-face-what-pdrn-really-does-and-what-it-cant. The June article what-is-salmon-dna-pdrn is unpublished and redirected to it. Answer block Q3 goes there |
 | 18 (PDRN with niacinamide or retinol) | /blogs/journal/pdrn-vs-niacinamide-use-together, with answer block Q8. Second source: /blogs/journal/how-to-use-pdrn-serum-and-what-to-pair-it-with |
-| 20 (serum versus injections) | /blogs/journal/salmon-dna-for-your-face-what-pdrn-really-does-and-what-it-cant, and the metro pages in section 7 |
-| Answer block Q4 and Q7 (how to use, how long a bottle lasts) | Also add to /blogs/journal/how-to-use-pdrn-serum-and-what-to-pair-it-with and /blogs/journal/how-much-serum-should-you-use |
+| 20 (serum versus injections) | /blogs/journal/salmon-dna-for-your-face-what-pdrn-really-does-and-what-it-cant. The one Bay Area page, if approved, is January |
+| Answer block Q4 (how to use) | Product page only. Amount per use is "5 to 10 drops" everywhere; no bottle-life figure anywhere |
 
-One rule across the team: an AI engine that finds two different answers on the same site tends to quote neither or the wrong one. The fact sheet, Article A, the label check page, the press release and the video scripts must give the same wording for the 1% figure, the same prices and the same unnumbered "peptides".
+One rule across the team: an AI engine that finds two different answers on the same site tends to quote neither or the wrong one. The fact sheet, the label guide, the label check page, the press release and the video scripts must give the same wording for the PDRN amount (and none of them states it before the manufacturer's written answer), the same prices, the same "5 to 10 drops" and the same "10 peptides".
 
 How to use this table: prompts 1, 2, 5, 7, 10 and 19 are where a small brand can be the best available source, so the fact sheet and the "Is 1% PDRN a lot" piece come first. For 6, 9 and the "best" style prompts, the engines mostly lift from roundups, Reddit and YouTube (section 5), so the on-site page is the reference those third parties can check, not the thing that wins alone.
 
@@ -518,7 +520,7 @@ Structure for the San Francisco Bay Area page (and for each later metro, with it
 
 Markup: Article with datePublished and dateModified, and the same Organization as the home page as publisher. Do not add LocalBusiness markup, a city address, or any "serving San Francisco" claim: the brand has no location there, and markup that implies one is false.
 
-What makes each metro page different from the others, so they are not doorway pages: its own clinic price table, its own range, and anything locally specific (for example how many clinics publish prices at all). If a metro page cannot be filled with its own real data, it should not be published.
+Round three (Reality Checker fix 9): one Bay Area page only, in January, at the SEO Specialist's URL /pages/pdrn-treatments-san-francisco-bay-area, once eight clinic prices and the regulators' own pages have been opened. Plan for 6 hours of research. No second metro page is pre-approved; decide after eight weeks of Search Console data. If the page cannot be filled with its own real data, it should not be published.
 
 ### Microneedling wording that stays on the cautious side
 

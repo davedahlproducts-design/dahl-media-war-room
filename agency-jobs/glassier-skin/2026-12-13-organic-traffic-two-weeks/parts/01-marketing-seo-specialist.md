@@ -418,7 +418,7 @@ Rules for all of the articles below (January): cosmetic language only (hydrates,
   3. The honest reading: per mL, Glassier and Medicube cost about the same. The differences are bottle size, upfront cost, and what each label states.
   4. Who should choose Medicube (wants to try PDRN for about $24, likes the brand's wider range).
   5. Who should choose Anua (already uses Anua, wants a capsule-style hydrating serum).
-  6. Who should choose Glassier (wants one large bottle, a stated 1% on the label, no added fragrance, a 90-day guarantee).
+  6. Who should choose Glassier (wants one large bottle, no added fragrance, a 90-day guarantee; and a stated amount on the label only if gate 1 has been cleared and in the manufacturer's wording).
   7. What none of the three can promise: these are cosmetics, results vary, patch test.
   8. FAQ: Is Medicube or Anua better for dry skin? Which is the better value? Can I use two PDRN serums together?
 - Internal links: article A ("which PDRN serums state their percent"), article C ("is a 100 mL serum worth it"), product page, `/pages/pdrn-ingredient-report`.
@@ -442,7 +442,7 @@ Rules for all of the articles below (January): cosmetic language only (hydrates,
 
 ### Article D: PDRN serum after 40 (round two: not published separately)
 
-The Content Creator's "three-step Korean routine after 40" article covers this reader, and two articles for her would compete with each other. The outline below is kept only as a checklist: points 1, 5 and 6 and the FAQ questions should appear in the Content Creator's article, and the URL below is not created.
+The Content Creator's article at `/blogs/journal/korean-skincare-routine-after-40` ("Korean Skincare Routine After 40: 3 Steps", Dec 17) covers this reader, and two articles for her would compete with each other. The outline below is kept only as a checklist: points 1, 5 and 6 and the FAQ questions should appear in the Content Creator's article, and the URL below is not created.
 
 - URL (not created): `/blogs/journal/pdrn-serum-after-40`
 - Title (35): `PDRN Serum After 40: What to Expect`
@@ -489,11 +489,11 @@ The Content Creator's "three-step Korean routine after 40" article covers this r
   6. Is it sticky? What is the texture like? (`{{OWNER}}`)
   7. Where is it made? (Korea, per the brief.)
   8. What is in it? (Full ingredient list exactly as printed on the pack. Sodium hyaluronate, not "8 forms of hyaluronic acid".)
-  9. What is the micro-stamp set and do I have to use it? (Describe what is in the box and that it is optional. No "absorbs deeper" claim; the brief flags "40x deeper" as a claim to avoid.)
+  9. Gated, and left out until the owner says what the micro-stamp is: "What is the micro-stamp set and do I have to use it?" If it is ever answered: what is in the box, that it is optional, and no "absorbs deeper" claim.
   10. What if it does not suit me? (90-day money-back guarantee, with the real conditions: `{{OWNER}}`.)
 - Internal links: `/blogs/journal/how-to-use-pdrn-serum-and-what-to-pair-it-with` (for "can I use it with retinol or vitamin C", which this article does not answer), `/pages/sensitive-skin`, `/pages/routine-guide`, article E, refund policy, product page.
 
-**Links back into the six:** once published, add a link to article A from `/pages/pdrn-ingredient-report`, to article D from `/pages/women-in-their-40s`, to article F from the product page ("common questions"), and to articles B and C from article A, so none of the six is itself orphaned. The Journal index lists them automatically.
+**Links back into the new articles:** in the window, link `/pages/women-in-their-40s` to `/blogs/journal/korean-skincare-routine-after-40`, and `/pages/pdrn-ingredient-report` to `/blogs/journal/how-to-read-a-pdrn-serum-label` once each is live. In January, as each goes live: article A from `/pages/pdrn-ingredient-report`, article F from the product page ("common questions"), and articles B and C from article A, so none is orphaned. Never link to a URL that is not live yet. The Journal index lists them automatically.
 
 ---
 
@@ -506,7 +506,9 @@ The Content Creator's "three-step Korean routine after 40" article covers this r
 - What is left, and is legitimate: a small number of pages that are each a real local reference for people researching clinic treatments in that metro, and that say honestly where a cosmetic serum does and does not fit. The searcher is looking for a clinic. Most will not buy a serum. The return is being a useful source that local press, clinics' clients and AI answer engines can quote, plus a share of readers who decide a clinic is not for them yet.
 - Product claims on these pages stay cosmetic: the serum hydrates and improves the look and feel of skin. It is not a treatment, not an alternative to one, and not an aftercare product. No "absorbs deeper", no "clinic results at home".
 
-### 4.2 Metro page one: San Francisco Bay Area
+### 4.2 The one metro page: San Francisco Bay Area (January)
+
+Round three: this page is January work, published only when the research below is complete (plan about 6 hours). It is the only metro page proposed. See "Metros two to five" below for why no others are approved in advance.
 
 - URL: `/pages/pdrn-treatments-san-francisco-bay-area`
 - Title (40, total 56): `PDRN Facials in the Bay Area: Cost Guide`
