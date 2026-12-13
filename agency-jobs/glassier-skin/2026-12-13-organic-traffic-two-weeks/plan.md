@@ -51,7 +51,7 @@ The site is not found because of plumbing: no real home title or description, no
 - 21-row keyword map
 - Six article outlines, a Bay Area page spec and a five-point test for any city page
 
-After reading the others: Re-cut the schedule to six pieces, used the confirmed URLs and prices, and added the city and clinic-treatment section.
+After reading the others: Re-cut the schedule to six pieces, used the confirmed URLs and prices, and added the city and clinic-treatment section. After the check: applied the Reality Checker's fixes, held 1% PDRN, the review count and the micro-stamp out of publishable copy, and moved to the reconciled schedule.
 
 The full part: parts/01-marketing-seo-specialist.md
 
@@ -67,7 +67,7 @@ The brand is invisible to AI engines today. Brand-name questions can be answered
 - Weekly citation test
 - City prompts and the PDRN Index template
 
-After reading the others: Used confirmed prices, re-pointed prompts at real URLs, added city and clinic prompts and the Index method.
+After reading the others: Used confirmed prices, re-pointed prompts at real URLs, added city and clinic prompts and the Index method. After the check: applied the Reality Checker's fixes, held 1% PDRN, the review count and the micro-stamp out of publishable copy, and moved to the reconciled schedule.
 
 The full part: parts/02-marketing-ai-citation-strategist.md
 
@@ -82,7 +82,7 @@ Two publish-ready articles: how to read a PDRN label (ppm vs percent) and a thre
 - 12 social captions
 - Five article briefs including the Bay Area page and the PDRN Index
 
-After reading the others: Filled internal links with confirmed URLs, fixed prices, and rebuilt the calendar as the team calendar.
+After reading the others: Filled internal links with confirmed URLs, fixed prices, and rebuilt the calendar as the team calendar. After the check: applied the Reality Checker's fixes, held 1% PDRN, the review count and the micro-stamp out of publishable copy, and moved to the reconciled schedule.
 
 The full part: parts/03-marketing-content-creator.md
 
@@ -97,7 +97,7 @@ One honest story: a Korean-made PDRN serum that states its concentration on the 
 - Seeding plan with disclosure wording
 - PDRN Index as a press asset with a Bay Area pitch
 
-After reading the others: Aligned prices, pointed pitches at the fact sheet, added the PDRN Index section.
+After reading the others: Aligned prices, pointed pitches at the fact sheet, added the PDRN Index section. After the check: applied the Reality Checker's fixes, held 1% PDRN, the review count and the micro-stamp out of publishable copy, and moved to the reconciled schedule.
 
 The full part: parts/04-support-pr-communications-manager.md
 
@@ -112,7 +112,7 @@ A new channel with search-led videos on questions a new channel can show for. A 
 - Upload schedule
 - Embed and video markup
 
-After reading the others: Filled real article links, fixed prices in the script, added the clinic-treatment video.
+After reading the others: Filled real article links, fixed prices in the script, added the clinic-treatment video. After the check: applied the Reality Checker's fixes, held 1% PDRN, the review count and the micro-stamp out of publishable copy, and moved to the reconciled schedule.
 
 The full part: parts/05-marketing-video-optimization-specialist.md
 
@@ -127,7 +127,7 @@ Reddit will not send meaningful traffic in two weeks. One disclosed founder acco
 - Moderator message
 - What not to do
 
-After reading the others: Mapped questions to articles and videos, and said plainly that city subreddits and local groups are not appropriate.
+After reading the others: Mapped questions to articles and videos, and said plainly that city subreddits and local groups are not appropriate. After the check: applied the Reality Checker's fixes, held 1% PDRN, the review count and the micro-stamp out of publishable copy, and moved to the reconciled schedule.
 
 The full part: parts/06-marketing-reddit-community-builder.md
 

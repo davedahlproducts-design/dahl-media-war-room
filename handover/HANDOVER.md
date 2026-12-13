@@ -19,9 +19,10 @@ Note: the owner sometimes says "Glacier Skin / myglacierskin.com". The real bran
 | Site audit (50 pages read, 47 checked against 31 Google rules: 18 pass, 13 fail) | Done |
 | Business brief | Done |
 | Round one: six specialists each wrote their part | Done |
-| Round two: each revises against the others and the owner's city direction | Done for SEO, AI citations, PR, YouTube, Reddit. The content writer was still rebuilding the single team calendar when this was written; check `parts/03` for a Dec 14 to 27 calendar that includes the videos and the pitch wave |
-| Reality Checker review of all parts | Not started |
-| One plan page (plan.html) with the dated plan and approvals | Not started |
+| Round two: each revised against the others and the owner's city direction | Done |
+| Reality Checker review of all parts | Done. Verdict: needs work as first written; it gave one reconciled schedule and a cut list |
+| Checker's fixes applied by each specialist | Done, all six parts |
+| One plan page (`plan.html`, same as text in `plan.md`) | Done |
 | Anything published, sent, posted or bought | Nothing. Every item waits for the owner's yes |
 
 ## Facts confirmed from Shopify and the crawl (2026-12-13)
@@ -39,11 +40,29 @@ Note: the owner sometimes says "Glacier Skin / myglacierskin.com". The real bran
 - **City targeting** (owner named San Francisco, and cities where PDRN and microneedling are searched): pursue it, but not with local map rankings (no physical location) and not with near-identical city pages (doorway pages under Google's spam rules). Instead: three to five genuinely different metro pages for people looking at clinic treatments, starting with the San Francisco Bay Area, each with real published clinic prices; a "PDRN Index" data story ranking US metros by search interest; and cautious microneedling content.
 - Skills and agents are saved in the GitHub repo so Claude Code sessions can reuse them.
 
-## The SEO specialist's re-cut schedule (round two, not yet approved)
+## The plan for Dec 14 to Dec 27 (the Reality Checker's reconciled schedule)
 
-Six pieces in the window: Dec 15 routine-after-40 article; Dec 17 and Dec 19 two SEO articles; Dec 21 the 1% / ppm label article (only if the manufacturer has answered, otherwise a fallback article); Dec 23 "PDRN serum vs salmon DNA facial vs Rejuran"; Dec 26 the San Francisco Bay Area page (only if the clinic price research is done). Three more articles move to Jan 4, 7 and 11.
+The full plan asked for about 95 to 120 founder hours; a realistic two weeks is 25 to 30. The cut-down plan is two articles and two videos in the window, with everything else in January. Expect organic search to still be close to zero on Dec 27: the window fixes what blocks listing and gets the first pieces indexed.
 
-It also proposes cutting 27 journal articles to 22 by redirecting five June articles into newer ones. That retires both June founder-story posts in favour of `why-we-built-glassier-skin`. This is the owner's call.
+"Gate 1" is the manufacturer's written answer on what the 1% refers to and the printed ingredient name.
+
+| Day | What happens | Gated on |
+|---|---|---|
+| Mon Dec 14 | Email the manufacturer. Check how the 621 reviews arrived. Decide compare-at prices and the trademark symbol. Connect Search Console and Bing. Add the 404 redirect. Remove the four strong home page claims. Baseline AI citation test (10 prompts). | Nothing |
+| Tue Dec 15 | Ten titles and descriptions. Menu and footer without "Results". Product markup without a rating. Four June articles redirected. | Owner's yes |
+| Wed Dec 16 | Claims read and one-heading fix on the nine live pages that take most of today's traffic. Read the three drafts, paste two in place, publish the retinol draft with its redirect. | Each draft passes a claims read |
+| Thu Dec 17 | Publish "Korean Skincare Routine After 40: 3 Steps" at /blogs/journal/korean-skincare-routine-after-40. Create the YouTube channel, film Video 1. Open the founder Reddit account, send the moderator message. | Six source links opened |
+| Fri Dec 18 | Fact sheet page and home page markup. LinkedIn page. First Google Trends export. | Gate 1; trademark symbol settled |
+| Sat Dec 19 | Video 1 "What Is PDRN?" with Short 1. | |
+| Mon Dec 21 | Citation test week 1. Film Video 3 (or 2). Founder post on the founder's own Reddit profile. | Video 3 needs gate 1 |
+| Tue Dec 22 | Publish "How to Read a PDRN Serum Label: ppm vs %" at /blogs/journal/how-to-read-a-pdrn-serum-label. Second Trends export. | Gate 1; source links opened |
+| Wed Dec 23 | Video 3 with Short 5 (or Video 2 with Short 3). The one email. Ingredient database submissions. | Gate 1; list consent |
+| Dec 17 to 23 | Reddit 15 minutes a day, comments only, no links. Up to three social posts. | First to cut |
+| Sun Dec 27 | Fortnight review. Citation test week 2 on Dec 28. | |
+
+January: Jan 4 the label check page; Jan 5 to 7 the single press wave, plus the PDRN Index if two clean Trends exports exist; then the remaining articles and videos, five seeded bottles, one San Francisco Bay Area page (no go-ahead yet for more cities), and the clinic-treatment article and video once the micro-stamp question is closed.
+
+The SEO plan cuts 27 journal articles to 22 by redirecting five June articles into newer ones. That retires both June founder-story posts in favour of `why-we-built-glassier-skin`. This is the owner's call.
 
 ## Open questions only the owner can answer
 
@@ -70,6 +89,8 @@ These block the most work, in this order:
 | `parts/04-support-pr-communications-manager.md` | Press release, 25-outlet list, three pitches, 15-source link plan, seeding plan with disclosure wording, PDRN Index as a press asset with a Bay Area pitch |
 | `parts/05-marketing-video-optimization-specialist.md` | Channel setup, seven long videos with one full script, 14 Shorts, upload schedule, embed and video markup |
 | `parts/06-marketing-reddit-community-builder.md` | 10 communities with a post/comment/stay-out call, 15 audience questions mapped to content, founder profile, schedule, five comments and two founder posts written out |
+| `parts/07-testing-reality-checker.md` | The checker's verdict, every fix, the reconciled schedule, and one de-duplicated list of what needs the owner's yes |
+| `plan.md` / `plan.html` | The one plan page: schedule, each part's deliverables, approvals |
 | `web-report.md` | The site audit, rule by rule |
 
 ## Limits to know before relying on the parts
@@ -77,16 +98,18 @@ These block the most work, in this order:
 - The specialists could not open myglassierskin.com, Reddit or most outside sites from their own sessions. Their research came from search results. Outbound source links, competitor prices, outlet lists and subreddit rules each need a click-check before use. Each part marks what it could not verify.
 - The clinic price range in the clinic video ("about $200 to $900 a session") is unchecked.
 - No AI engine was queried for a baseline. The first weekly citation test is the baseline.
-- Nothing here has been reviewed by the Reality Checker yet.
+- Each specialist applied the checker's fixes to its own file, but nobody has re-checked the parts after those edits. Read `parts/07` alongside any part before using its copy.
+- The product markup's organization ID strings must be swapped for the exact ones in the AI citation part before pasting.
+- PDRN sits fifth in the ingredient list, above the solvents; ask the manufacturer to explain that in the same email as the 1% question.
 - Honest expectation the team gave: in two weeks, a brand-name search should start returning the site and the new pages should be indexed. Rankings for broad terms, press coverage and Reddit traffic will take longer. Nothing is promised.
 
 ## What comes next, in order
 
-1. Confirm the content part finished its round-two revision (its calendar should be the single team calendar).
-2. Run the Reality Checker over all six parts and the brief; send each fix to the part it belongs to.
-3. Build the one plan page: the plan by day, each part's deliverables, and the list of what needs the owner's yes with cost.
-4. Owner answers the open questions above, starting with the manufacturer email.
-5. On each yes: site fixes first (titles, descriptions, menu, redirect, product markup, home page claims), then the fact sheet page, then articles and videos by the calendar, then the first pitch wave.
+1. Owner answers the open questions, starting with the manufacturer email on Dec 14 (what the 1% refers to, the printed ingredient name, which ten peptides the claim counts, why PDRN sits fifth in the list).
+2. Owner says yes or no to each item in the approvals list in `plan.md`.
+3. On each yes, follow the schedule above: site fixes first, then the fact sheet, the two articles and the two videos.
+4. Before anything is published, open and confirm every outside source link in that piece.
+5. January: the press wave, the Bay Area page and the rest.
 
 ## Project instructions (paste into the Cowork project)
 
