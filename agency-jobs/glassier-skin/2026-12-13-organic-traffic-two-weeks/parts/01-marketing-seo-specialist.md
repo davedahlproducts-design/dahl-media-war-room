@@ -72,9 +72,10 @@ Character counts are mine, counted by hand. "Total" is typed title plus the 16-c
 - Description (154): `Glassier Skin was started by Dave and Nicole Dahl in Canada to sell one Korean-made PDRN serum instead of a 14-bottle shelf. Read why and how to reach us.`
 - Owner to confirm "in Canada" is how they want it said.
 
-**PDRN ingredient report: `/pages/pdrn-ingredient-report`** (owns: "1% PDRN", "10,000 ppm PDRN", "PDRN concentration")
-- Title (41, total 57): `PDRN Ingredient Report: Our 1% PDRN Serum` (changed in round two from "What 1% PDRN Means", so it does not share a primary search with the Content Creator's article on what 1% / 10,000 ppm means and how to read a label. The report is about this bottle; their article is about reading any label.)
-- Description (156): `What PDRN is, where salmon DNA comes in, and what 1% (10,000 ppm) on a label means. A plain ingredient report, with the limits of what a cosmetic can claim.`
+**PDRN ingredient report: `/pages/pdrn-ingredient-report`** (owns: what is in this bottle. After gate 1, also "1% PDRN serum")
+- Title (43, total 59): `PDRN Ingredient Report: What's in Our Serum`. The Reality Checker's wording was "What Is in Our Serum", which is 44 characters and 60 with the suffix; the contraction keeps it under 60. The report is about this bottle; the Content Creator's label guide is about reading any label.
+- Description (144): `What PDRN is, where salmon DNA comes in, and what else is in our serum. A plain ingredient report, with the limits of what a cosmetic can claim.`
+- After gate 1: title `PDRN Ingredient Report: Our 1% PDRN Serum` (41).
 
 **Routine guide: `/pages/routine-guide`** (owns: "how to use" this serum. It must not compete with the article `/blogs/journal/3-step-korean-skincare-routine`, which owns "3 step Korean skincare routine")
 - Title (42, total 58): `How to Use the Serum: Cleanse, Treat, Seal`
@@ -85,9 +86,9 @@ Character counts are mine, counted by hand. "Total" is typed title plus the 16-c
 - Title (38, total 54): `7 Reasons Busy Moms Use One PDRN Serum`
 - Description (150): `Seven reasons busy moms pick a one-serum routine: three steps, one 100 mL bottle, no added fragrance, free shipping and a 90-day money-back guarantee.`
 
-**Women in their 40s: `/pages/women-in-their-40s`** (commercial page. The new article "PDRN Serum After 40" owns the informational search, so this title leaves "PDRN after 40" alone)
+**Women in their 40s: `/pages/women-in-their-40s`** (commercial page. The Content Creator's article at `/blogs/journal/korean-skincare-routine-after-40` owns the informational search, so this title leaves "routine after 40" and "PDRN after 40" alone)
 - Title (42, total 58): `7 Reasons Women in Their 40s Use One Serum`
-- Description (154): `Seven reasons women in their 40s choose one Korean serum with 1% PDRN, niacinamide and peptides to hydrate and improve the look of skin. 90-day guarantee.`
+- Description (154): `Seven reasons women in their 40s choose one Korean serum with PDRN, niacinamide and 10 peptides to hydrate and improve the look of skin. 90-day guarantee.`
 
 **Sensitive skin: `/pages/sensitive-skin`** (owns: "PDRN serum no fragrance", "simple serum sensitive skin")
 - Title (39, total 55): `One Serum for Sensitive Skin: 7 Reasons`
@@ -96,7 +97,7 @@ Character counts are mine, counted by hand. "Total" is typed title plus the 16-c
 
 **Busy professionals: `/pages/busy-professionals`**
 - Title (42, total 58): `7 Reasons Busy Professionals Use One Serum`
-- Description (149): `Seven reasons busy professionals swap a crowded shelf for one serum: a 3-step routine, 1% PDRN on the label, 100 mL, free shipping, 90-day guarantee.`
+- Description (158): `Seven reasons busy professionals swap a crowded shelf for one serum: a 3-step routine, one 100 mL bottle, no added fragrance, free shipping, 90-day guarantee.`
 
 Every description above uses only facts from the brief and stays on the cosmetic side (hydrates, look of skin). None repeats the home page lines flagged in the brief ("repairs", "rebuilds", "clinically studied", "8 forms of hyaluronic acid", "replaces your entire routine").
 
@@ -108,13 +109,14 @@ Every description above uses only facts from the brief and stays on the cosmetic
 |-------|----------|
 | Shop the Serum | `/products/glassier-skin-serum-korean-glass-skin-formula` |
 | How to Use | `/pages/routine-guide` |
-| What Is PDRN | `/pages/pdrn-ingredient-report` |
+| PDRN Report | `/pages/pdrn-ingredient-report` |
 | Journal | `/blogs/journal` |
-| Results | `/pages/real-results` |
 | About | `/pages/about` |
 | Contact | `/pages/contact` |
 
-The logo already links home, so "Home" can go.
+The logo already links home, so "Home" can go. The label is "PDRN Report", not "What Is PDRN", because the November article owns the definition and this page is the report on this bottle.
+
+**"Results" is left out, and no new link goes to `/pages/real-results`.** Until the owner has checked in Judge.me how each of the 621 reviews arrived, the plan must not send more people to that page. This knowingly leaves `/pages/real-results` with no inbound links for now. If the reviews are documented, add "Results" between Journal and About and a "customer results" link near the reviews on the product page. If they cannot be documented, the count comes down and the page is reworked or unpublished.
 
 **Footer menu, column "Who it is for":**
 - Busy moms: `/pages/busy-moms`
@@ -128,18 +130,17 @@ The logo already links home, so "Home" can go.
 
 | From | To | Link words |
 |------|----|-----------|
-| Home, under the hero | `/pages/pdrn-ingredient-report` | "what 1% PDRN means" |
+| Home, under the hero | `/pages/pdrn-ingredient-report` | "PDRN ingredient report" |
 | Home, routine section | `/pages/routine-guide` | "how to use it in three steps" |
 | Home, bottom | `/blogs/journal` | "read the skincare journal" |
 | Product page, description | `/pages/pdrn-ingredient-report` | "PDRN ingredient report" |
 | Product page, description | `/pages/routine-guide` | "how to use the serum" |
-| Product page, near reviews | `/pages/real-results` | "customer results" |
 | Product page, "Who it is for" line | the four "7 reasons" pages | "busy moms", "women in their 40s", "sensitive skin", "busy professionals" |
 | `/pages/about` | `/blogs/journal/why-we-built-glassier-skin` | "the longer founder story" |
 | `/pages/routine-guide` | `/blogs/journal/3-step-korean-skincare-routine` | "the 3-step Korean routine explained" |
 | `/pages/pdrn-ingredient-report` | `/blogs/journal/salmon-dna-for-your-face-what-pdrn-really-does-and-what-it-cant` and `/blogs/journal/how-to-use-pdrn-serum-and-what-to-pair-it-with` | "what salmon DNA PDRN is", "how to use a PDRN serum" |
-| Footer, new column "Guides" | `/pages/glassier-skin-facts` (the AI Citation Strategist's fact sheet), and from section 4 once live: the Bay Area page, the serum-versus-clinic article, the PDRN Index | "Glassier Skin facts", "PDRN treatments in the Bay Area", "serum vs clinic treatments", "PDRN Index" |
-| Every journal article, once in the body and once at the end | product page | "Glassier Skin Salmon DNA PDRN Serum" (vary with "1% PDRN serum, 100 mL") |
+| Footer, new column "Guides" | `/pages/glassier-skin-facts` (the AI Citation Strategist's fact sheet), and from section 4 once live: the Bay Area page, the serum-versus-clinic article, the PDRN Index. Also the PR Manager's `/pages/press` when it exists | "Brand facts", "PDRN treatments in the Bay Area", "serum vs clinic treatments", "PDRN Index", "Press" |
+| Every journal article, once in the body and once at the end | product page | "Glassier Skin Salmon DNA PDRN Serum" (vary with "salmon DNA PDRN serum, 100 mL"; no "1%" in link words until gate 1 is cleared) |
 | Every PDRN article | `/pages/pdrn-ingredient-report` | "PDRN ingredient report" |
 | Every routine article | `/pages/routine-guide` | "how to use the serum" |
 | `/blogs/journal/skincare-routine-by-skin-type` | `/pages/sensitive-skin` | "a simple routine for sensitive skin" |
@@ -162,13 +163,15 @@ The logo already links home, so "Home" can go.
 
 **Round two:** the seven June articles are confirmed by publish date and match the round-one inference. The three drafts are confirmed as calmer rewrites of three of them, so the table now says which draft replaces which article. Two overlaps appeared in the confirmed URL list that round one could not see, and both are resolved here: a November PDRN explainer that covers the same search as the June one (row 1), and a third founder story, `why-we-built-glassier-skin` (rows 6 and 7).
 
+**Condition on all three drafts (from the Reality Checker):** nobody on the team has read them. Each gets a claims read before it is pasted or published. A draft that fails is not used, and its June article is unpublished instead.
+
 **How a draft "replaces" an article:** two ways, chosen per row. *Paste in place* means the draft's text goes into the existing June article (same URL, no redirect needed), and the unpublished draft is then deleted. *Publish and redirect* means the draft is published at its own URL, the June article is unpublished, and a redirect is added from the old URL to the new one. In Shopify a redirect only takes effect once the old URL stops loading, so unpublish first.
 
 | # | URL | Decision | What to do |
 |---|-----|----------|-----------|
 | 1 | `/blogs/journal/what-is-salmon-dna-pdrn` | **Unpublish and redirect** to `/blogs/journal/salmon-dna-for-your-face-what-pdrn-really-does-and-what-it-cant` (changed from "rewrite" in round one) | No draft exists for this one, and the November article already answers the same search at greater length with Article, FAQPage and Person markup. Two pages for "what is salmon DNA PDRN" split what little authority the site has. Move any true, unique paragraph across first, then unpublish and redirect. Give the November article the search title (36): `What Is Salmon DNA PDRN in Skincare?` and make sure its first paragraph answers that question directly. It owns the definition; `/pages/pdrn-ingredient-report` owns "1% / 10,000 ppm". |
 | 2 | `/blogs/journal/what-is-glass-skin-how-to-get-it` | **Replaced by draft `what-is-glass-skin-and-how-to-get-it`: paste in place, keep the June URL, delete the draft** | The two handles differ by one word, so publishing both, or redirecting one to the other, gains nothing. Paste the draft's text into the June article. Owns "what is glass skin". One H1; describe a look (dewy, even-looking, hydrated), never a guaranteed result. Title (36): `What Is Glass Skin and How to Get It` |
-| 3 | `/blogs/journal/3-step-korean-skincare-routine` | **Replaced by draft `3-step-korean-skincare-routine-simple`: paste in place, keep the June URL, delete the draft** | The June handle is the cleaner match for the search, and other pages already link to it. Paste the draft's text in. Make it the main routine article that the other routine articles link up to. One H1, fix the description length. It owns "3 step Korean skincare routine" and "minimalist Korean skincare routine"; `/blogs/journal/do-you-need-10-step-korean-skincare-routine` keeps the "do I need 10 steps" question, and the Content Creator's new "three-step routine after 40" article keeps the age angle (see section 3). Title (34): `The 3-Step Korean Skincare Routine` |
+| 3 | `/blogs/journal/3-step-korean-skincare-routine` | **Replaced by draft `3-step-korean-skincare-routine-simple`: paste in place, keep the June URL, delete the draft** | The June handle is the cleaner match for the search, and other pages already link to it. Paste the draft's text in. Make it the main routine article that the other routine articles link up to. One H1, fix the description length. It owns "3 step Korean skincare routine" and "minimalist Korean skincare routine"; `/blogs/journal/do-you-need-10-step-korean-skincare-routine` keeps the "do I need 10 steps" question, and the Content Creator's article, published at its own new URL `/blogs/journal/korean-skincare-routine-after-40` with the title `Korean Skincare Routine After 40: 3 Steps` (41), keeps the age angle. That article is not this rewrite and does not replace the draft. Title (34): `The 3-Step Korean Skincare Routine` |
 | 4 | `/blogs/journal/retinol-skin-barrier-damage-fix` | **Replaced by draft `retinol-red-dry-skin-what-to-change`: publish the draft, unpublish the June article, redirect old to new** | Here the old handle itself carries the claim ("barrier damage fix"), and the draft's handle is the calmer one, so the new URL is worth the redirect. Check the published draft says nothing about repairing or fixing skin: dryness and tightness some people notice with retinol, gentle routine habits, see a dermatologist if irritation persists. Link it to `/blogs/journal/niacinamide-and-retinol-together` and `/blogs/journal/retinol-for-beginners-how-to-start`, and make sure it does not repeat the beginners article's primary search. Title (39): `Retinol and Dry, Tight Skin: What Helps` |
 | 5 | `/blogs/journal/best-serum-dry-irritated-skin-review` | **Unpublish and redirect** to `/blogs/journal/skincare-routine-for-dry-skin` (target changed from `/pages/sensitive-skin` now that this closer match is confirmed) | No draft replaces it. A brand reviewing its own product as "best", with "the only one that actually fixed it", is a claims and trust risk and a thin page. Nothing to carry over. |
 | 6 | `/blogs/journal/our-story` | **Unpublish and redirect** to `/blogs/journal/why-we-built-glassier-skin` | No draft. With `/pages/about` there are four pages for one search (who is behind Glassier Skin). Copy any unique, true paragraph into the November story first. |
@@ -197,10 +200,13 @@ For the 12 pages with two H1s (about, real-results, the four "7 reasons" pages, 
 ### 1.8 Product page structured data (JSON-LD)
 
 **Before pasting, check two things, or the page will carry two conflicting Product blocks:**
-1. Judge.me can output its own rating markup (its "rich snippets" setting). If it is on, either leave `aggregateRating` out of the block below or turn Judge.me's off. Whether that setting is included on the store's current Judge.me plan is something I could not confirm.
+1. Judge.me can output its own rating markup (its "rich snippets" setting). Turn it off for now: rating markup stays off the site until the owner has documented how the reviews arrived. Whether that setting exists on the store's current Judge.me plan is something I could not confirm.
 2. If the theme's product template has `{{ product | structured_data }}`, the audit would have found Product markup. It did not, so the product page is probably a custom or page-builder template. Paste the block below into a Custom Liquid block on the product template, or into the product section's code.
 
-**Rules for the rating fields:** `ratingValue` and `reviewCount` must match exactly what a visitor sees in the Judge.me widget on the same page, and the reviews must be real reviews collected on this site (the brief has the owner confirming this). If the owner cannot confirm, delete the whole `aggregateRating` object and publish the rest. No individual `review` entries are included, because none may be invented.
+**Round three: the block below has no `aggregateRating`, no PDRN percentage and no FAQPage companion.** These were removed on the Reality Checker's fixes, and I agree with each.
+- Rating: 621 reviews sit against 3 orders in 90 days. Until the owner documents in Judge.me how each review arrived, no rating is marked up. If they are documented as genuine reviews of this product collected on this site, add the object shown under "To add back later" below, with `ratingValue` and `reviewCount` matching the visible widget exactly. No individual `review` entries, because none may be invented.
+- 1% PDRN: gate 1. The description and the `additionalProperty` entry come back only after the manufacturer's written answer.
+- `brand` and `seller` carry `@id` values so they point at the same entity as the AI Citation Strategist's Organization and Brand markup. I could not open part 02 from this session, so the two `@id` values below are the usual pattern: replace them with the exact `@id` strings in part 02's block before pasting.
 
 Placeholders in capitals inside double braces are facts only the owner has.
 
@@ -211,7 +217,7 @@ Placeholders in capitals inside double braces are facts only the owner has.
   "@type": "Product",
   "@id": "https://myglassierskin.com/products/glassier-skin-serum-korean-glass-skin-formula#product",
   "name": "Glassier Skin Salmon DNA PDRN Serum, 100 mL",
-  "description": "Korean-made face serum with 1% PDRN (10,000 ppm) from salmon DNA, niacinamide, sodium hyaluronate and peptides including copper tripeptide-1. No added fragrance. 100 mL. Hydrates and improves the look of skin as the treat step of a 3-step routine.",
+  "description": "Korean-made face serum with salmon DNA PDRN, niacinamide, sodium hyaluronate and 10 peptides including copper tripeptide-1. No added fragrance. 100 mL. Hydrates and improves the look of skin as the treat step of a 3-step routine.",
   "url": "https://myglassierskin.com/products/glassier-skin-serum-korean-glass-skin-formula",
   "image": [
     "{{OWNER: FULL URL OF MAIN PRODUCT IMAGE, SQUARE}}",
@@ -219,6 +225,7 @@ Placeholders in capitals inside double braces are facts only the owner has.
   ],
   "brand": {
     "@type": "Brand",
+    "@id": "https://myglassierskin.com/#brand",
     "name": "Glassier Skin"
   },
   "sku": "{{OWNER: SKU OF THE SINGLE-BOTTLE VARIANT}}",
@@ -232,22 +239,10 @@ Placeholders in capitals inside double braces are facts only the owner has.
   "additionalProperty": [
     {
       "@type": "PropertyValue",
-      "name": "PDRN concentration stated on packaging",
-      "value": "1% (10,000 ppm)"
-    },
-    {
-      "@type": "PropertyValue",
       "name": "Added fragrance",
       "value": "None"
     }
   ],
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "{{OWNER: AVERAGE STAR RATING SHOWN IN THE JUDGE.ME WIDGET, FOR EXAMPLE 4.8}}",
-    "bestRating": "5",
-    "worstRating": "1",
-    "reviewCount": "{{OWNER: CONFIRM THE NUMBER SHOWN IN THE WIDGET; THE BRIEF SAYS 621}}"
-  },
   "offers": {
     "@type": "Offer",
     "url": "https://myglassierskin.com/products/glassier-skin-serum-korean-glass-skin-formula",
@@ -257,6 +252,7 @@ Placeholders in capitals inside double braces are facts only the owner has.
     "itemCondition": "https://schema.org/NewCondition",
     "seller": {
       "@type": "Organization",
+      "@id": "https://myglassierskin.com/#organization",
       "name": "Glassier Skin",
       "url": "https://myglassierskin.com"
     },
@@ -302,15 +298,16 @@ Placeholders in capitals inside double braces are facts only the owner has.
 
 Notes on the block:
 - **Prices (confirmed by the coordinator from Shopify, 2026-12-13):** 1 bottle $79.99, 2 bottles $120.00, 3 bottles $149.99, 4 bottles $189.99. The block marks up the single bottle at `"price": "79.99"`, which is the price a visitor sees first on this URL.
-- **No compare-at price, on purpose.** The store's compare-at prices ($149.99, $299.98, $449.97, $599.96) are unconfirmed as prices the serum ever sold at, so the block has no `priceSpecification`, no strikethrough or list price, and no `priceValidUntil` implying a sale. Do not add them. If an app or the theme outputs its own Product markup with a "was" price, switch that off, or the two blocks will disagree. The same goes for visible "was" prices and percent-off badges, which are the owner's call but carry the same risk (see the owner table).
-- **No peptide count** in the description (11 on the store's ingredient list, 10 on the packaging) until the owner settles it.
-- **`aggregateRating` is gated.** The coordinator notes 621 reviews against 3 orders in 90 days. Until the owner confirms in writing that these are genuine reviews collected on this site for this product, delete the `aggregateRating` object and publish the rest. The block is valid without it.
+- **No compare-at price, on purpose.** The store's compare-at prices ($149.99, $299.98, $449.97, $599.96) are unconfirmed as prices the serum ever sold at, so the block has no `priceSpecification`, no strikethrough or list price, and no `priceValidUntil` implying a sale. Do not add them. If an app or the theme outputs its own Product markup with a "was" price, switch that off, or the two blocks will disagree. The same goes for visible "was" prices and percent-off badges: the owner decides on Dec 14 whether they are proven or removed (owner item 22, no longer optional), and Google Merchant Center is not connected before that, because the feed may send the compare-at price to Google as the regular price.
+- **"10 peptides"** in the description, per the owner's decision. The label lists eleven peptide names because Tripeptide-1 appears plain and as Copper Tripeptide-1, counted once; the visible page should say so in one line, or a careful reader will count eleven.
+- **To add back later, each only when its gate clears.** After the reviews are documented, add between `additionalProperty` and `offers`: `"aggregateRating": {"@type": "AggregateRating", "ratingValue": "{{OWNER: AVERAGE SHOWN IN THE WIDGET}}", "bestRating": "5", "worstRating": "1", "reviewCount": "{{OWNER: COUNT SHOWN IN THE WIDGET}}"},`. After gate 1, add to `additionalProperty`: `{"@type": "PropertyValue", "name": "PDRN concentration stated on packaging", "value": "{{OWNER: THE MANUFACTURER'S EXACT WORDING}}"}`, and add the figure to the description in the same words.
+- **No FAQPage block on this page.** Visible questions are fine. The block is valid, and complete, without rating or FAQ markup.
 - Google's product listing guidance expects a single `Offer` with one price, so the bundles are left out rather than expressed as a price range. If the bundles are variants of this product, the cleaner long-term version fills `price`, `availability` and `sku` from Liquid (`product.selected_or_first_available_variant`) so the markup never drifts from the live price.
 - If free shipping or the 90-day guarantee has conditions (a minimum order, opened bottles excluded, Canada handled differently), the block must say what the policy pages say. Owner to confirm.
 - Change `availability` if the product goes out of stock.
-- After pasting, test the product URL in Google's Rich Results Test and fix anything it reports. Markup makes the page eligible for price and star display; Google decides whether to show them.
+- After pasting, test the product URL in Google's Rich Results Test and fix anything it reports. Markup makes the page eligible for price display; Google decides whether to show it. There will be no stars, because there is no rating markup.
 - The description deliberately leaves out "8 forms of hyaluronic acid" (the brief says the printed list shows sodium hyaluronate only).
-- Also add alt text to the 12 product images the audit flagged. Pattern: "Glassier Skin Salmon DNA PDRN Serum 100 mL bottle, front label", "ingredient list on the back label", "serum texture on the back of a hand", "micro-stamp set included with the serum" (describe what is in the picture only; no claim about what the stamp does).
+- Also add alt text to the 12 product images the audit flagged. Pattern: "Glassier Skin Salmon DNA PDRN Serum 100 mL bottle, front label", "ingredient list on the back label", "serum texture on the back of a hand". Any image showing the micro-stamp gets no descriptive alt text for now (leave it empty) until the owner says what the stamp is, in line with owner item 18.
 
 ---
 
@@ -323,17 +320,17 @@ Each search has one owner page. No two pages share a primary search.
 | # | Search (and close variants) | Intent | Owner page | Est. difficulty |
 |---|-----------------------------|--------|-----------|-----------------|
 | 1 | glassier skin; glassier skin serum; myglassierskin | Navigational (brand) | `/` (home) | Low. Realistic first win once the title and description exist and other sites mention the brand |
-| 2 | glassier skin reviews; is glassier skin legit | Commercial check | `/pages/real-results` | Low. Depends on the reviews being real and shown |
+| 2 | glassier skin reviews; is glassier skin legit | Commercial check | **No owner page for now.** `/pages/real-results` only after the owner documents how the 621 reviews arrived; until then nothing is optimised for this search and no link points there | Low, but gated on the reviews answer |
 | 3 | salmon DNA PDRN serum 100 mL; large PDRN serum | Transactional | Product page | Medium. Retailers and big brands hold the head term; the size modifier is the opening |
-| 4 | 1% PDRN serum; PDRN serum with stated concentration | Informational, close to purchase | `/pages/pdrn-ingredient-report` | Low-Medium |
-| 4b | 10,000 ppm PDRN meaning; PDRN ppm to percent; how to read a PDRN serum label | Informational | **The Content Creator's article on what 1% / 10,000 ppm means** (split out of row 4 in round two) | Low-Medium |
+| 4 | 1% PDRN serum; PDRN serum with stated concentration | Informational, close to purchase | `/pages/pdrn-ingredient-report`, **after gate 1**. Until then the page owns "what is in this serum" and does not state the figure in its title or description | Low-Medium |
+| 4b | 10,000 ppm PDRN meaning; PDRN ppm to percent; how to read a PDRN serum label | Informational | **The Content Creator's label guide**, `/blogs/journal/how-to-read-a-pdrn-serum-label`, title and H1 "How to Read a PDRN Serum Label: ppm vs %" (Dec 22, gate 1) | Low-Medium |
 | 5 | what is salmon DNA PDRN; salmon sperm serum what is it | Informational | `/blogs/journal/salmon-dna-for-your-face-what-pdrn-really-does-and-what-it-cant` (November article; the June `what-is-salmon-dna-pdrn` redirects into it) | High for the head phrase (magazines rank). Kept for topic coverage and AI answers, not a two-week win |
 | 6 | how to use PDRN serum; can you use PDRN with retinol; PDRN with vitamin C | Informational, how-to | `/blogs/journal/how-to-use-pdrn-serum-and-what-to-pair-it-with` (existing; add retinol and vitamin C questions to its FAQ) | Medium |
 | 7 | PDRN vs niacinamide | Comparison (ingredient) | `/blogs/journal/pdrn-vs-niacinamide-use-together` (existing) | Low-Medium |
 | 8 | which PDRN serums state their concentration; PDRN serum percentage; how much PDRN is in a serum | Comparison, research | **New article A** | Low. Few pages answer it directly |
 | 9 | medicube pdrn serum vs anua pdrn serum; medicube vs anua pdrn | Comparison (brands) | **New article B** | Medium. Other blogs target it, but searchers are already buying PDRN |
 | 10 | 100 ml serum worth it; serum cost per ml; how long does 100 ml of serum last | Commercial research | **New article C** | Low |
-| 11 | PDRN serum after 40; PDRN for mature skin; Korean skincare routine after 40 | Informational, close to purchase | **The Content Creator's "three-step Korean routine after 40" article** (replaces my article D; see section 3) | Low-Medium |
+| 11 | PDRN serum after 40; PDRN for mature skin; Korean skincare routine after 40 | Informational, close to purchase | **The Content Creator's article at `/blogs/journal/korean-skincare-routine-after-40`**, "Korean Skincare Routine After 40: 3 Steps" (Dec 17; replaces my article D) | Low-Medium |
 | 12 | salmon PDRN vs plant PDRN; vegan PDRN vs salmon PDRN | Comparison (ingredient source) | **New article E** | Low-Medium |
 | 13 | does PDRN serum smell like fish; PDRN serum fish allergy; PDRN serum shelf life | Question | **New article F** | Low |
 | 14 | minimalist Korean skincare routine; 3 step Korean skincare routine | Informational | `/blogs/journal/3-step-korean-skincare-routine` (rewrite) | Medium |
@@ -347,7 +344,7 @@ Each search has one owner page. No two pages share a primary search.
 
 Rows 16 to 21 were added in round two for the owner's city and microneedling direction. The same warning applies: these are estimates, and none is a promise of a ranking. Local searchers on rows 16 and 18 are looking for a clinic, not a serum, so expect few sales per visit; the value is being a useful, quotable source in those cities.
 
-Deliberately left out: "best PDRN serum" (publishers and affiliate roundups hold it; the PR part should get the product into those roundups instead), "PDRN serum dupe" and "cheap PDRN serum" (price-sensitive, wrong buyer for a $79.99 bottle), and anything about injections or clinical treatment (outside cosmetic claims).
+Deliberately left out: "best PDRN serum" (publishers and affiliate roundups hold it; the PR part should get the product into those roundups instead), and "PDRN serum dupe" and "cheap PDRN serum" (price-sensitive, wrong buyer for a $79.99 bottle). Round one also left out clinic treatments; rows 16 to 20 now cover them at the owner's direction, on two January pages only and with no treatment claim for the serum.
 
 **Boundaries to hold (the one-owner check):**
 - Home owns the brand name. The product page owns "salmon DNA PDRN serum" plus size. The home title must not repeat "salmon DNA".
@@ -359,33 +356,39 @@ Deliberately left out: "best PDRN serum" (publishers and affiliate roundups hold
 
 ---
 
-## 3. Six new articles for Dec 15 to Dec 26
+## 3. Schedule, and the articles (two in the window, the rest in January)
 
-### Revised schedule (round two): still six pieces in the window, and what moved
+### The reconciled schedule (round three): part 07 section 2 replaces my earlier dates
 
-Round one had A, B, C, D, E, F on Dec 15, 17, 19, 21, 23, 26. Three things changed: the Content Creator has already written two full articles, the owner added the city and microneedling direction, and two owner facts (what the 1% refers to, what the micro-stamp is) block some pieces. Adding two new pieces on top of six would thin out review time and quality, so the window stays at six and three of my round-one articles move to January.
+My round-two schedule (six pieces between Dec 15 and Dec 26) is withdrawn. The Reality Checker's sum of the team's own estimates is about 95 to 120 founder hours against a realistic 25 to 30, and I accept the cut. The table below is the part of the reconciled schedule that concerns this file. For anything not listed here, and for any difference in dates, part 07 section 2 is the schedule. "Gate 1" is the manufacturer's written answer on what the 1% refers to and the printed ingredient name.
 
-| Date | Piece | Change from round one | Gate |
-|------|-------|-----------------------|------|
-| Tue Dec 15 | Content Creator's "three-step Korean routine after 40" | Takes the place of my article D. D is not written as a separate article; its questions (below) become that article's FAQ | None. Publish first because nothing blocks it |
-| Thu Dec 17 | Article C: is a 100 mL serum worth it | Moved up from Dec 19. Now uses the confirmed bundle prices | Amount per use and period after opening from the owner; publish without those two lines if not in hand |
-| Sat Dec 19 | Article E: salmon PDRN vs plant PDRN | Moved up from Dec 23 | None |
-| Mon Dec 21 | Content Creator's "what 1% / 10,000 ppm PDRN means" | Takes a slot my round-one plan did not have | **Gated on the 1% fact.** If the owner has not settled it by Dec 19, publish article F here instead and hold this one |
-| Wed Dec 23 | Article M: PDRN serum vs clinic treatments (new, section 4.3) | New, for the owner's direction | Review by the Reality Checker for claims. The at-home needling section is written without reference to the micro-stamp unless that fact is settled |
-| Sat Dec 26 | Bay Area metro page (new, section 4.2) | New, for the owner's direction | **Gated on research**: at least eight published clinic prices and the California rules, each opened, linked and dated. If the research is not done, the page waits. It does not go out thin |
+| Day | From this part | Gated on |
+|-----|----------------|----------|
+| Mon Dec 14 | Connect Search Console and Bing, submit the sitemap, and check whether the site is indexed at all (if the home page is not in Google's index, that is the first finding and changes the order of everything else). 404 redirect and the dead links (1.4). The owner emails the manufacturer, checks how the reviews arrived, and decides the compare-at prices | Nothing. This day unblocks the rest |
+| Tue Dec 15 | The ten titles and descriptions in 1.2 (no "1%", "10 peptides"). New menu and footer without "Results" (1.3). Product JSON-LD without rating and without the 1% (1.8). Unpublish and redirect four June articles: `what-is-salmon-dna-pdrn`, `best-serum-dry-irritated-skin-review`, `our-story`, `dave-nicole-glassier-skin-story` (1.5) | Owner's yes |
+| Wed Dec 16 | Claims read and one-heading fix on the nine unread live pages (1.7). Claims read of the three drafts, then paste two into their June URLs and publish the retinol draft with its redirect (1.5) | Each draft passes its claims read. One that fails is not used; the June article is unpublished instead |
+| Thu Dec 17 | **Content Creator's article "Korean Skincare Routine After 40: 3 Steps"** goes live at `/blogs/journal/korean-skincare-routine-after-40`. Request indexing | Its outbound links opened and confirmed; "10 peptides"; no micro-stamp paragraph; no link to the label guide until that is live |
+| Fri Dec 18 | Add the AI Citation Strategist's fact sheet to the footer "Guides" column, if it goes live | Gate 1, on their side |
+| Mon Dec 21 | First look at Search Console: pages indexed, impressions for the brand name | None |
+| Tue Dec 22 | **Content Creator's article "How to Read a PDRN Serum Label: ppm vs %"** goes live at `/blogs/journal/how-to-read-a-pdrn-serum-label`. Request indexing. Add its link from `/pages/pdrn-ingredient-report` and from the routine-after-40 article | **Gate 1.** If it is open, nothing publishes this day |
+| Sun Dec 27 | Fortnight review: sessions by source, pages indexed, brand-name impressions, which gates are still open | None |
 
-**Moved to January (not dropped):**
-- Article A, which brands state their PDRN amount: Mon Jan 4, so it is live the day before the PR Manager's follow-up wave (Jan 5 to 7) and can be the linkable "PDRN label check" page. It was gated on the 1% fact anyway, and the PR Manager has said no journalist should be sent to the site until that is proven in writing.
-- Article B, Medicube vs Anua vs Glassier: Thu Jan 7. It depends on A's table.
-- Article F, PDRN serum FAQ: Mon Jan 11, or Dec 21 if it is needed as the fallback above.
-- Metro pages two to five: one at a time from mid-January, only after the Bay Area page is indexed and the Trends export says which metros to do (section 4.2).
-- The PDRN Index page: when the owner's Trends export exists (section 4.4).
+Nothing is published on Dec 19, 20, or Dec 24 to 26.
 
-Request indexing in Search Console the day each piece goes live. Each article gets Article + FAQPage + Person markup in the same pattern as the November articles, one H1, a named author, the date, and a short "how we checked" line.
+**January, in order (all of my own articles and the city work):**
+- Mon Jan 4: article A, the dated "PDRN label check" page, at `/blogs/journal/pdrn-serum-concentration-which-brands-disclose`. One page, not two. Nobody has claimed the writing; the owner assigns it. It needs gate 1 and every brand's own listing opened and dated.
+- Jan 5 to 7: the PR Manager's one press wave, which this page supports.
+- After that: my articles C, E, F and B (B depends on A's table; F's micro-stamp question stays out until the stamp answer).
+- The Bay Area page, when its research is complete (section 4.2). Article M only after the micro-stamp question is closed (section 4.3). The PDRN Index page when two clean Trends pulls exist (section 4.4).
+- Shortening the remaining article titles (fix 10 in section 1).
 
-I have not read the Content Creator's two articles, only the coordinator's summary of them, and their internal journal links are placeholders. Use the confirmed handles in `round2.md` to fill those in, and give both articles titles of 43 characters or fewer before the suffix.
+**Not created:** my article D. The Content Creator's routine-after-40 article covers that reader.
 
-Rules for all six: cosmetic language only (hydrates, looks, feels); no invented study, quote, review or award; competitor prices and label statements re-read on the brand's own page on publishing day, dated, and linked; where Glassier is not the better choice, say so. Typed title lengths are 43 characters or fewer.
+Request indexing in Search Console the day each piece goes live. Each article gets Article + FAQPage + Person markup in the same pattern as the November articles (articles only; never the product page), one H1, a named author, the date, and a short "how we checked" line. Each new article should exist because it carries an owner fact or a table nobody else has; there is no standing commitment to a number of articles a week.
+
+I have not read the Content Creator's two articles. Their internal journal links should use the confirmed handles in `round2.md` and the redirect targets in 1.5.
+
+Rules for all of the articles below (January): cosmetic language only (hydrates, looks, feels); no invented study, quote, review or award; competitor prices and label statements re-read on the brand's own page on publishing day, dated, and linked; where Glassier is not the better choice, say so. Typed title lengths are 43 characters or fewer.
 
 ### Article A: which PDRN serums say how much PDRN they contain
 
@@ -401,7 +404,7 @@ Rules for all six: cosmetic language only (hydrates, looks, feels); no invented 
   5. What a third-party roundup found: the brief notes one roundup reporting 7 of 16 popular PDRN serums state no amount on their US listing. Attribute it by name and link it; do not present it as our finding.
   6. How to read a PDRN label in the shop: the INCI name (sodium DNA), its position in the list, a stated amount, bottle size.
   7. FAQ: Is a higher percentage better? Is 1% PDRN a lot? Why don't brands say? What does ppm mean?
-- Internal links: `/pages/pdrn-ingredient-report` ("what 1% PDRN means"), product page ("Glassier Skin Salmon DNA PDRN Serum"), article B ("Medicube vs Anua vs Glassier"), the Content Creator's article on what 1% / 10,000 ppm means, `/blogs/journal/salmon-dna-for-your-face-what-pdrn-really-does-and-what-it-cant`.
+- Internal links: `/pages/pdrn-ingredient-report` ("PDRN ingredient report"), product page ("Glassier Skin Salmon DNA PDRN Serum"), article B ("Medicube vs Anua vs Glassier") once it exists, the Content Creator's label guide at `/blogs/journal/how-to-read-a-pdrn-serum-label` ("how to read a PDRN serum label"), `/blogs/journal/salmon-dna-for-your-face-what-pdrn-really-does-and-what-it-cant`.
 
 ### Article B: Medicube vs Anua vs Glassier
 

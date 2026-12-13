@@ -2,7 +2,7 @@
 
 ## Summary
 
-This part sets up a Glassier Skin YouTube channel and gives it six search-led long-form videos (4 to 8 minutes) and twelve Shorts to publish between Dec 14 and Dec 27, 2026, each aimed at a question search a brand-new channel has a realistic chance of showing for (what PDRN is, how to use it, how to read a 1% / ppm label, PDRN vs niacinamide, a 3-step Korean routine after 40, and PDRN serum mistakes). Everything is written out: channel name, handle options, description and sections; titles (all under 60 characters), descriptions with timestamps, tags, thumbnail concepts, 15-second hooks and beat-by-beat outlines with on-screen text for all six; one complete word-for-word script (Video 3, the label video, because disclosed concentration and bottle size are the brand's honest angle); twelve Shorts with hooks, beats and captions; a day-by-day upload schedule; the end screen, pinned comment and playlist setup; and the VideoObject markup for embedding each video in its matching journal article. Every script keeps claims cosmetic (hydrates, looks, feels), says plainly that evidence for topical PDRN is limited, and uses no invented study, quote, review, dermatologist or award. No views or rankings are promised: a new channel with no subscribers may get very little in the first two weeks, and the value here is mostly what stays findable afterwards on YouTube, in Google's video results and in AI answers. Round two added a seventh long-form video and two Shorts for the owner's clinic-treatment direction (salmon DNA / PDRN facial vs a PDRN serum, with no absorption or needling how-to), filled every description link with the confirmed journal URLs and the SEO Specialist's new slugs, tied each video to its article's date, and brought prices to the confirmed live figures. Things I could not check from this session and have marked: the journal URLs themselves (taken from the coordinator's confirmed list, not opened by me), clinic prices (search-result summaries only), handle availability, and the current wording of YouTube's and Google's help pages (those hosts were blocked; the rules below are from search-result summaries and my own knowledge, so confirm them in YouTube Studio before the first upload).
+This part sets up a Glassier Skin YouTube channel and gives it six search-led long-form videos (4 to 8 minutes) and twelve Shorts to publish between Dec 14 and Dec 27, 2026, each aimed at a question search a brand-new channel has a realistic chance of showing for (what PDRN is, how to use it, how to read a 1% / ppm label, PDRN vs niacinamide, a 3-step Korean routine after 40, and PDRN serum mistakes). Everything is written out: channel name, handle options, description and sections; titles (all under 60 characters), descriptions with timestamps, tags, thumbnail concepts, 15-second hooks and beat-by-beat outlines with on-screen text for all six; one complete word-for-word script (Video 3, the label video, because disclosed concentration and bottle size are the brand's honest angle); twelve Shorts with hooks, beats and captions; a day-by-day upload schedule; the end screen, pinned comment and playlist setup; and the VideoObject markup for embedding each video in its matching journal article. Every script keeps claims cosmetic (hydrates, looks, feels), says plainly that evidence for topical PDRN is limited, and uses no invented study, quote, review, dermatologist or award. No views or rankings are promised: a new channel with no subscribers may get very little in the first two weeks, and the value here is mostly what stays findable afterwards on YouTube, in Google's video results and in AI answers. After the Reality Checker's review, only two long videos and two Shorts publish inside the window (Video 1 on Dec 19; Video 3 on Dec 23 if the manufacturer has answered what the 1% refers to, otherwise Video 2); the rest move to January in a stated order, the 1% claim is held out of the channel description, captions and pinned comments until that answer arrives, and the clinic price range is a blank to be filled from opened clinic price pages. Round two added a seventh long-form video and two Shorts for the owner's clinic-treatment direction (salmon DNA / PDRN facial vs a PDRN serum, with no absorption or needling how-to), filled every description link with the confirmed journal URLs and the SEO Specialist's new slugs, tied each video to its article's date, and brought prices to the confirmed live figures. Things I could not check from this session and have marked: the journal URLs themselves (taken from the coordinator's confirmed list, not opened by me), clinic prices (search-result summaries only), handle availability, and the current wording of YouTube's and Google's help pages (those hosts were blocked; the rules below are from search-result summaries and my own knowledge, so confirm them in YouTube Studio before the first upload).
 
 ---
 
@@ -48,7 +48,7 @@ Do not link to `/products/glassier-skin-salmon-dna-pdrn-serum`: the brief says i
 - **Audience:** "No, it's not made for kids" (set at channel level)
 - **Upload defaults:** category Howto & Style; language English; captions: upload the script as the caption file for every video (do not rely on auto-captions, which will mis-spell "PDRN" and "niacinamide"); comments: hold potentially inappropriate comments for review
 - **Phone-verify the channel on day one.** Needed for custom thumbnails. Free.
-- **Clickable description links:** as I recall, YouTube limits clickable external links in descriptions to channels with "advanced features" turned on (through ID or video verification, or channel history), and links in Shorts descriptions and comments are not clickable at all. I could not re-check this today. Do the verification on Dec 14 and test the first description link on Dec 15. For Shorts, use the "Related video" field to point each Short at its long-form parent instead of a link.
+- **Clickable description links:** as I recall, YouTube limits clickable external links in descriptions to channels with "advanced features" turned on (through ID or video verification, or channel history), and links in Shorts descriptions and comments are not clickable at all. I could not re-check this today. Do the verification on Dec 17 and test the first description link on Dec 19. For Shorts, use the "Related video" field to point each Short at its long-form parent instead of a link.
 - **Banner:** product bottle on a plain light background, real photo, with the line "PDRN, explained honestly." Keep text inside the centre safe area.
 - **Profile picture:** the existing brand mark, same as the site.
 - **Video watermark:** brand mark, shown for the entire video (acts as a subscribe button).
@@ -242,8 +242,8 @@ Written step-by-step guide: https://myglassierskin.com/blogs/journal/how-to-use-
 Chapters
 00:00 The short answer
 00:30 Patch test first
-01:00 Step 1: Cleanse (use 5 to 10 drops in step 2)
-01:40 Step 2: Treat (how much PDRN serum to use)
+01:00 Step 1: Cleanse
+01:40 Step 2: Treat (5 to 10 drops)
 02:40 Step 3: Seal (and sunscreen)
 03:20 Layering with vitamin C, retinol and acids
 04:30 How often and how long
@@ -415,7 +415,7 @@ A simple 3-step Korean skincare routine for women over 40: cleanse, treat, seal,
 
 Glassier Skin makes and sells the PDRN serum shown in this video. The routine works with any gentle cleanser, hydrating serum and moisturizer.
 
-PDRN serum after 40 (written guide): https://myglassierskin.com/blogs/journal/pdrn-serum-after-40?utm_source=youtube&utm_medium=video&utm_campaign=routine-after-40
+Korean skincare routine after 40 (written guide): https://myglassierskin.com/blogs/journal/korean-skincare-routine-after-40?utm_source=youtube&utm_medium=video&utm_campaign=routine-after-40
 The 3-step Korean skincare routine: https://myglassierskin.com/blogs/journal/3-step-korean-skincare-routine?utm_source=youtube&utm_medium=video&utm_campaign=routine-after-40
 
 Chapters
@@ -450,7 +450,7 @@ How to use a PDRN serum: [VIDEO 2 LINK]
   - PDRN Serum Not Working? 7 Mistakes to Check First (49)
   - Before You Buy a PDRN Serum: 7 Mistakes to Avoid (48)
 - **Presenter:** Dave (brisk list delivery), Nicole for mistakes 4 and 5 at the sink
-- **Thumbnail concept:** Dave holding the bottle upside-down with a "wait, what?" look; a large red circle-slash over a cluster of five different serum bottles in the background. Text, 2 words, white on red: **STOP THIS**
+- **Thumbnail concept:** Dave holding the bottle upside-down with a "wait, what?" look; a large red circle-slash over a cluster of five plain, unbranded, unlabelled bottles in the background (no real competitor product, shape or label). Text, 2 words, white on red: **STOP THIS**
 - **Hook (first 15 seconds, word for word):**
   > "The most expensive PDRN mistake happens before you open the bottle: paying for a serum that won't tell you how much PDRN is in it. That's mistake two. There are seven, we sell one of these serums, and number one is on brands like us."
   On-screen text: "7 MISTAKES" / "#2: no amount stated" / "#1 is on the brands"
@@ -530,7 +530,7 @@ For the owner's new direction: people in metros such as the San Francisco Bay Ar
 | 0:00 | Hook | As above | As above; split-screen |
 | 0:15 | Bias line | "I'm Nicole, co-founder of Glassier Skin. We sell a PDRN serum, not treatments, so we have a reason to talk you out of the clinic. We won't. Here is the difference so you can choose." | Lower third; "We sell the serum, not the treatment" |
 | 0:40 | What the clinic treatment is | "Salmon DNA facial", "PDRN facial" and brand names like Rejuran describe treatments given by a trained professional, where the product is delivered into the skin, by injection or alongside a professional needling procedure. What is offered, and who is allowed to perform it, varies by country and by US state. Ask the clinic exactly which product they use, how it is delivered and who performs it. | "Done by a professional" / "Ask: which product? how? who?" |
-| 1:40 | What it costs | Dave: published US clinic prices found in a web search on 2026-12-13 mostly ran from about $200 to $900 per session, with branded treatments at the upper end, and clinics commonly sell a series of sessions (estimate from clinic listings; varies by city, clinic and what is included; check your local clinic's published price). | "About $200 to $900 a session (estimate, published US clinic prices, Dec 2026)" / "Often sold as a series" |
+| 1:40 | What it costs | Dave: "Published US clinic prices we opened in [MONTH YEAR] ran from about $[LOW] to $[HIGH] per session" **[BLANK: fill only from the Bay Area price table or a national table of eight opened, dated clinic price pages; if no table exists, say no figure and say only "ask the clinic for its published price and the total for a series"]**. Clinics commonly sell a series of sessions; prices vary by city, clinic and what is included. | "$[LOW] to $[HIGH] a session ([N] published US clinic prices, [MONTH YEAR])" or no figure / "Often sold as a series" |
 | 2:30 | What a serum is | A PDRN serum is a cosmetic that sits on the surface. PDRN is a large molecule and intact skin keeps large molecules out. Evidence for PDRN applied in a serum is limited, and results from clinic procedures should not be assumed for a bottle. | "Serum: on the surface" / "Topical evidence: limited" |
 | 3:20 | What a serum can do | Hydrate, and leave skin looking dewy and feeling smoother and more comfortable, largely thanks to the whole formula (humectants, niacinamide, peptides). Daily, at home, no appointment. | Ticks: "Hydrates" "Looks dewy" "Feels smoother" |
 | 3:55 | What a serum cannot do | It cannot do what a professional procedure does, and no honest brand should say it can. It is also not a way to "top up" or copy a treatment at home. | Cross: "Not a treatment" / "Not a substitute for one" |
@@ -560,7 +560,7 @@ Chapters
 05:00 How to choose
 05:50 The short version
 
-Prices: about $200 to $900 per session is an estimate from published US clinic prices found in a web search in December 2026. Prices vary by city and clinic. Check your local clinic.
+Prices: [BLANK: "$LOW to $HIGH per session, from N published US clinic price pages opened in MONTH YEAR", or delete this line if no table exists]. Prices vary by city and clinic. Check your local clinic.
 
 Watch next
 How to read a PDRN label: [VIDEO 3 LINK]
@@ -578,7 +578,7 @@ When the San Francisco Bay Area page is live, swap the "Written guide" link for 
 
 - **Tags:** salmon DNA facial, PDRN facial, salmon sperm facial, salmon DNA facial cost, PDRN facial cost, PDRN facial vs serum, PDRN injection vs serum, Rejuran vs PDRN serum, salmon DNA treatment, PDRN treatment explained, PDRN serum, is PDRN serum worth it, Glassier Skin
 
-- **Before filming:** the owner (or the teammate building the Bay Area page) opens at least five clinic price pages and confirms the range said on camera. If the range they find differs, say theirs. Do not name a clinic in the video.
+- **Before filming:** the price range comes from the Bay Area page's table or a national table of eight opened, dated clinic price pages (the same standard parts 01 and 03 use). Prices for injections alone must not be mixed in with facial prices. No table, no figure. Do not name a clinic in the video. The "$200 to $900" range I gave in round two came from search summaries and has been removed everywhere.
 - **Blocked until settled:** if the free micro-stamp pierces the skin (an open owner fact), this video's needling section sits awkwardly beside a product that ships with one. The video should not publish until the owner has decided what the stamp is and how it is described on the site.
 
 ---
@@ -592,7 +592,7 @@ When the San Francisco Bay Area page is live, swap the "Written guide" link for 
 ---
 
 **[0:00 HOOK]**
-*Visual: tight shot of Dave's hand turning a serum box to the ingredient panel. Punch in.*
+*Visual: tight shot of Dave's hand turning the Glassier box to the ingredient panel. Punch in. The second "serum" is a plain, unbranded prop box with a mock label reading only "PDRN SERUM"; no real competitor product is shown unless its own listing has been opened and dated.*
 *On-screen text: "HOW MUCH PDRN IS IN THERE?"*
 
 DAVE: "This serum says PDRN on the front. This one does too. One of them tells you how much is inside. The other one doesn't, and it's allowed not to. In the next five minutes I'll show you how to read any PDRN label, and how to tell one percent from one-thousandth of a percent."
@@ -603,7 +603,7 @@ DAVE: "This serum says PDRN on the front. This one does too. One of them tells y
 *Visual: Dave to camera, medium shot.*
 *Lower third: "Dave Dahl, co-founder, Glassier Skin" then "We make a PDRN serum"*
 
-DAVE: "I'm Dave. My wife Nicole and I run Glassier Skin, and we make a PDRN serum. So I'm not neutral. But everything I'm about to show you works on any brand's label, including ones that aren't ours, and you can check every step yourself."
+DAVE: "I'm Dave. Nicole and I run Glassier Skin, and we make a PDRN serum. So I'm not neutral. But everything I'm about to show you works on any brand's label, including ones that aren't ours, and you can check every step yourself."
 
 **[0:40 STEP 1]**
 *Visual: chapter card "STEP 1: FIND IT". Then real ingredient panel, highlighter graphic.*
@@ -627,7 +627,7 @@ DAVE: "So position gives you a rough idea, not a number. If PDRN is sitting near
 **[2:15 STEP 3]**
 *Visual: chapter card "STEP 3: PPM TO PERCENT". Remotion animation of a decimal point sliding four places.*
 
-DAVE: "Step three. The number. Korean skincare loves to state amounts in ppm, parts per million, because the numbers look big. Here's the only math you need: take the ppm number and move the decimal point four places to the left. That's your percent."
+DAVE: "Step three. The number. A lot of Korean skincare states amounts in ppm, parts per million. A ppm figure looks bigger than the same amount in percent. Here's the only math you need: take the ppm number and move the decimal point four places to the left. That's your percent."
 
 *On-screen text, building line by line:*
 *"100 ppm = 0.01%"*
@@ -687,7 +687,7 @@ DAVE: "Our serum has a second ingredient with a lot more research behind it than
 **Lines deliberately not in the script, and why:**
 - The brief mentions a roundup reporting that 7 of 16 popular PDRN serums state no PDRN amount on their US listing. I did not use it because I could not open the source to confirm the wording. If the owner or the SEO Specialist has the source page, add after the hook: "One 2026 roundup counted sixteen popular PDRN serums and found seven didn't state an amount on their US listing," with the publication's name on screen and a link in the description.
 - No competitor is named. The $24 / 30 mL example uses the brief's third-party price estimate without a brand name.
-- Glassier prices in the script are the live prices confirmed in round two ($79.99 for one, $120.00 for two). No "was" price and no percent-off is said or shown. No peptide count is said.
+- Glassier prices in the script are the live prices confirmed in round two ($79.99 for one, $120.00 for two). No "was" price and no percent-off is said or shown. The peptide count is not said in this script; where it is said elsewhere it is "10 peptides".
 
 ---
 
@@ -718,7 +718,8 @@ Format for all: vertical 9:16, 30 to 45 seconds, burned-in captions (Remotion), 
 **Short 5 (from Video 3): "ppm trick"**
 - Hook line: "10,000 ppm sounds huge. It's 1%. Here's the trick."
 - Beats: 0-3s hook, big numerals / 3-12s "ppm to percent: move the decimal four places left." animation / 12-24s rapid list: 100 ppm = 0.01%, 1,000 = 0.1%, 10,000 = 1%, 50,000 = 5% / 24-32s "So '500 ppm PDRN' is five-hundredths of a percent." / 32-38s "Now you can compare any two labels." loop to first frame
-- Caption: ppm to percent in one move: shift the decimal four places. 10,000 ppm = 1%. We make a 1% PDRN serum. #PDRN #SkincareIngredients #KBeauty
+- Caption: ppm to percent in one move: shift the decimal four places. 10,000 ppm = 1%. We make a PDRN serum. #PDRN #SkincareIngredients #KBeauty
+- Held until gate 1: the caption may end "We make a 1% PDRN serum" only after the manufacturer's written answer supports it.
 
 **Short 6 (from Video 3): "ppm of what?"**
 - Hook line: "The one question to ask before you buy any PDRN serum."
@@ -748,7 +749,8 @@ Format for all: vertical 9:16, 30 to 45 seconds, burned-in captions (Remotion), 
 **Short 11 (from Video 6): "Mistake before you open it"**
 - Hook line: "The most expensive PDRN mistake happens before you open the bottle."
 - Beats: 0-3s hook / 3-12s "The front says PDRN. The back doesn't say how much." two boxes side by side, generic, no competitor branding visible / 12-22s "No percent, no ppm, no way to compare." / 22-32s "Check for a stated amount. If there isn't one, email the brand and ask." / 32-38s "Six more mistakes in the full video."
-- Caption: PDRN serum mistake number 2: buying one that will not tell you how much PDRN is in it. Yes, we sell one. Ours states 1%. #PDRN #SkincareMistakes #KoreanSkincare
+- Caption: PDRN serum mistake number 2: buying one that will not tell you how much PDRN is in it. Yes, we sell one. #PDRN #SkincareMistakes #KoreanSkincare
+- Held until gate 1: "Ours states 1%." goes back in the caption only after the manufacturer's written answer supports it. The two boxes in the 3-12s beat are plain unbranded props.
 
 **Short 12 (from Video 6): "Dry skin, no seal"**
 - Hook line: "If your PDRN serum feels like it does nothing, check these two things."
@@ -762,43 +764,39 @@ Format for all: vertical 9:16, 30 to 45 seconds, burned-in captions (Remotion), 
 
 **Short 14 (from Video 7, added in round two): "What clinics charge"**
 - Hook line: "What does a salmon DNA facial cost? Here's what US clinics publish."
-- Beats: 0-3s hook, text "WHAT DOES IT COST?" / 3-14s "Published US clinic prices we found in December 2026 mostly ran from about two hundred to nine hundred dollars a session. That's an estimate; your city will differ." on-screen "About $200 to $900 / session (estimate)" / 14-22s "Clinics often sell a series, so ask for the total, not the per-visit price." / 22-32s "Three questions for any clinic: which product, how is it delivered, who performs it." questions on screen / 32-40s "A serum costs less because it is a different thing: a cosmetic, not a treatment. Full comparison is linked."
-- Caption: Salmon DNA (PDRN) facial cost: about $200 to $900 a session in published US clinic prices (estimate, Dec 2026; varies by city). Three questions to ask before you book. We sell a PDRN serum, not treatments. #PDRNFacial #SalmonDNAFacial #Skincare
+- Beats: 0-3s hook, text "WHAT DOES IT COST?" / 3-14s "Published US clinic prices we opened in [MONTH YEAR] ran from about [LOW] to [HIGH] dollars a session. Your city will differ." on-screen "$[LOW] to $[HIGH] / session ([N] published prices)" **[BLANK: fill only from a table of eight opened, dated clinic price pages; with no table this Short is not made]** / 14-22s "Clinics often sell a series, so ask for the total, not the per-visit price." / 22-32s "Three questions for any clinic: which product, how is it delivered, who performs it." questions on screen / 32-40s "A serum costs less because it is a different thing: a cosmetic, not a treatment. Full comparison is linked."
+- Caption: Salmon DNA (PDRN) facial cost: $[LOW] to $[HIGH] a session in [N] published US clinic prices ([MONTH YEAR]; varies by city) [BLANK, same rule]. Three questions to ask before you book. We sell a PDRN serum, not treatments. #PDRNFacial #SalmonDNAFacial #Skincare
 
 ---
 
 ## 4. Upload schedule, Dec 14 to Dec 27, 2026
 
-**Round-two fit with the team.** Each long-form video publishes on or after its article's date (SEO Specialist: A Dec 15, B Dec 17, C Dec 19, D Dec 21, E Dec 23, F Dec 26): Video 3 on Dec 17 follows article A (Dec 15), Video 5 on Dec 23 follows article D (Dec 21), Video 6 on Dec 27 follows article F (Dec 26); Videos 1, 2 and 4 link to articles that are already live. The Content Creator's calendar assumed two long videos and six Shorts; this part plans more, so the two calendars need one owner decision on volume (section 6, item 13). If only two long videos get made, they are Video 3 and Video 1.
+This section is the Reality Checker's reconciled schedule (part 07, section 2). It replaces my round-one and round-two schedules: two long videos and two Shorts inside the window, the rest in January. "Gate 1" is the manufacturer's written answer on what the 1% refers to and the printed ingredient name.
 
-**Where Video 7 goes.**
-- *If founder hours are fixed (recommended):* Video 7 takes the Wed Dec 23, 12:00 pm slot. It displaces **Video 5 (routine after 40)**, which moves to Wed Dec 30, with its Shorts 9 and 10 moving to Dec 31 and Jan 2. Shorts 13 and 14 take the Dec 23 6:00 pm slot and a Dec 28 slot. Reason: Video 5 targets the most crowded search of the seven and the routine is already covered by two articles, while Video 7 is the only video serving the owner's clinic-treatment direction. Article D still publishes Dec 21 and gets its video embed nine days later.
-- *If the owner adds hours:* keep the table below as is and publish Video 7 on Sat Dec 26 at 12:00 pm (moving Short 4 to 6:00 pm and Short 8 to Dec 28). Extra founder time: about 4 to 5 hours (estimate).
-- Either way, Video 7 waits for the owner's answer on what the micro-stamp is, and for the clinic price check described under Video 7.
+Publish times are Eastern; 12:00 pm for long videos and 6:00 pm for Shorts are my starting guess (estimate), not data.
 
-The table below is the round-one plan (six videos). Apply one of the two changes above.
-
-Times are Eastern. The noon and 6 pm slots are my starting guess (estimate), not data; after the first week, move to whatever hours YouTube Studio's "When your viewers are on YouTube" shows, if it has enough data to show anything. Nothing publishes on Dec 24 or 25. Each long-form video should go live on or after the day its matching article is live, so the description link works; coordinate dates with the Content Creator's calendar.
-
-| Date | Day | Publish | Other work that day |
+| Date | Day | Video work | Gated on |
 |---|---|---|---|
-| Dec 14 | Mon | Nothing | Create and verify channel, handle, banner, description, links, playlists (empty), upload defaults. Film Videos 1 and 3. |
-| Dec 15 | Tue | **Video 1: What Is PDRN?** 12:00 pm | Pinned comment. Embed in article. Test that the description link is clickable. Film Video 2. |
-| Dec 16 | Wed | Short 1, 6:00 pm | Edit Video 3 |
-| Dec 17 | Thu | **Video 3: 1% PDRN label** 12:00 pm | Pinned comment, embed. Add Video 3 as end-screen target on Video 1. |
-| Dec 18 | Fri | Short 5, 6:00 pm | Film Videos 4 and 6 |
-| Dec 19 | Sat | **Video 2: How to Use** 12:00 pm; Short 2, 6:00 pm | Pinned comment, embed |
-| Dec 20 | Sun | Short 3, 6:00 pm | Edit Video 4. Film Video 5. |
-| Dec 21 | Mon | **Video 4: PDRN vs Niacinamide** 12:00 pm | Pinned comment, embed. First look at retention graphs for Videos 1 and 3. |
-| Dec 22 | Tue | Short 6 at 12:00 pm; Short 7 at 6:00 pm | Edit Video 5 |
-| Dec 23 | Wed | **Video 5: Routine After 40** 12:00 pm; Short 9, 6:00 pm | Pinned comment, embed |
-| Dec 24 | Thu | Nothing | Off |
-| Dec 25 | Fri | Nothing | Off |
-| Dec 26 | Sat | Short 4 at 12:00 pm; Short 8 at 6:00 pm | Edit Video 6 |
-| Dec 27 | Sun | **Video 6: 7 Mistakes** 12:00 pm; Short 11, 6:00 pm | Pinned comment, embed. Update all end screens to final targets. |
-| After | Dec 28 to 30 | Shorts 10 and 12, one per day | These two fall just outside the window on purpose so the channel does not go silent the day the plan ends. If all twelve must be inside the window, publish Short 10 on Dec 23 at 9 pm and Short 12 on Dec 27 at 9 pm. |
+| Dec 14 to 16 | Mon to Wed | Nothing for video. The owner emails the manufacturer and settles the open facts; the site fixes happen | |
+| Dec 17 | Thu | Create and verify the channel (handle, banner, description without the 1% clause, links, empty playlists, upload defaults). Film Video 1 | Founder wording confirmed before filming |
+| Dec 18 | Fri | Edit Video 1, thumbnail, captions file | |
+| Dec 19 | Sat | **Video 1: What Is PDRN?** 12:00 pm, embedded in `/blogs/journal/salmon-dna-for-your-face-what-pdrn-really-does-and-what-it-cant`. **Short 1** 6:00 pm. Pinned comment. Test that the description link is clickable | "A lot of Korean serums" hook line in place; owner approves the cut |
+| Dec 20 | Sun | Nothing | |
+| Dec 21 | Mon | Film Video 3 if gate 1 is cleared; otherwise film Video 2. First look at Video 1's retention graph | Video 3: gate 1, unbranded prop box. Video 2: amount per use from the label (5 to 10 drops) |
+| Dec 22 | Tue | Edit. (The label guide article publishes today if gate 1 is cleared) | |
+| Dec 23 | Wed | **Video 3: 1% PDRN? How to Read a PDRN Serum Label** 12:00 pm, embedded in `/blogs/journal/how-to-read-a-pdrn-serum-label`, with **Short 5** 6:00 pm. **If gate 1 is still open: Video 2: How to Use a PDRN Serum**, embedded in `/blogs/journal/how-to-use-pdrn-serum-and-what-to-pair-it-with`, with **Short 3** | Video 3 publishes only after the label guide is live |
+| Dec 24 to 26 | Thu to Sat | Nothing | |
+| Dec 27 | Sun | Review: views, retention shape and traffic sources for the two videos. Set each video's end screen to the other | |
 
-**Workload (estimate):** about 3 to 4 hours per long-form video (script check, filming, Remotion edit, thumbnail, upload) and about 30 to 45 minutes per Short, so roughly 26 to 33 hours across the two weeks for Dave and Nicole plus AI-assisted editing. If that is too much, the priority order is Video 3, Video 1, Video 2, Video 4, then 6, then 5. Four videos done properly are worth more than six rushed.
+**January, in this order** (one long video a week with one Short each is a sensible pace; dates set by the owner):
+1. Whichever of Video 3 or Video 2 did not publish on Dec 23. Video 3 still needs gate 1 and the live label guide.
+2. Video 4, PDRN vs niacinamide (article already live).
+3. Video 5, routine after 40 (Article B at `/blogs/journal/korean-skincare-routine-after-40`).
+4. Video 6, mistakes, on or after Jan 11 when `/blogs/journal/pdrn-serum-faq` is live.
+5. Video 7 and Shorts 13 and 14, last: only after the stamp question is closed and a table of eight opened clinic prices exists.
+6. The remaining Shorts, one or two a week, each after its parent video.
+
+**Workload (estimate):** about 3 to 4 hours per long-form video and about 30 to 45 minutes per Short, so about 8 to 9 hours in the window for two long videos, two Shorts and channel setup. All seven videos and fourteen Shorts would be about 30 to 38 hours, spread over January.
 
 ### Retention setup
 
@@ -823,7 +821,7 @@ Two elements only: one specific video (left) and the subscribe button (right). T
 | 6. Mistakes | Video 3 (label) | Card to Video 2 at mistake 4 |
 | 7. Clinic vs serum | Video 3 (label) | Card to Video 1 at the "what a serum is" beat |
 
-Pinned comment for Video 7: "Short version: a clinic PDRN treatment is a professional procedure; a PDRN serum is a cosmetic for intact skin and is not a substitute. Prices we mention are estimates from published US clinic pages in December 2026, so check your own city. We sell the serum, not treatments. Questions about a treatment itself are for a licensed professional, but ask us anything about the serum." Add Video 7 to the "PDRN Explained: Start Here" playlist after Video 4.
+Pinned comment for Video 7: "Short version: a clinic PDRN treatment is a professional procedure; a PDRN serum is a cosmetic for intact skin and is not a substitute. Any prices we mention come from published US clinic pages on the date shown, so check your own city. We sell the serum, not treatments. Questions about a treatment itself are for a licensed professional, but ask us anything about the serum." Add Video 7 to the "PDRN Explained: Start Here" playlist after Video 4.
 
 Until the target video exists, set the end screen to "Best for viewer" and change it on the day the target publishes.
 
@@ -831,7 +829,7 @@ Until the target video exists, set the end screen to "Best for viewer" and chang
 
 1. **Video 1:** "Short version: PDRN is salmon DNA fragments. In a serum it is a hydrating cosmetic; evidence for it on the skin's surface is limited, and most research is on injections. We make a PDRN serum, so judge our take with that in mind. Written version with sources is linked in the description. What is the one PDRN question you still have? We read every comment and the best ones become videos."
 2. **Video 2:** "The order: cleanse, PDRN serum on damp skin, moisturizer, sunscreen in the morning. Full written steps are in the description. Tell us what else is in your routine and we will tell you where the serum fits."
-3. **Video 3:** "ppm to percent: move the decimal four places left. 10,000 ppm = 1%. Got a label you cannot work out? Type the ppm number and the ingredient name exactly as printed and we will do the math with you. (We make a 1% PDRN serum.)"
+3. **Video 3:** "ppm to percent: move the decimal four places left. 10,000 ppm = 1%. Got a label you cannot work out? Type the ppm number and the ingredient name exactly as printed and we will do the math with you. (We make a PDRN serum.)" The words "1% PDRN serum" return only after gate 1.
 4. **Video 4:** "Honest take from a brand that sells PDRN: if you can only buy one, niacinamide has the stronger evidence. They work fine together. Which one is in your routine now?"
 5. **Video 5:** "The whole routine: cleanse, treat, seal, and sunscreen in the morning. Printable version is in the description. What is the one step you always skip?"
 6. **Video 6:** "All seven: 1) expecting injection results 2) no stated amount 3) no patch test 4) dry skin 5) no moisturizer on top 6) no sunscreen 7) judging too soon. Which one were you making? We sell a PDRN serum and every one applies to ours too."
@@ -845,7 +843,7 @@ Reply to every comment in the first 48 hours with a real answer. Never answer a 
 | PDRN Explained: Start Here | "What PDRN is, how to read a PDRN label, and how it compares with niacinamide. Honest explanations from the founders of Glassier Skin, who make a PDRN serum." | 1, 3, 4 |
 | How to Use a PDRN Serum | "Step-by-step: how to apply a PDRN serum, how to layer it, and the mistakes to avoid." | 2, 6, 3 |
 | Korean Skincare Routines After 40 | "Short, realistic Korean skincare routines for skin after 40: cleanse, treat, seal." | 5, 2, 6 |
-| PDRN in 60 Seconds (Shorts) | "Quick PDRN answers." | Shorts 1 to 12 |
+| PDRN in 60 Seconds (Shorts) | "Quick PDRN answers." | Every Short as it publishes (1 to 14) |
 
 Set each long-form video's own link in end screens and pinned comments to the playlist version of the URL where possible, so the next video autoplays from the playlist.
 
@@ -894,6 +892,7 @@ Set each long-form video's own link in end screens and pinned comments to the pl
   "inLanguage": "en",
   "publisher": {
     "@type": "Organization",
+    "@id": "SAME @id AS THE ORGANIZATION BLOCK IN PART 02",
     "name": "Glassier Skin",
     "url": "https://myglassierskin.com"
   },
@@ -918,6 +917,8 @@ Rules for filling it in:
 - Values for the other five videos: take `name` from the titles in section 2, `description` from the first sentence of each description, dates from the schedule in section 4.
 
 ### How to add it in Shopify without hand-editing every article
+
+**In the window: do not do this.** The Reality Checker cut the metafield theme edit. For the two videos in the window, paste the iframe and the script block by hand into the two articles (the "quick alternative" below). The metafield route is for January, once there are more than a few videos. In the JSON-LD, the publisher `@id` must be the same value as the Organization block in part 02. The example block uses Video 3, so its title, upload date and "1%" wording are gated on gate 1 like the video itself.
 
 1. In Shopify admin, add article metafields: `custom.youtube_id` (single line text), `custom.video_title`, `custom.video_description`, `custom.video_duration` (text, ISO format), `custom.video_upload_date` (date and time), `custom.video_thumbnail` (file).
 2. In the theme's article template, add one snippet that outputs the embed block and the JSON-LD only when `article.metafields.custom.youtube_id` is filled.
@@ -953,15 +954,23 @@ As I understand Google's current video rules (not re-verified today, the documen
 | 11 | Approve each video, thumbnail, description and pinned comment before it is published, per the brief | $0. About 10 minutes per video. |
 | 12 | Read the paid-promotion help text in the upload flow on the first upload and tick the box on all videos if it says own-brand content counts | $0 |
 
-**Added in round two**
+**Changed by the Reality Checker's review (these override the rows above where they differ)**
+
+- Item 2: in the window it is two long videos and two Shorts, about 8 to 9 founder hours (estimate), not 26 to 33.
+- Item 3: until the manufacturer answers, "1%" also stays out of the channel description, Short captions and pinned comments.
+- Item 10: the metafield theme edit is cut from the window; embeds are pasted by hand. $0.
+- Founder wording: scripts no longer say husband or wife. Owner says if that should be added, and only if true. $0.
+- Amount per use is said as 5 to 10 drops; owner checks it against the printed label directions. $0.
+
+**Added in round two, revised after the review**
 
 | # | Decision | Cost |
 |---|---|---|
-| 13 | How many long videos to make. This part now has seven; the Content Creator's calendar assumed two. Options: all seven (about 30 to 38 founder hours, estimate), six with Video 7 replacing Video 5 inside the window (about 26 to 33 hours, estimate, recommended), or two (Videos 3 and 1, about 8 hours, estimate) | $0 in fees; founder hours as stated |
-| 14 | Approve Video 7 (clinic treatment vs serum) and Shorts 13 and 14, including saying on camera that the serum is not a substitute for a treatment and that we will not show at-home needling | $0 |
-| 15 | Before Video 7 is filmed: open at least five published clinic price pages and confirm the "about $200 to $900 a session" range, which today rests on search-result summaries only | $0. About 30 minutes. |
-| 16 | Before Video 7 publishes: settle what the free micro-stamp is (does it pierce skin) and how the site describes it. A video warning about at-home needling cannot sit beside a product page that ships a skin-piercing tool with absorption wording | $0 |
-| 17 | Confirm the rewrite of `/blogs/journal/what-is-salmon-dna-pdrn` is published before Video 1 links to it on Dec 15; otherwise approve the fallback link named in section 2 | $0 |
+| 13 | Volume: two long videos and two Shorts in the window (Video 1 on Dec 19; Video 3 on Dec 23 if the manufacturer has answered, otherwise Video 2), and Videos 4, 5, 6, 7 in January in the order in section 4 | $0 in fees. About 8 to 9 founder hours in the window; about 22 to 29 more in January if all are made (estimates) |
+| 14 | Approve Video 7 (clinic treatment vs serum) and Shorts 13 and 14 for January, including saying on camera that the serum is not a substitute for a treatment and that we will not show at-home needling | $0 |
+| 15 | Before Video 7 is filmed: a table of eight opened, dated clinic price pages (the Bay Area page's table can serve). Without it, no price is said and Short 14 is not made | $0. Shares the Bay Area page's research time (about 6 hours per the review) |
+| 16 | Before Video 7 publishes: settle what the free micro-stamp is (does it pierce skin) and how the site describes it | $0 to answer. A regulatory adviser, if it pierces skin, is priced in the review at about $300 to $1,000 (rough estimate, not mine) |
+| 17 | Video 1 links to and is embedded in `/blogs/journal/salmon-dna-for-your-face-what-pdrn-really-does-and-what-it-cant`; the June article is redirected there by the SEO Specialist | $0 |
 
 Nothing in this part requires paid advertising, paid tools beyond what the owner already has, or any payment to third parties.
 
@@ -971,7 +980,7 @@ Nothing in this part requires paid advertising, paid tools beyond what the owner
 
 - No views, watch time, subscribers or rankings are promised. A channel with no history may see very few views in two weeks. The realistic two-week outcome is six indexed, well-labelled videos that answer specific searches, each tied to a matching page on the site.
 - No search-volume data was available (no Search Console, no keyword tool connected in this session). Target searches were chosen on judgement: specific questions, low competition from large channels, and a match to what the product can honestly say.
-- Clinic prices in Video 7 and Short 14 are estimates from search-result summaries of clinic and brand pages (2026-12-13); I did not open the pages. They must be checked before filming.
+- Clinic prices in Video 7 and Short 14 are now blanks. The range I gave in round two came from search-result summaries and has been removed.
 - From this session I could not reach myglassierskin.com, support.google.com or developers.google.com (blocked by the session's network settings). Article URLs were filled in round two from the coordinator's confirmed list and the SEO Specialist's slugs; I did not open them myself. YouTube disclosure rules and Google video markup rules are from search-result summaries and my own knowledge and should be confirmed in YouTube Studio and Google's documentation before the first upload.
 - The statements about topical PDRN evidence being limited, and about PDRN's molecular size limiting penetration of intact skin, come from search-result summaries of published reviews (listed below). I did not read the full papers. No study is quoted or cited by name in any script.
 

@@ -204,7 +204,7 @@ Hi [First name],
 
 Your piece on [exact article title] [one line on what you took from it]. I have a small story that may suit [section or column name].
 
-My husband Dave and I run Glassier Skin from [city, province]. [OWNER TO FILL IN, TRUE DETAILS ONLY: one or two sentences on why you started. For example what your own routine looked like before, what you were looking for on PDRN labels and could not find, how you found a Korean manufacturer.]
+My co-founder Dave Dahl and I run Glassier Skin from [city, province]. [OWNER TO FILL IN, TRUE DETAILS ONLY: one or two sentences on why you started, in your own words. If you want to say how you and Dave are related, say it here yourself; nothing in this draft assumes it.]
 
 What we ended up with is deliberately narrow: one product, a Korean-made salmon DNA PDRN serum, with the concentration printed on the pack (1%, 10,000 ppm), in a 100 mL bottle, built around three steps: cleanse, treat, seal. We are a very small brand and we're early. We think the interesting part for your readers is the question behind it: when an ingredient is the reason you buy something, should the label tell you how much is in it?
 
@@ -214,6 +214,8 @@ Best,
 Nicole Dahl
 Co-founder, Glassier Skin
 [phone] | myglassierskin.com
+[MAILING ADDRESS]
+Reply "no thanks" and I won't write again.
 
 Notes for the owner: do not add sales, customer counts or review numbers to this email. If a reporter asks how big the business is, say "small and early" and give a true figure only if you are happy to see it in print.
 
@@ -230,7 +232,7 @@ Answering your request on [topic as they worded it].
 [Two or three sentences that answer their actual question. Example for "what should shoppers look for in a PDRN serum":]
 "Start with the number. PDRN is often named on the front of a pack with no amount given, so look for a percentage or a ppm figure on the label or the product page: 1% is the same as 10,000 ppm. Then check the size, because serums range from 30 mL to 100 mL and the price per mL tells you more than the sticker price. Last, read the full ingredient list for added fragrance if your skin tends to react to it."
 
-Attribution: Nicole Dahl, co-founder of Glassier Skin, a Canadian-founded brand that sells a Korean-made PDRN serum (myglassierskin.com; brand facts at myglassierskin.com/pages/glassier-skin-facts). I'm a founder, not a dermatologist, so I can speak to labels, formulation choices and sourcing, and I'm happy to add more by email or phone today.
+Attribution: Nicole Dahl, co-founder of Glassier Skin, a Canada-based brand that sells a Korean-made PDRN serum (myglassierskin.com; brand facts at myglassierskin.com/pages/glassier-skin-facts). I'm a founder, not a dermatologist, so I can speak to labels, formulation choices and sourcing, and I'm happy to add more by email or phone today.
 
 Nicole Dahl | [phone] | [email]
 
@@ -245,13 +247,21 @@ Nicole Dahl | [phone] | [email]
 | Help a B2B Writer | Free for sources (from knowledge; I could not confirm it is still running) | Poor. Requests are for B2B software and marketing writers, not skincare | Skip unless a retail or e-commerce founder request appears |
 | #journorequest on X, Bluesky and LinkedIn | Free | Fair. Mostly UK | Check twice a week |
 
-Expected effort: 20 minutes a day scanning, two or three answers a week. Most answers get no reply. That is normal and no placement is promised.
+Expected effort: 20 minutes a day scanning, two or three answers a week, starting Jan 5 and not in the Dec 14 to 27 window (the checker cut request scanning from the fortnight to fit the founders' hours). Most answers get no reply. That is normal and no placement is promised.
 
 ---
 
 ## 4. Two-week link and mention plan: 15 legitimate sources
 
 Ground rules: nothing below is a paid link, a swap or a bulk directory submission. Many of these links are nofollow. That is fine: the aim in two weeks is for a search for "Glassier Skin" to return real, consistent, brand-controlled results, and for the facts (1% PDRN, 100 mL, Korean-made, Canada-founded) to appear the same way everywhere. Use one identical brand description, one logo and the same product facts on every profile. All time and cost figures are my estimates.
+
+**Round three: the "When" column below is the round-one timing and no longer applies.** The Reality Checker's reconciled schedule (part 07, section 2) fits about 28 to 30 founder hours, and this table alone asked for about 27 to 30. What is left of this table inside Dec 14 to 27:
+- Dec 14: item 12 (the manufacturer email, which is also gate 1) and the free alerts.
+- Dec 18: the LinkedIn company page from item 1, and the first Google Trends pull for section 6. The fact sheet goes live that day only if gate 1 is cleared.
+- Dec 22: second Trends pull.
+- Dec 23: items 5 and 6 (ingredient databases), only with the printed PDRN name and a photo of the ingredient list from the bottle.
+
+Everything else moves to January: the rest of item 1, items 2 to 4, 7, 9, 13, 14 and 15. Items 8 (Trustpilot), 10 (Thingtesting) and 11 (Canadian directories and Chamber) are on the checker's cut list and are dropped unless the owner asks for them later. Item 7 (Google Merchant Center) is not connected until the compare-at prices are proven or removed, because the feed may publish them to Google Shopping as "was" prices. Item 3 (/pages/press) goes in the footer "Guides" column when it exists. Item 15 (label check) is one page at the SEO Specialist's URL, live Jan 4; nobody has claimed the writing, so the owner assigns it.
 
 | # | Source | What it gives | Effort (estimate) | Cost (estimate) | When |
 |---|---|---|---|---|---|
@@ -277,30 +287,37 @@ Not on the list, on purpose: bulk directory packages, paid "guest post" placemen
 
 ### Day-by-day
 
-- Dec 14 (Mon): owner checks (proof of 1%, review count, quote). Items 1, 2, 12. Alerts on.
-- Dec 15 (Tue): press page drafted. First pitches: Pitch A to targets 1 to 5 and 8.
-- Dec 16 (Wed): items 4, 5, 6. Pitch A or B to targets 13, 16, 17, 22 to 25. Podcast pitches begin.
-- Dec 17 (Thu): item 7. Pitch B to targets 6, 7, 18 to 21. Seeding outreach messages go out (section 5).
-- Dec 18 (Fri): items 8, 9. No pitching on Friday.
-- Dec 21 to 22: items 10, 11. Seed parcels ship to those who said yes. Label-check asset finished.
-- Dec 23 to 27: no pitching. Daily 20-minute scan of journalist requests only. Log every send and reply in one sheet (outlet, writer, date, pitch, reply, follow-up date).
-- Jan 5 to 7: single follow-up to every Dec pitch; pitch the label check to targets 9 to 12; optional wire release.
+This follows the Reality Checker's reconciled schedule. No pitch, podcast pitch, request scan or seeding message goes out in the window.
 
-What to measure (and what to expect): pitches sent (target 25), replies, samples requested, mentions and links earned, brand-name impressions in Search Console once it is connected. A realistic result by Dec 27 is about 10 to 14 live profiles and listings, a handful of replies, and no published coverage yet. Coverage from this work, if it comes, comes in January and February.
+- Dec 14 (Mon): owner emails the manufacturer (1% basis, printed PDRN name, what the stamp is, whether the manufacturer may be named). Owner checks how the 621 reviews arrived, and decides the compare-at prices and the trademark symbol. Alerts on.
+- Dec 15 to 17: no PR work. The site fixes and the first article come first.
+- Dec 18 (Fri): LinkedIn company page. Google Trends export, first pull. Fact sheet live if gate 1 is cleared.
+- Dec 22 (Tue): Trends export, second pull.
+- Dec 23 (Wed): ingredient database submissions, if the printed PDRN name is known.
+- Dec 24 to 26: nothing.
+- Dec 27: fortnight review. For this part: which gates are still open, whether the fact sheet is live, whether two clean Trends pulls exist.
+- Jan 4: label check page live.
+- Jan 5 to 7: the one press wave. Pitch A to targets 1 to 5 and 8; Pitch A or B to 13, 16, 17, 22 to 25; Pitch B to 6, 7, 18 to 21; the label check to 9 to 12; the PDRN Index pitch only if two clean pulls exist and its page is live. Request scanning (Pitch C) and podcast pitches start this week. Log every send and reply in one sheet (outlet, writer, date, pitch, reply, follow-up date, opt-out).
+- Jan 12 to 14: the single follow-up.
+- After that: five seeded bottles, once the stamp and review questions are closed.
+
+What to measure (and what to expect): by Dec 27 this part will have produced no pitches, no coverage and no links, by design. It will have the proof of the 1% (if the manufacturer answers), one LinkedIn page, two Trends pulls and possibly the fact sheet and database listings. From January: pitches sent (target 25), replies, samples requested, mentions and links earned, brand-name impressions in Search Console. Coverage, if it comes, comes in late January and February. None is promised.
 
 ---
 
 ## 5. Product seeding plan for micro creators and editors
 
-**Size:** 30 full-size bottles. 20 to micro creators, 10 to editors and writers from the target list who say yes to Pitch A.
+**Size and timing (round three):** 5 full-size bottles, in January, after the press wave and only once the micro-stamp and review questions are closed. No seeding message goes out in Dec 14 to 27. For a store with 3 orders in 90 days, five is the right first test. Suggested split: 3 micro creators, and 2 held for editors or writers who say yes to Pitch A. Decide on more only after seeing what the five produce.
 
-**Who to pick (creators):** 5,000 to 50,000 followers on Instagram, TikTok or YouTube; in the US or Canada; an audience that is mostly women 30 and over; already posts about K-beauty, ingredient lists, minimalist routines or skincare in their 40s; real comments; no history of medical claims. Aim for at least 8 of the 20 to be Asian-American or Asian-Canadian creators who already review Korean skincare, and at least 5 to be Canadian. The Reddit Community Builder and Video Optimization Specialist may have names; build one shared list so nobody is contacted twice.
+**Who to pick (creators):** 5,000 to 50,000 followers on Instagram, TikTok or YouTube; in the US or Canada; an audience that is mostly women 30 and over; already posts about K-beauty, ingredient lists, minimalist routines or skincare in their 40s; real comments; no history of medical claims. Of the three, aim for at least one Asian-American or Asian-Canadian creator who already reviews Korean skincare. The Reddit Community Builder and Video Optimization Specialist may have names; build one shared list so nobody is contacted twice.
 
-**How:** ask first, ship second. Send a short message, wait for a yes and an address, then send. Never send unrequested parcels.
+**How:** ask first, ship second. Send a short message, wait for a yes and an address, then send. Never send unrequested parcels. Send the message by email to an address the creator publishes for work or collaborations. Do not send it as a direct message to a Canadian creator; if no work email is published, skip that person.
 
 Outreach message:
 
 > Hi [name], I'm Nicole, co-founder of Glassier Skin. I liked your [specific post]. We make one product, a Korean-made salmon DNA PDRN serum with the concentration printed on the pack (1%, 10,000 ppm), 100 mL, no added fragrance. Could I send you a bottle to try? It's a gift. You don't have to post, and if you do, please say whatever you honestly think. If you post, the rules in the US and Canada say you need to mention it was gifted, and I've put a note about that in the parcel.
+>
+> Nicole Dahl, Glassier Skin, [MAILING ADDRESS]. Reply "no thanks" and I won't write again.
 
 **What goes in the parcel:** one bottle, a fact card (the same facts as /pages/glassier-skin-facts, with that URL printed on it), and this note. The micro-stamp set is left out of seeded parcels until the owner confirms what it is and whether it pierces skin:
 
@@ -325,9 +342,9 @@ Blog posts and written reviews: add one line at the top, "Glassier Skin sent me 
 - Before reposting any creator content, get written permission and keep the disclosure visible in the repost.
 - Keep a log: who was sent what, when, what was asked, link to any post, whether the disclosure is present.
 
-**Cost (estimate):** 30 bottles at cost of goods (not in the brief; owner to supply) plus postage of about USD $8 to $15 per parcel in North America, so about $240 to $450 in shipping. At retail value that is about $2,400 of product. No fees are paid to anyone.
+**Cost (estimate):** 5 bottles at cost of goods (not in the brief; owner to supply) plus postage of about USD $8 to $25 per parcel in North America (my estimate was $8 to $15; the AI Citation Strategist's was $10 to $25), so about $40 to $125 in shipping. At retail value that is about $400 of product. No fees are paid to anyone.
 
-**What to expect:** from 20 creators who accept, perhaps a third to a half post within six weeks. That is an estimate from general practice. No post is promised.
+**What to expect:** from three creators who accept, one post within six weeks would be a fair result, and none is possible. That is an estimate from general practice. No post is promised.
 
 ---
 
@@ -336,6 +353,12 @@ Blog posts and written reviews: add one line at the top, "Glassier Skin sent me 
 **What it is and what it is for.** The owner wants customers in metros where PDRN and microneedling are searched most, starting with San Francisco. An online-only store cannot appear in Google's local map results there, and the team will not build near-identical city pages. What PR can do is give local and beauty writers a reason to name the brand in a story about their own city: a ranked table of US metros by search interest in PDRN and microneedling, built from Google Trends data, with the method published. Local writers use "where does our city rank" stories, and AI answer engines cite pages with a clear table and method. The index lives on one page of the site (suggested /pages/pdrn-index; the SEO Specialist to confirm the URL and menu place) and links to the three to five metro treatment pages the team is writing and to the fact sheet.
 
 **No data is in hand.** Every number below is a marked blank. Nothing is pitched until the owner has exported the data and the table is filled from the export files.
+
+**Round three (Reality Checker's decisions, which replace the text below where they differ):**
+- Inside Dec 14 to 27 only the export happens: first pull Dec 18, second pull Dec 22. The page, the headline and the pitch are January work, and the pitch joins the Jan 5 to 7 wave only if two clean pulls exist.
+- Method is the Content Creator's (part 03, Brief H): PDRN and microneedling each exported alone, two pulls, **two separate rankings, no blended score**. Step 8 and the "Combined" column are withdrawn. Rejuran and salmon DNA facial are exported too, and reported only if Trends returns metro data for them.
+- Page title is the SEO Specialist's: "PDRN Index: US Metros by Search Interest" (the theme adds the brand name). Refreshed quarterly.
+- Only one metro page (Bay Area) is approved, for January. The index links to that one page, not to "three to five".
 
 ### Method (owner exports; about 1 to 1.5 hours, estimate)
 
@@ -349,20 +372,22 @@ Blog posts and written reviews: add one line at the top, "Glassier Skin sent me 
 5. Repeat the exports on a second day. Trends works from a sample and small metros move between pulls. Use the average of the two pulls, and drop any metro that appears in only one.
 6. Keep the raw CSV files. Publish them, or offer them to any journalist who asks.
 7. To keep small-sample noise out, rank only metros that have a value in both pulls for both main terms. State how many metros that left.
-8. Combined score, if one is wanted: the plain average of the metro's PDRN value and its microneedling value. Say in the method note that this combined score is Glassier Skin's own simple sum and not a Google figure. The safer version is two separate rankings side by side with no combined score.
+8. No combined score. Publish two separate rankings side by side (withdrawn in round three: an average of the two terms).
 
 ### Table template (fill from the export files only)
 
 Source: Google Trends, United States, web search, [START DATE] to [END DATE], exported [DATE 1] and [DATE 2]. Values are Google Trends interest scores from 0 to 100, where 100 is the metro with the highest share of searches for that term.
 
-| Rank | Metro (as Google Trends names it) | PDRN interest (0 to 100) | Microneedling interest (0 to 100) | Combined (average of the two) |
-|---|---|---|---|---|
-| 1 | [BLANK] | [BLANK] | [BLANK] | [BLANK] |
-| 2 | [BLANK] | [BLANK] | [BLANK] | [BLANK] |
-| 3 | [BLANK] | [BLANK] | [BLANK] | [BLANK] |
-| 4 | [BLANK] | [BLANK] | [BLANK] | [BLANK] |
-| 5 | [BLANK] | [BLANK] | [BLANK] | [BLANK] |
-| ... to 25 | [BLANK] | [BLANK] | [BLANK] | [BLANK] |
+Two rankings, each sorted by its own term. A metro's rank in one says nothing about its rank in the other.
+
+| PDRN rank | Metro (as Google Trends names it) | PDRN interest (0 to 100, average of two pulls) | | Microneedling rank | Metro | Microneedling interest (0 to 100, average of two pulls) |
+|---|---|---|---|---|---|---|
+| 1 | [BLANK] | [BLANK] | | 1 | [BLANK] | [BLANK] |
+| 2 | [BLANK] | [BLANK] | | 2 | [BLANK] | [BLANK] |
+| 3 | [BLANK] | [BLANK] | | 3 | [BLANK] | [BLANK] |
+| 4 | [BLANK] | [BLANK] | | 4 | [BLANK] | [BLANK] |
+| 5 | [BLANK] | [BLANK] | | 5 | [BLANK] | [BLANK] |
+| ... to 25 | [BLANK] | [BLANK] | | ... to 25 | [BLANK] | [BLANK] |
 
 Rows to pull out for pitching: San Francisco-Oakland-San Jose rank [BLANK] of [BLANK] metros; and the top five metros, whichever they turn out to be.
 
@@ -370,7 +395,8 @@ Method note to print under the table: "Google Trends shows how large a share of 
 
 ### Headline options (pick after the data is in; blanks are deliberate)
 
-- "The PDRN Index: The US Metros Searching Most for Salmon DNA Skincare"
+- Page title (fixed, from the SEO Specialist): "PDRN Index: US Metros by Search Interest". The options below are for the pitch subject line and the release headline only.
+- "The PDRN Index: The US Metros With the Highest Search Interest in Salmon DNA Skincare"
 - "[METRO] Leads the US in Search Interest for PDRN, Google Trends Data Shows"
 - "Where America Is Googling PDRN: [METRO 1], [METRO 2] and [METRO 3] Top the List"
 - "The Bay Area Ranks [BLANK] in the US for PDRN Search Interest". Use only if the rank is worth a headline. If the Bay Area is not near the top, the story still runs with the true leader, and the Bay Area pitch waits or is dropped.
@@ -412,6 +438,8 @@ Thanks for your time,
 Nicole Dahl
 Co-founder, Glassier Skin
 [phone] | myglassierskin.com
+[MAILING ADDRESS]
+Reply "no thanks" and I won't write again.
 
 For other metros, swap the metro name and rows. Pitch only metros that actually place in the top five, plus the Bay Area if its rank is worth reporting.
 
@@ -448,16 +476,23 @@ What to expect: local data items are short and often run without a link. A brand
 | 4 | Approve the press release and the founder quote (or rewrite the quote in your own words), supply the dateline city, the on-sale date and a media contact name, email and phone | $0 | Nothing is sent without it |
 | 5 | Confirm the product has been notified to Health Canada as a cosmetic (Cosmetic Notification Form), since it is sold in Canada | $0 | A Canadian editor or retailer may ask; outside my part to verify |
 | 6 | Wire distribution: yes or no. My recommendation is no for now, or the lowest tier only in the first week of January | About USD $149 for EIN Presswire basic (estimate; verify on their site). $0 if skipped | Buys a brand-search footprint. It does not buy links that count or coverage |
-| 7 | Seeding: approve 30 bottles and the outreach and parcel notes | Cost of goods for 30 bottles (owner to supply) plus about USD $240 to $450 postage (estimate) | The main paid item in this part, and the one most likely to produce real mentions |
-| 8 | Send the pitches from a founder's own address (Nicole or Dave), with each batch approved before sending; one follow-up only | $0; about 4 to 5 hours of founder time over two weeks (estimate) | Editors answer founders, not agencies, at this size |
+| 7 | Seeding, for January: approve 5 bottles (not 30) and the outreach and parcel notes, after the stamp and review questions are closed | Cost of goods for 5 bottles (owner to supply) plus about USD $40 to $125 postage (estimate) | A small first test for a store with 3 orders in 90 days |
+| 8 | Send the pitches in one wave on Jan 5 to 7 from a founder's address on the store's own domain, with the batch approved before sending; one follow-up only | $0; about 4 to 5 hours of founder time in January (estimate) | Editors answer founders, not agencies, at this size. Nothing is sent in Dec 14 to 27 |
 | 9 | Sign up for the free tiers of Source of Sources, HARO, Qwoted and Featured in the founder's name; choose who answers requests | $0 on free tiers. Paid tiers (about $99 to $149.99 a month, estimates) are not recommended | 20 minutes a day |
 | 10 | Create the profiles and listings in section 4 (items 1 to 11) | $0, except the optional Chamber of Commerce membership at about CAD $200 to $500 a year (estimate) | These are accounts in the business's name, so the owner must create or approve them |
 | 11 | Decide who is the single spokesperson for interviews and podcasts, and set aside 30 minutes to rehearse three messages: the number is on the bottle; one bottle, three steps; cosmetic claims only | $0 | One voice, no claims drift |
 | 12 | Approve building the "PDRN label check" page (with the Content Creator), on the condition that every row is checked against the live listing on a stated date and Glassier is shown in the same format as the others | $0; about 4 to 5 hours (estimate) | The asset most likely to earn editorial links after the two weeks |
-| 13 | Settle what "1% PDRN (10,000 ppm)" refers to (pure PDRN or a PDRN solution) and its printed ingredient-list name, and settle 10 or 11 peptides | $0 | Round two. The release, pitches and ingredient-database submissions wait on the first; the peptide number stays out until the second is settled |
+| 13 | Settle what "1% PDRN (10,000 ppm)" refers to (pure PDRN or a PDRN solution) and its printed ingredient-list name (gate 1). The peptide count is settled: 10 | $0 | The release, pitches and ingredient-database submissions wait on gate 1 |
 | 14 | Publish the fact sheet at /pages/glassier-skin-facts before the first pitch | $0 | Round two. Every pitch now links to it |
 | 15 | Export the Google Trends metro data for the PDRN Index (two terms, two pulls on different days) and keep the CSV files | $0; about 1 to 1.5 hours of owner time (estimate) | Round two. No table, headline or city pitch exists until this is done |
 | 16 | Approve the PDRN Index page and the local pitch once the table is filled, with the method note and the "what cannot be claimed" limits kept | $0; about 3 to 4 hours to build and check (estimate) | Round two. If the Bay Area does not rank near the top, the story leads with the true top metro |
 | 17 | Say what the micro-stamp is and whether it pierces skin. Until then it stays out of press, pitches and seeded parcels | $0 | Round two. Sending a skin-piercing tool to creators and editors raises safety and claims questions |
+| 18 | Round three. A contact email on the store's own domain, and a mailing address to print in pitches and creator messages | $0 to $8 a month for the email (AI Citation Strategist's estimate). A mailing address is $0 if the business address is used; a rented mailbox, if the owner does not want a home address in emails, is about CAD $15 to $30 a month (my estimate, unverified) | Needed before any pitch; the mailing address and opt-out line are for Canada's anti-spam law |
+| 19 | Round three. Confirm the anti-spam wording with counsel, or check it yourself against the CRTC's and FTC's own guidance | $0 if self-checked; counsel unpriced | Seven of the 25 targets are Canadian, and the messages are sent from Canada |
+| 20 | Round three. Confirm how the founders may be described: based in Canada, and whether "married", "couple" or "Canadian" is true and wanted in print | $0 | The release and pitches now say only "founders Dave and Nicole Dahl" and "Canada-based" |
+| 21 | Round three. Supply the trademark registration number, or keep the registered-trademark symbol off all press material | $0 | Using the symbol without a registration is a false statement of legal status |
+| 22 | Round three. Decide the compare-at prices before Google Merchant Center is connected | $0 | The feed may publish them to Google Shopping as "was" prices |
+
+Round three note on items 6, 9 and 10: the paid wire, Trustpilot, Thingtesting, the Canadian directories and the Chamber membership are on the Reality Checker's cut list. My recommendation on the wire was already no. Request-service signups (item 9) wait until Jan 5.
 
 Session note for whoever runs this next: to verify bylines and vendor prices, the hosts whowhatwear.com, thedailybeast.com, aol.com, bestreviews.com, evenskyn.com, einpresswire.com, helpareporter.com and featured.com need to be allowed in the session's network settings.

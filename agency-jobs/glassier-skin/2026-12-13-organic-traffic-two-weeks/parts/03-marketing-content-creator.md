@@ -1,10 +1,12 @@
 # Part 03: Marketing Content Creator (the writing)
 
-Round two version, 2026-12-13. Changed from round one: internal links filled with the confirmed journal URLs, prices and peptide wording set to the confirmed facts, the calendar rebuilt as the single team calendar, and two new briefs added for the owner's city direction.
+Round three version, 2026-12-13, after the Reality Checker's review (Part 07). Changed from round two: the micro-stamp paragraph is gone from Article B; Article B publishes at its own new URL; the June articles follow the SEO part's handling; the calendar is the Reality Checker's reconciled schedule with the cut list applied; "10 peptides" throughout; amount per use is the label's 5 to 10 drops with no bottle-life figure; every outbound citation is marked "open and confirm before publishing"; the workload figures are the Reality Checker's.
+
+**Round three status, which overrides anything older further down:** in the window this part contributes two articles (Routine article Dec 17, Label guide Dec 22 if gate 1 is cleared), one email (Dec 23) and three social posts. The press wave, the PDRN Index, the Bay Area page, the SEO Specialist's other articles and the remaining social posts are January. The summary paragraph below is corrected to match.
 
 ## Summary
 
-Two publish-ready journal articles are written in full below, each about 1,500 to 1,650 words (my estimate; not machine-counted): Article A, a label-reading guide to what 1% / 10,000 ppm PDRN means, and Article B, a three-step Korean routine after 40. Both now carry real internal links to the journal URLs the coordinator confirmed, the confirmed single-bottle and bundle prices with no "was" price, and "peptides" with no number. To fit the SEO Specialist's one-owner-per-search map, Article A is positioned as the label-reading article that Video 3 links to (the ingredient report page keeps "what 1% means"), and Article B is proposed as the in-place rewrite of the existing June article at /blogs/journal/3-step-korean-skincare-routine, so no second routine page competes with it. Section 3 is now the single team calendar for Dec 14 to 27: site fixes and the AI citation baseline first, the SEO Specialist's six article dates, the Video Specialist's six long videos and Shorts, the PR pitch wave on Dec 15 to 17, one Reddit line per day, one email and 12 social posts. Section 7 adds two full briefs for the owner's city direction: a San Francisco Bay Area clinic-treatment page and the PDRN Index data story, both placed just after the window (Dec 30 and Jan 5) because neither can be written without data nobody has yet. Still open: Article A cannot publish until the owner confirms what the 1% refers to and the printed ingredient name (two `[[...]]` placeholders remain for exactly that); I could not open any external source page from this session, so the outbound links rest on search summaries and need a click-check; and the full calendar adds up to roughly 50 to 65 founder hours in two weeks (my sum of the team's own estimates), which is probably more than two people can do, so a cut order is given.
+Two publish-ready journal articles are written in full below, each about 1,500 to 1,650 words (my estimate; not machine-counted): Article A, a label-reading guide to what 1% / 10,000 ppm PDRN means, and Article B, a three-step Korean routine after 40. Both carry real internal links to the journal URLs the coordinator confirmed, the confirmed single-bottle and bundle prices with no "was" price, and "10 peptides" (the owner's decision: Tripeptide-1 appears plain and copper-bound and is counted once). Article A is the label-reading article that Video 3 links to (the ingredient report page keeps "this bottle"; the Label guide covers any label). Article B publishes at its own new URL, /blogs/journal/korean-skincare-routine-after-40; the existing June routine article is handled separately by the SEO part. Section 3 is the Reality Checker's reconciled schedule for Dec 14 to 27 with the cut list applied: owner facts, live claims and plumbing first, then two articles, two long videos, one email and three social posts, with press, the city pages and everything else under January. Section 7 holds two full briefs for the owner's city direction, a San Francisco Bay Area clinic-treatment page and the PDRN Index data story, both now January. Still open: Article A cannot publish until the owner confirms what the 1% refers to and the printed ingredient name (two `[[...]]` placeholders remain for exactly that); I could not open any external source page from this session, so every outbound citation is marked "open and confirm before publishing" and no article goes live until a person has done that; and the full round-two plan came to about 95 to 120 founder hours (the Reality Checker's sum) against 25 to 30 available, which is why the schedule is cut to about 28 to 30.
 
 ---
 
@@ -36,13 +38,13 @@ Notes that apply to both articles:
 **SEO title (40 characters, 56 with the suffix):** How to Read a PDRN Serum Label: ppm vs %
 **Meta description (about 145 characters):** What 1% PDRN means in plain numbers: 10,000 ppm, about 10 mg per gram. How to read a serum label, what the 1% line tells you, and what it cannot.
 **URL handle (suggested, new):** /blogs/journal/how-to-read-a-pdrn-serum-label
-**Publish:** Wed Dec 16, the day before Video 3, and only after the owner answers the two placeholders.
+**Publish:** Tue Dec 22 (the Reality Checker's schedule), the day before Video 3, and only after the owner answers the two placeholders and a person has opened and confirmed every outbound link.
 **Structured data:** Article + FAQPage + Person, plus the Video Specialist's VideoObject block once Video 3 is live.
 **Word count:** about 1,650 (estimate)
 
 ---
 
-# PDRN Serum Concentration Explained: What 1% (10,000 ppm) Means and How to Read a Label
+# How to Read a PDRN Serum Label: ppm vs %
 
 **The short answer:** A 1% PDRN serum contains 10,000 parts per million of PDRN: about 10 milligrams in every gram, or roughly one gram in a 100 mL bottle. The number tells you how much is in the bottle. It does not tell you how much reaches your skin, or what it does.
 
@@ -54,7 +56,7 @@ A percentage on a skincare label is a share of the whole formula. One percent me
 
 A water-based serum weighs close to 1 gram per millilitre, so a 100 mL bottle at 1% holds roughly 1 gram of PDRN in total. That last figure is our estimate, because the exact weight of a millilitre depends on the formula.
 
-Per use, the amounts are small. If you use about 1 mL for face and neck (an estimate; pumps and droppers vary), you are applying about 10 milligrams of PDRN. The rest of that millilitre is mostly water, humectants such as sodium hyaluronate, and the other ingredients on the list.
+Per use, the amounts are small. Our directions are 5 to 10 drops, so each application carries a small fraction of that one gram. The rest of each drop is mostly water, humectants such as sodium hyaluronate, and the other ingredients on the list.
 
 ## Is 1% the same as 10,000 ppm?
 
@@ -67,7 +69,7 @@ Yes. They are the same amount written two ways. "Ppm" means parts per million, a
 | 0.1% | 1,000 ppm | 1 mg |
 | 0.01% | 100 ppm | 0.1 mg |
 
-Brands often choose ppm because the number is bigger and looks more impressive. That is worth knowing when you compare: "1,000 ppm PDRN" sounds like a lot and is 0.1%. To convert, divide the ppm figure by 10,000 to get the percentage.
+A ppm figure looks bigger than the same amount in percent. That is worth knowing when you compare: "1,000 ppm PDRN" sounds like a lot and is 0.1%. To convert, divide the ppm figure by 10,000 to get the percentage.
 
 Two more things to check. First, whether the figure refers to pure PDRN or to a "PDRN complex" or "PDRN solution", which is PDRN already diluted in water and other ingredients. Ten percent of a diluted solution can be far less than 1% of the ingredient itself. Second, whether the number appears on the packaging or only in an advert. A number printed on the pack is one the brand has to stand behind.
 
@@ -116,7 +118,7 @@ What a stated concentration does give you is a fair basis for comparison and a b
 - **It is a cosmetic.** It can hydrate skin and improve how skin looks and feels. It is not a treatment for any skin condition, and it does not repair skin or change its structure. Both the [FDA](https://www.fda.gov/cosmetics/cosmetics-labeling/cosmetics-labeling-claims) and Health Canada draw this line between cosmetics and drugs.
 - **It is not an injection.** Results reported for in-clinic polynucleotide treatments are not results you should expect from a bottle.
 - **It will not replace sunscreen.** No serum does.
-- **It may not suit everyone.** Salmon-derived PDRN comes from fish. If you have a fish allergy, speak to your doctor before using it. Patch-test any new product on a small area for a few days first.
+- **It may not suit everyone.** Salmon-derived PDRN comes from fish. If you have a fish allergy, speak to your doctor before using it. Patch-test any new product on a small area first, following the directions on its label.
 - **The hydration you notice may come from the whole formula.** In our serum that includes sodium hyaluronate and niacinamide. We cannot tell you which ingredient is responsible for what you see in the mirror, and no brand can. If you are weighing the two ingredients, see [PDRN vs niacinamide](https://myglassierskin.com/blogs/journal/pdrn-vs-niacinamide-use-together).
 
 ## How do you compare two PDRN serums fairly?
@@ -147,7 +149,7 @@ No one should tell you it does. Most studies are on injections given by clinicia
 
 ### How much serum should I use, and how long does 100 mL last?
 
-About 1 mL for face and neck is typical for a serum (an estimate). At that amount twice a day, a 100 mL bottle lasts roughly seven weeks; once a day, roughly three months. Both figures are estimates and depend on how much you use. More in [how much serum you should use](https://myglassierskin.com/blogs/journal/how-much-serum-should-you-use).
+Our directions are 5 to 10 drops per use. How long a 100 mL bottle lasts depends on how many drops you use and how often, and we have not measured it, so we will not give you a number of weeks. More in [how much serum you should use](https://myglassierskin.com/blogs/journal/how-much-serum-should-you-use).
 
 *This article is general information about cosmetics, not medical advice. If you have a skin condition or an allergy, please speak to a dermatologist.*
 
@@ -302,60 +304,58 @@ Yes, if your skin tolerates them. Treat each as your treatment step for that tim
 
 ---
 
-## 3. The single team calendar, Dec 14 to Dec 27, 2026
+## 3. The team calendar, Dec 14 to Dec 27, 2026 (the Reality Checker's reconciled schedule)
 
-### How to read it
+This replaces my round-two calendar. It is the schedule in Part 07 section 2, with that part's cut list applied: two articles, two long videos and two Shorts in the window, no press, no city pages, and everything else under January. The Reality Checker puts it at about 28 to 30 founder hours (that part's estimate). Where any other part's dates differ, Part 07's dates govern.
 
-- Naming, to stop the two "Article A"s colliding: **my** two articles are called "Label guide" (Article A above) and "Routine rewrite" (Article B above). The SEO Specialist's six are "SEO-A" to "SEO-F", on that part's dates. Long videos are "V1" to "V6" and Shorts "Short 1" to "Short 12", numbered as in the Video part. Social posts are "Post 1" to "Post 12" (section 5).
-- Sources for each column: site fixes from Part 01 section 1; article dates from Part 01 section 3; videos and Shorts from Part 05 section 4, unchanged; Reddit from Part 06 section 3, shortened to one line; PR wave dates and the AI citation test from the round-two summaries (I did not read those two parts in full, so where they are more specific, they govern).
-- Nothing is published, sent or posted without the owner's approval. Video times are the Video part's (12:00 pm and 6:00 pm Eastern, that part's starting guess).
-- The SEO Specialist's six articles exist as outlines, not finished text. Each still has to be drafted (Claude can draft from the outline) and read by the owner, with competitor prices re-read on publishing day.
-
-### Three gates that move dates if they are not cleared
-
-1. **The 1% question** (pure PDRN or a solution, and the printed ingredient name). Until the manufacturer answers in writing: the Label guide, SEO-A, V3 and Shorts 5, 6 and 11 do not go out, and the PR pitches do not go out. If it is not answered by Tue Dec 15, swap V3 (Dec 17) with V2 (Dec 19), move the Label guide to the day before V3's new date, and hold SEO-A.
-2. **The home page claims** ("repairs... rebuilds", "clinically studied", "8 forms of hyaluronic acid", "Replaces your entire routine"). The PR Manager's condition is that no journalist is sent to the site until these are changed. They are on Dec 14 for that reason.
-3. **The 621 reviews.** Until confirmed: no rating markup on the product page, and no mention of reviews in any pitch, post, video or article.
+- **Gate 1** is the manufacturer's written answer on what the 1% refers to and the printed ingredient name. The Label guide, Video 3, Short 5, the fact sheet and the email all wait on it.
+- "Label guide" is my Article A. "Routine article" is my Article B.
+- Nothing is published, sent or posted without the owner's approval.
 
 ### Day by day
 
-| Date | Site fixes and tests | Articles (publish) | YouTube (publish) | PR | Reddit (one founder account) | Email and social | Owner's approvals that day |
-|---|---|---|---|---|---|---|---|
-| **Mon Dec 14** | First: connect Search Console and Bing and submit the sitemap; add the 404 redirect and fix the three dead links; home title and description; product title, description and Product markup (leave the rating out until reviews are confirmed); new menu and footer; change the flagged home page claims; unpublish the self-review article and redirect it. **AI citation baseline test** (the Strategist's 20 buyer prompts, results saved with the date). | None | None. Create and verify the channel. Film V1 and V3 (V3 only if gate 1 is cleared). | None. Final check of release and pitches against the three gates. | Create the account, paste the profile, read each community's rules; at most 1 or 2 kind replies. | None | Email the manufacturer (gate 1). Confirm reviews (gate 3). Approve the site fixes and SEO-A. |
-| **Tue Dec 15** | Titles and descriptions for the other eight pages; one H1 on the 12 pages with two; clean up /blogs/news and the two stray collections. Publish the fact sheet page (my placement; the AI Citation part governs). | **SEO-A:** Which PDRN Serums State Their PDRN Percent? (gate 1) | **V1:** What Is PDRN? 12:00 pm. Embed in /blogs/journal/salmon-dna-for-your-face-what-pdrn-really-does-and-what-it-cant. | **Pitch wave, day 1** (gates 1 to 3). | 3 comments, no links, no product. | Post 1 (what PDRN is, V1) | Approve the Label guide and V3. |
-| **Wed Dec 16** | Rewrite /blogs/journal/what-is-salmon-dna-pdrn in place (June article). Request indexing for SEO-A. | **Label guide** (my Article A), new URL (gate 1) | Short 1, 6:00 pm | **Pitch wave, day 2** | 4 comments; start earning karma in r/AsianBeauty. | Post 2 (ppm to percent) | Approve SEO-B. |
-| **Thu Dec 17** | Rewrite /blogs/journal/retinol-skin-barrier-damage-fix in place, using the draft `retinol-red-dry-skin-what-to-change`. Start the off-site listings (INCIDecoder and the others in the AI Citation part). | **SEO-B:** Medicube vs Anua vs Glassier PDRN Serums (prices re-read today) | **V3:** 1% PDRN label video, 12:00 pm. Embed in the Label guide. | **Pitch wave, day 3** | 4 comments; first PDRN thread, with the disclosure line. | Post 3 (the 1% line; V3) | Approve V2. |
-| **Fri Dec 18** | Shorten the remaining long article titles to 43 characters. Owner exports the Google Trends files for the PDRN Index (section 7, about 45 to 60 minutes, estimate). | None | Short 5, 6:00 pm | Log replies. No chasing. | 4 comments; reply to earlier threads. | Post 4 (five checks for any PDRN serum) | Approve SEO-C. |
-| **Sat Dec 19** | Request indexing for the week's articles. | **SEO-C:** Is a 100 mL Serum Worth It? Cost Per mL | **V2:** How to Use a PDRN Serum, 12:00 pm. Embed in /blogs/journal/how-to-use-pdrn-serum-and-what-to-pair-it-with. Short 2, 6:00 pm | None | 4 to 5 comments. | Post 5 (price divided by mL) | None |
-| **Sun Dec 20** | Merge /blogs/journal/our-story into the one founder story and redirect; rewrite the founder story and the glass skin article (use the draft `what-is-glass-skin-and-how-to-get-it`). | None | Short 3, 6:00 pm | None | 3 comments; send the modmail; publish founder post 1 on the founder's own profile. | Post 6 (how much serum is one use) | Approve SEO-D, V4, the Routine rewrite and the email. |
-| **Mon Dec 21** | **AI citation re-test, week 1** (same 20 prompts). First look at Search Console coverage. | **SEO-D:** PDRN Serum After 40: What to Expect | **V4:** PDRN vs Niacinamide, 12:00 pm. Embed in /blogs/journal/pdrn-vs-niacinamide-use-together. | None | 3 comments; check modmail. | Post 7 (PDRN after 40, honest expectations) | Approve V5. |
-| **Tue Dec 22** | Delete the draft `3-step-korean-skincare-routine-simple` once the rewrite is live. Start collecting published Bay Area clinic prices (section 7). | **Routine rewrite** (my Article B) goes live at /blogs/journal/3-step-korean-skincare-routine | Short 6, 12:00 pm; Short 7, 6:00 pm | None | 3 comments, one on a PDRN thread. No article links in comments. | **The one email, 2:00 pm**, after both linked articles are checked live. Post 8 (three steps). | Approve SEO-E. |
-| **Wed Dec 23** | Request indexing. | **SEO-E:** Salmon PDRN vs Plant PDRN | **V5:** Korean Skincare Routine After 40, 12:00 pm. Embed in the Routine rewrite. Short 9, 6:00 pm | None | 3 comments; founder post 2 in a subreddit only with a written moderator yes, otherwise on the profile. | Post 9 (salmon vs plant) | Approve SEO-F and V6. |
-| **Thu Dec 24** | None | None | None | None | 1 or 2 replies to open conversations. | Post 10 (winter dry-skin tip, no product) | None |
-| **Fri Dec 25** | None | None | None | None | Off | None | None |
-| **Sat Dec 26** | Request indexing. | **SEO-F:** PDRN Serum FAQ: Smell, Allergy, Shelf Life | Short 4, 12:00 pm; Short 8, 6:00 pm | None | 3 comments; answer routine questions in gift-money threads, no product. | Post 11 (questions before buying) | None |
-| **Sun Dec 27** | **AI citation re-test, week 2.** Fortnight review: Shopify sessions by source and landing page, Search Console impressions for the brand name, pages indexed. | None | **V6:** 7 PDRN Serum Mistakes, 12:00 pm. Embed in SEO-F (or the how-to article). Short 11, 6:00 pm | None | 3 comments; two-week review. | Post 12 (the fortnight's guides, one link to the Journal) | Decide what continues. |
+| Day | What goes live or gets done | Gated on |
+|---|---|---|
+| **Mon Dec 14** | Email the manufacturer (1% basis, printed PDRN name, allergen statement, period after opening, what the stamp is). Check how the 621 reviews arrived. Decide compare-at prices and the trademark symbol. Connect Search Console and Bing, submit the sitemap, check the site is indexed at all. 404 redirect and the three dead links. Remove the four flagged home page claims. Baseline citation test, 10 prompts. | Nothing. This day unblocks the rest. |
+| **Tue Dec 15** | Ten titles and descriptions, in the versions without "1%" and with "10 peptides". New menu and footer, without "Results". Product markup without rating and without the 1%. Unpublish and redirect four June articles: `what-is-salmon-dna-pdrn`, `best-serum-dry-irritated-skin-review`, `our-story`, `dave-nicole-glassier-skin-story`. | Owner's yes. The "Results" link and the rating wait on the reviews answer. |
+| **Wed Dec 16** | Claims read and one-heading fix on the nine unread live pages (four "7 reasons" pages, ingredient report, real results, about, routine guide, product page). Read the three drafts for claims, then paste two into the June URLs (`3-step-korean-skincare-routine`, `what-is-glass-skin-how-to-get-it`) and publish the retinol draft at its own URL, with the June retinol article unpublished and redirected to it. | Each draft passes a claims read. A draft that fails is not pasted; the June article is unpublished instead. |
+| **Thu Dec 17** | **Routine article: "Korean Skincare Routine After 40: 3 Steps"** at `/blogs/journal/korean-skincare-routine-after-40`. Request indexing. Social post (three steps). Create and verify the YouTube channel; film Video 1. Open the Reddit account, read each community's rules, send the modmail. | The article's six outbound links opened and confirmed. Husband-and-wife wording confirmed before filming. |
+| **Fri Dec 18** | Fact sheet at `/pages/glassier-skin-facts`, linked from footer, about and product pages. Organization, Brand and WebSite markup on the home page. LinkedIn company page. Google Trends export, first pull. | Gate 1; ingredient list read from the bottle; trademark symbol settled. If gate 1 is open, the fact sheet waits and only the markup, LinkedIn and Trends happen. |
+| **Sat Dec 19** | **Video 1: "What Is PDRN?"** embedded in `salmon-dna-for-your-face-what-pdrn-really-does-and-what-it-cant`. Short 1. Social post (what PDRN is). | Owner approves the cut. Channel description without the 1% unless gate 1 is cleared. |
+| **Sun Dec 20** | Nothing. | |
+| **Mon Dec 21** | Citation test, week 1. First look at Search Console. Film Video 3 (or Video 2). Reddit founder post 1 on the founder's own profile. | Video 3 only if gate 1 is cleared. |
+| **Tue Dec 22** | **Label guide: "How to Read a PDRN Serum Label: ppm vs %"** at `/blogs/journal/how-to-read-a-pdrn-serum-label`. Request indexing. Social post (ppm to percent). Then add the label-guide link back into the Routine article. Trends export, second pull. | Gate 1; both placeholders filled; its outbound links opened and confirmed. If gate 1 is open, nothing publishes today. |
+| **Wed Dec 23** | **Video 3: "1% PDRN? How to Read a PDRN Serum Label"** embedded in the Label guide, with Short 5. If gate 1 is open: Video 2, "How to Use a PDRN Serum", embedded in the existing how-to article, with Short 3. **The one email, 2:00 pm**, only if both articles and Video 3 are live. Ingredient database submissions. | Video 3 and the email: gate 1. Email: list consent and footer confirmed. |
+| **Thu Dec 24 to Sat Dec 26** | Nothing. | |
+| **Sun Dec 27** | Fortnight review: sessions by source, pages indexed, impressions for the brand name, which gates are still open. | None |
+| **Dec 17 to 23, daily** | Reddit: up to 15 minutes, comments only, no links, no product, r/AsianBeauty only after a written moderator reply. | First to cut if hours run short. |
 
-### Just after the window
+### What from this part runs in the window
 
-| Date | What |
+- **Routine article** (Article B): Thu Dec 17, at `/blogs/journal/korean-skincare-routine-after-40`.
+- **Label guide** (Article A): Tue Dec 22, at `/blogs/journal/how-to-read-a-pdrn-serum-label`, only if gate 1 is cleared.
+- **The one email:** Wed Dec 23, 2:00 pm, only if both articles and Video 3 are live.
+- **Three social posts** (section 5): Dec 17, Dec 19 and Dec 22, each on the day its article or video goes live.
+
+### January, in order
+
+| When | What |
 |---|---|
-| Dec 28 to 30 | Shorts 10 and 12, one a day (the Video part's choice, so the channel does not go silent). |
-| Wed Dec 30 | Publish the **San Francisco Bay Area clinic-treatment page** (section 7, Brief G), if at least eight dated, published clinic prices have been collected. If not, hold it. |
-| Tue Jan 5 | Publish the **PDRN Index** (section 7, Brief H), timed for the PR Manager's follow-up wave on Jan 5 to 7, which gives that wave something new to carry. |
-| Jan 5 to 7 | PR follow-up wave. |
-| Weekly | AI citation re-test with the same prompts. Two new journal articles a week. One June article brought up to standard each week until all are done. |
-| Four to six weeks on | First honest read of search results in Search Console. Re-run the one-owner check with real query data. |
+| Dec 28 | AI citation test, week 2 (10 prompts). |
+| Jan 4 | The label check page (Part 01's article A, "Which PDRN Serums State Their PDRN Percent?"). Nobody has claimed the writing; the owner assigns it. |
+| Jan 5 to 7 | One press wave with the release, plus the **PDRN Index** (section 7, Brief H) if two clean Trends pulls exist. |
+| After that | Part 01's articles C, E, F and B (Briefs C and D in section 6 are the writing instructions for three of them). Videos 2, 4, 5 and 6. Five seeded bottles. The remaining nine social posts, each released with the piece it points to. |
+| When its research is complete | The **San Francisco Bay Area page** (section 7, Brief G): eight opened clinic prices and the regulators' own wording first. One page only; no go-ahead for other metros until eight weeks of Search Console data. |
+| Only after the micro-stamp question is closed | Part 01's article M and Video 7. |
+| Four to six weeks on | First honest read of search results in Search Console. |
 
-### Workload, and what to cut first
+No standing "two articles a week" commitment (removed on the Reality Checker's advice). Each new article needs an owner fact or a table nobody else has.
 
-Adding up the team's own estimates: videos 26 to 33 hours, Reddit 7 to 9, site fixes about 7 to 9, owner review of eight articles at 1 to 2 hours each, plus approvals. That is roughly 50 to 65 founder hours in two weeks (my sum; every component is an estimate). If that is too much, cut in this order, last item first to go:
+### Workload
 
-1. Keep: all of Dec 14 and 15 (site fixes, claims, baseline test). Nothing else works without them.
-2. Keep: gate 1, then the Label guide, SEO-A and V3, which are the brand's one distinctive, honest angle.
-3. Keep: the Routine rewrite and V5.
-4. Then SEO-B and SEO-C, V1 and V2.
-5. First to drop: V6, V4 (the Video part's own order drops 5 and 6 first; I keep V5 because its article is written), SEO-E, SEO-F, Shorts beyond one per long video, the daily social posts, and Reddit beyond 15 minutes a day.
+My round-two figure of 50 to 65 hours was too low; it left out press, the city pages and the AI citation work. The Reality Checker's sum of every part's own estimates for the full round-two plan is **about 95 to 120 founder hours**, against **25 to 30 hours** two founders can realistically give in a fortnight that contains Dec 24 to 26. The schedule above is cut to fit that, at about 28 to 30 hours. All of these are estimates.
+
+The cut list is already applied (Part 07, fix 8). If hours still run short, the first things to go are the daily Reddit time and the three social posts. Never cut: the owner facts, the live claims, the redirect, titles, menu and Search Console.
 
 ---
 

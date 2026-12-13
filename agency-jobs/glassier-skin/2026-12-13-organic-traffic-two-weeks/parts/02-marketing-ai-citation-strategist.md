@@ -162,9 +162,9 @@ What each group does in the formula:
 
 ## Concentration
 
-The packaging states 1% PDRN, which is the same as 10,000 parts per million (ppm). [ONE SENTENCE FROM THE MANUFACTURER: WHETHER 1% REFERS TO PURE PDRN OR TO A PDRN SOLUTION.] The percentages of niacinamide and the other ingredients are not published.
+[HOLD: THE PDRN AMOUNT AND WHAT IT REFERS TO (PURE PDRN OR A PDRN SOLUTION, BY WEIGHT), IN THE MANUFACTURER'S CONFIRMED WORDING. THIS WHOLE SECTION STAYS OFF THE PAGE UNTIL THAT ANSWER IS IN WRITING.] The percentages of niacinamide and the other ingredients are not published.
 
-A note on comparing numbers: PDRN figures are hard to compare between brands. Some brands state no amount at all, and some quote the amount of a diluted PDRN solution or a branded ingredient blend, not pure PDRN. A higher number does not by itself mean a better serum.
+A note on comparing numbers: a PDRN figure can refer to pure PDRN, to a diluted PDRN solution or to a branded ingredient blend, so figures from different products are not always like for like. A higher number does not by itself mean a better serum.
 
 ## How to use it
 
@@ -183,17 +183,7 @@ Use morning and night. In the morning, finish with sunscreen. Individual results
 | 3 bottles | $149.99 | 300 mL | $0.50 |
 | 4 bottles | $189.99 | 400 mL | $0.475 |
 
-How that compares with other PDRN serums. Competitor prices are approximate, taken from third-party listings in December 2026, and change often. Check the retailer before relying on them.
-
-| Serum | Approx. price | Size | Approx. price per mL |
-|---|---|---|---|
-| Glassier Skin Salmon DNA PDRN Serum | $79.99 | 100 mL | $0.80 |
-| Medicube PDRN Pink Peptide Serum | about $24 | 30 mL | about $0.80 |
-| Anua PDRN Hyaluronic Acid Capsule 100 Serum | about $28 | 30 mL | about $0.93 |
-| The INKEY List PDRN Serum (plant-derived) | about $18 | 30 mL | about $0.60 |
-| Medik8 Exo-PDRN | about $96 | 30 mL | about $3.20 |
-
-Read plainly: a single bottle of Glassier Skin costs more up front than most PDRN serums because the bottle is more than three times the usual 30 mL size. Per mL, one bottle is about level with Medicube, above The INKEY List and well below Medik8. The bundles bring the price per mL down to between $0.475 and $0.60.
+Read plainly: one bottle is 100 mL, more than three times the 30 mL size many face serums come in, so the price for a single bottle is higher up front. The bundles bring the price per mL down to between $0.475 and $0.60.
 
 ## Who it is for
 
@@ -214,7 +204,7 @@ Glassier Skin Salmon DNA PDRN Serum is a cosmetic. It hydrates and is intended t
 
 ## Guarantee, shipping and returns
 
-Glassier Skin offers a 90-day money-back guarantee. If you are not happy with your results, contact us within 90 days of your order for a refund. Shipping is free. Orders ship to the United States and Canada and are priced in US dollars. Every order includes a free micro-stamp set.
+Glassier Skin offers a 90-day money-back guarantee. If you are not happy with your results, contact us within 90 days of your order for a refund. Shipping is free. Orders ship to the United States and Canada and are priced in US dollars.
 
 ## Not to be confused with
 
@@ -230,33 +220,40 @@ Page text ends above the line.
 
 Notes on the fact sheet, for the owner and the Reality Checker:
 
-- Peptide count. The store's ingredient list names 11 peptides (Acetyl Hexapeptide-8, Palmitoyl Pentapeptide-4, Palmitoyl Tripeptide-1, Tripeptide-1, Copper Tripeptide-1, Hexapeptide-9, Nonapeptide-1, Acetyl Tetrapeptide-2, Acetyl Tetrapeptide-5, Oligopeptide-29, Oligopeptide-32). The brief and the product page say "10 peptides including copper tripeptide-1". The fact sheet and the answer blocks avoid a number until the owner checks the bottle. Then use one number everywhere.
+- Peptide count, settled by the owner: the claim is "10 peptides" everywhere. The list shows eleven peptide names because Tripeptide-1 appears plain and bound to copper (Copper Tripeptide-1), and the pair is counted once. The fact sheet carries one line explaining this under the ingredient list, so a reader or an AI engine that counts eleven finds the explanation on the same page.
+- Competitor price table removed (Reality Checker fix 6). Nobody on the team opened a competitor's own listing, so the figures were the brief's estimates and unverified. The cross-brand comparison lives on one page only, the label check page planned for Jan 4, with each brand's own listing opened and dated. The fact sheet can link to it once it is live.
+- Ingredient order. The store-record list puts "PDRN" fifth, above 1,2-Hexanediol and Butylene Glycol. A careful reader will ask how an ingredient stated at 1% sits above the solvents. The manufacturer's written answer should cover this as well.
+- Trademark and Glossier. The owner supplies the registration number or removes the registered-trademark symbol before this page goes live. The "not affiliated with Glossier, Inc." sentence stays on this page only and has been taken out of the home page markup.
 - "PDRN" on an ingredient list. Ingredient databases usually file this ingredient under the INCI name "Sodium DNA". Ask the manufacturer which name is on the official formula sheet, because the database submissions in section 5 need it. This is an observation to verify, not a finding that the label is wrong.
 - "No added colorants and no drying alcohol" is read from the store-record ingredient list. Delete that sentence if the printed bottle differs.
 - Review count. The fact sheet leaves reviews out. Add "Customer reviews: [NUMBER] on the product page" only after the owner confirms the 621 are real, on-site, verified reviews.
 - The "External use only, avoid the eyes, broken skin, pregnant or breastfeeding" lines are standard cosmetic cautions added by me, not taken from the bottle. The fish allergy and patch test lines are from the store record.
 - Prices and per-mL figures for Glassier ($0.80, $0.60, $0.50, $0.475) are the live prices confirmed by the coordinator on 2026-12-13. The store's "compare at" prices are unconfirmed as real selling prices, so the fact sheet, the answer blocks and the markup quote no "was" price and no percent-off, and nothing built from this part should add one.
-- The micro-stamp. The fact sheet says only that a micro-stamp set is included. What it is (and whether it pierces skin) is unsettled. Once the owner settles it, add one plain sentence describing it under "Guarantee, shipping and returns"; if it pierces skin, add the caution wording from section 7 to "Who should not use it, and cautions". Never describe it as making the serum absorb deeper. Competitor figures are the brief's estimates. Rejuran is left out of the table because no verified price was available.
+- The micro-stamp. All three mentions have been removed from the fact sheet (Reality Checker fix 5). What it is, and whether it pierces skin, is unsettled. Once the owner settles it, add one plain sentence describing it under "Guarantee, shipping and returns"; if it pierces skin, add the caution wording from section 7 to "Who should not use it, and cautions". Never describe it as making the serum absorb deeper.
+- Amount per use is stated one way only, as printed on the product page: 5 to 10 drops. No bottle-life duration is printed anywhere until the owner confirms the dispenser type and the label directions.
 - The home page currently says "8 forms of hyaluronic acid", "repairs ... rebuilds your skin barrier from within" and "clinically studied. independently verified." Those contradict this fact sheet. AI engines quote whichever version they find, so the home page must be corrected in the same week, or the fact sheet loses its point.
 
 ---
 
 ## 3. Answer blocks: 10 question-and-answer pairs with FAQPage JSON-LD
 
-Each answer is 49 to 59 words (counted). Put the question as a visible subheading and the answer as visible text directly under it. The JSON-LD must match the visible text word for word.
+Status after the Reality Checker's review (round three): eight blocks are live candidates, two are withdrawn (Q6 and Q7). Each remaining answer is 41 to 59 words (counted). Put the question as a visible subheading and the answer as visible text directly under it. Where markup is used, it must match the visible text word for word.
 
-Placement:
+Placement, one page per question:
 
-- Product page: Q1, Q4, Q5, Q6, Q7, Q10.
-- PDRN articles: Q2 and Q3 in the PDRN how-to article (and Q2 at the top of any "Is 1% PDRN a lot" article), Q8 in the "PDRN vs niacinamide" article, Q9 in /pages/routine-guide and /pages/women-in-their-40s.
+- Product page, as visible questions only, with no FAQPage markup: Q1, Q4, Q5, Q10.
+- Q2: the label guide, /blogs/journal/how-to-read-a-pdrn-serum-label (Content Creator's Article A, planned Dec 22, gated on the manufacturer's answer). It is that article's own FAQ answer, so it is not added anywhere else.
+- Q3: /blogs/journal/salmon-dna-for-your-face-what-pdrn-really-does-and-what-it-cant.
+- Q8: /blogs/journal/pdrn-vs-niacinamide-use-together.
+- Q9: /blogs/journal/korean-skincare-routine-after-40 only (Content Creator's Article B, planned Dec 17). Not on /pages/routine-guide and not on /pages/women-in-their-40s.
 
-### The ten blocks
+### The blocks
 
-**Q1. What is Glassier Skin Salmon DNA PDRN Serum?** (49 words)
-Glassier Skin Salmon DNA PDRN Serum is a Korean-made hydrating face serum sold in a 100 mL bottle. The packaging states 1% PDRN (10,000 ppm). It also contains niacinamide, sodium hyaluronate, glycerin and a peptide blend that includes copper tripeptide-1, with no added fragrance. It costs $79.99 at myglassierskin.com.
+**Q1. What is Glassier Skin Salmon DNA PDRN Serum?** (41 words without the held sentence)
+Glassier Skin Salmon DNA PDRN Serum is a Korean-made hydrating face serum sold in a 100 mL bottle. [HOLD: ONE SENTENCE STATING THE PDRN AMOUNT, ADDED ONLY AFTER THE MANUFACTURER'S WRITTEN ANSWER.] It contains salmon-derived PDRN, niacinamide, sodium hyaluronate, glycerin and 10 peptides including copper tripeptide-1, with no added fragrance. It costs $79.99 at myglassierskin.com.
 
-**Q2. Is 1% PDRN a lot?** (55 words)
-One percent PDRN equals 10,000 ppm, which sits in the range that brands publish when they publish a number at all. Several PDRN serums state no amount. Figures are also hard to compare, because some brands quote a diluted PDRN solution, not pure PDRN. A higher number does not by itself mean a better serum.
+**Q2. Is 10,000 ppm of PDRN a lot?** (46 words; this is the Content Creator's Article A answer, word for word, so the site says one thing. Gated with Article A on the manufacturer's answer)
+It is 1%. Whether that is "a lot" depends on what you compare it with, and many serums give no figure to compare. It is a clearly stated amount. There is no published evidence we know of that sets an ideal concentration for a PDRN serum.
 
 **Q3. What is PDRN in skincare?** (51 words)
 PDRN stands for polydeoxyribonucleotide, short fragments of DNA. In Korean skincare it is usually purified from salmon, which is why it is often called salmon DNA. In a cosmetic serum it is used as a skin-conditioning ingredient alongside humectants, to help skin feel hydrated and look smoother. Plant-derived versions also exist.
@@ -267,88 +264,26 @@ Use it after cleansing and before moisturizer. For Glassier Skin Salmon DNA PDRN
 **Q5. Who should not use a salmon PDRN serum?** (55 words)
 Salmon PDRN comes from fish. Anyone with a fish allergy should check with a doctor before using it. It is not vegan. Patch test first, and stop if skin stings, reddens or itches. If you are pregnant, breastfeeding or under a dermatologist's care for a skin condition, ask your clinician before adding any new product.
 
-**Q6. How much does Glassier Skin serum cost per mL compared with other PDRN serums?** (52 words)
-One 100 mL bottle of Glassier Skin serum costs $79.99, about $0.80 per mL. That is roughly level with Medicube's 30 mL PDRN serum at about $24, above The INKEY List at about $0.60 per mL, and well below Medik8 Exo-PDRN at about $3.20. Competitor prices are third-party listings and change often.
+**Q6. Withdrawn.** The per-mL comparison with named competitors is removed: no competitor listing was opened, so the prices were unverified. A comparison question can return on the label check page (planned Jan 4) once each brand's own listing has been opened and dated.
 
-**Q7. How long does a 100 mL bottle of PDRN serum last?** (54 words; the durations are my estimate, owner to check against real use)
-At the directed 5 to 10 drops, morning and night, a 100 mL bottle lasts roughly three to six months. That is an estimate based on about 0.05 mL per drop, and real use varies with dropper and habits. A typical 30 mL serum used the same way lasts roughly one to two months.
+**Q7. Withdrawn.** No bottle-life duration is printed until the owner confirms the dispenser type and the label directions. Amount per use is stated one way only, as on the product page: 5 to 10 drops.
 
-**Q8. Can you use PDRN serum with niacinamide, retinol or vitamin C?** (57 words)
-Yes. PDRN serums are generally layered without trouble alongside niacinamide, hyaluronic acid and peptides, and Glassier Skin's serum already contains all three. With retinol or vitamin C, it can be used as the hydrating step. Because the formula includes a copper peptide, some people use strong vitamin C at a different time of day. Patch test first.
+**Q8. Can you use PDRN serum with niacinamide, retinol or vitamin C?** (42 words)
+Yes. PDRN serums are generally layered without trouble alongside niacinamide, hyaluronic acid and peptides, and Glassier Skin's serum already contains all three. With retinol or vitamin C, it can be used as the hydrating step in the same routine. Patch test first.
 
 **Q9. What is a simple Korean skincare routine for women over 40?** (59 words)
 A simple Korean-style routine has three steps: cleanse, treat, seal. Wash with a gentle cleanser, press in one hydrating serum, then lock it in with moisturizer, plus sunscreen in the morning. For skin over 40, which often feels drier, look for humectants such as glycerin and sodium hyaluronate, niacinamide and peptides, and skip added fragrance if you react easily.
 
-**Q10. What is the Glassier Skin guarantee, and where is it sold?** (50 words)
-Glassier Skin offers a 90-day money-back guarantee: if you are not happy, contact the company within 90 days of your order for a refund. The serum is sold at myglassierskin.com, priced in US dollars, with free shipping to the United States and Canada. Every order includes a free micro-stamp set.
+**Q10. What is the Glassier Skin guarantee, and where is it sold?** (43 words)
+Glassier Skin offers a 90-day money-back guarantee: if you are not happy, contact the company within 90 days of your order for a refund. The serum is sold at myglassierskin.com, priced in US dollars, with free shipping to the United States and Canada.
 
-### FAQPage JSON-LD for the product page (Q1, Q4, Q5, Q6, Q7, Q10)
+### FAQPage JSON-LD for the product page: removed
 
-Add in a Custom Liquid block on the product template. Use only one FAQPage block per page. If the theme or an app already outputs FAQPage on the product page, add these questions to that block.
+The product-page FAQPage block (which held Q1, Q4, Q5, Q6, Q7 and Q10) has been taken out on the Reality Checker's fix 9. Google's FAQ guidelines exclude advertising use, three of those answers stated price, where to buy and the guarantee, and the markup would have brought no visible result in Google anyway. Q1, Q4, Q5 and Q10 stay on the product page as visible questions and answers, which is the part answer engines read.
 
-```html
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "@id": "https://myglassierskin.com/products/glassier-skin-serum-korean-glass-skin-formula#faq",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What is Glassier Skin Salmon DNA PDRN Serum?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Glassier Skin Salmon DNA PDRN Serum is a Korean-made hydrating face serum sold in a 100 mL bottle. The packaging states 1% PDRN (10,000 ppm). It also contains niacinamide, sodium hyaluronate, glycerin and a peptide blend that includes copper tripeptide-1, with no added fragrance. It costs $79.99 at myglassierskin.com."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do you use a PDRN serum?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Use it after cleansing and before moisturizer. For Glassier Skin Salmon DNA PDRN Serum, press 5 to 10 drops into clean skin, then seal with your moisturizer, morning and night. Finish with sunscreen in the morning. Patch test before first use. Individual results vary, so allow a few weeks of steady use."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Who should not use a salmon PDRN serum?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Salmon PDRN comes from fish. Anyone with a fish allergy should check with a doctor before using it. It is not vegan. Patch test first, and stop if skin stings, reddens or itches. If you are pregnant, breastfeeding or under a dermatologist's care for a skin condition, ask your clinician before adding any new product."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How much does Glassier Skin serum cost per mL compared with other PDRN serums?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "One 100 mL bottle of Glassier Skin serum costs $79.99, about $0.80 per mL. That is roughly level with Medicube's 30 mL PDRN serum at about $24, above The INKEY List at about $0.60 per mL, and well below Medik8 Exo-PDRN at about $3.20. Competitor prices are third-party listings and change often."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How long does a 100 mL bottle of PDRN serum last?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "At the directed 5 to 10 drops, morning and night, a 100 mL bottle lasts roughly three to six months. That is an estimate based on about 0.05 mL per drop, and real use varies with dropper and habits. A typical 30 mL serum used the same way lasts roughly one to two months."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What is the Glassier Skin guarantee, and where is it sold?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Glassier Skin offers a 90-day money-back guarantee: if you are not happy, contact the company within 90 days of your order for a refund. The serum is sold at myglassierskin.com, priced in US dollars, with free shipping to the United States and Canada. Every order includes a free micro-stamp set."
-      }
-    }
-  ]
-}
-</script>
-```
+### FAQPage JSON-LD entries for the journal articles (Q3, Q8, Q9)
 
-### FAQPage JSON-LD entries for the PDRN articles and routine pages (Q2, Q3, Q8, Q9)
-
-The newer articles already carry FAQPage markup. Do not add a second FAQPage block to those pages. Paste the matching Question objects below into the existing "mainEntity" list of each page. The full block is shown so it can also be used as-is on a page that has no FAQPage yet (for example /pages/routine-guide); in that case keep only the questions that are visible on that page.
+The newer articles already carry FAQPage markup. Do not add a second FAQPage block to a page. Paste the one matching Question object below into the existing "mainEntity" list of its page: Q3 into the salmon-DNA article, Q8 into the PDRN and niacinamide article, Q9 into Article B. Q2 is not here because it is already Article A's own FAQ answer and that article carries its own markup.
 
 ```html
 <script type="application/ld+json">
@@ -356,14 +291,6 @@ The newer articles already carry FAQPage markup. Do not add a second FAQPage blo
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Is 1% PDRN a lot?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "One percent PDRN equals 10,000 ppm, which sits in the range that brands publish when they publish a number at all. Several PDRN serums state no amount. Figures are also hard to compare, because some brands quote a diluted PDRN solution, not pure PDRN. A higher number does not by itself mean a better serum."
-      }
-    },
     {
       "@type": "Question",
       "name": "What is PDRN in skincare?",
@@ -377,7 +304,7 @@ The newer articles already carry FAQPage markup. Do not add a second FAQPage blo
       "name": "Can you use PDRN serum with niacinamide, retinol or vitamin C?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. PDRN serums are generally layered without trouble alongside niacinamide, hyaluronic acid and peptides, and Glassier Skin's serum already contains all three. With retinol or vitamin C, it can be used as the hydrating step. Because the formula includes a copper peptide, some people use strong vitamin C at a different time of day. Patch test first."
+        "text": "Yes. PDRN serums are generally layered without trouble alongside niacinamide, hyaluronic acid and peptides, and Glassier Skin's serum already contains all three. With retinol or vitamin C, it can be used as the hydrating step in the same routine. Patch test first."
       }
     },
     {
@@ -418,8 +345,8 @@ Replace every value in CAPITALS. Delete any line whose value the owner cannot su
         "@type": "ImageObject",
         "url": "REPLACE_WITH_FULL_LOGO_IMAGE_URL"
       },
-      "description": "Glassier Skin is a skincare brand that sells Glassier Skin Salmon DNA PDRN Serum, a Korean-made hydrating face serum with 1% PDRN (10,000 ppm) stated on the packaging, in a 100 mL bottle.",
-      "disambiguatingDescription": "Independent skincare brand founded by Dave and Nicole Dahl. Spelled Glassier, from 'glass skin'. Not affiliated with Glossier, Inc.",
+      "description": "Glassier Skin is a skincare brand that sells Glassier Skin Salmon DNA PDRN Serum, a Korean-made hydrating face serum with niacinamide and 10 peptides, in a 100 mL bottle.",
+      "disambiguatingDescription": "Independent skincare brand founded by Dave and Nicole Dahl. Spelled Glassier, from 'glass skin'.",
       "foundingDate": "REPLACE_WITH_YEAR_OR_DELETE_LINE",
       "founder": [
         { "@type": "Person", "name": "Dave Dahl" },
@@ -481,6 +408,8 @@ Notes:
 - No review or rating markup belongs on the Organization. Ratings belong on the Product, and only once the owner confirms the reviews.
 - Entity consistency matters more than the markup itself. The brand should be written "Glassier Skin" everywhere (the store name is "GLASSIER SKIN" in capitals with a trailing space; the product title carries a registered-trademark symbol). Pick one spelling for text, and use the same name, the same one-sentence description and the same URL on every profile in sameAs.
 - The registered-trademark symbol should only be used if the mark is actually registered. Owner to confirm.
+- Round three, Reality Checker fixes applied to this block: the PDRN amount is out of the description until the manufacturer answers in writing (add it back to the description then, in the confirmed wording); "Not affiliated with Glossier, Inc." is out of the markup and stays on the fact sheet only; "10 peptides" is used. The SEO Specialist's Product markup (brand and seller) and the Video Specialist's VideoObject publisher should use the same "@id" values as this block: https://myglassierskin.com/#organization and https://myglassierskin.com/#brand.
+- This markup can go live on Dec 18 even if the fact sheet is still waiting, because it no longer states the PDRN amount.
 
 ---
 
@@ -490,16 +419,16 @@ Third-party studies of AI citations in 2026 disagree on the order, but the same 
 
 | Source type | Why it matters for skincare answers | What to do Dec 14 to 27 | Who on the team | Cost |
 |---|---|---|---|---|
-| Editorial roundups (bestreviews.com and the local-news sites that republish it, whowhatwear.com, thedailybeast.com, aol.com, evenskyn.com) | These are what engines quote for "best PDRN serum". A brand absent from them is absent from the answer | Give the PR Manager the fact sheet URL and this one-line pitch fact: "100 mL bottle, 1% PDRN stated on the packaging, full ingredient list published, $0.80 per mL." Ask for consideration in the next update, and offer a sample. Do not pay for placement without disclosure. Note that evenskyn.com is a competing brand's blog, so a mention there is unlikely | PR and Communications Manager | $0 for pitches. Samples: cost of one bottle plus shipping each; shipping estimated at $10 to $25 per parcel (estimate) |
+| Editorial roundups (bestreviews.com and the local-news sites that republish it, whowhatwear.com, thedailybeast.com, aol.com, evenskyn.com) | These are what engines quote for "best PDRN serum". A brand absent from them is absent from the answer | Nothing in the window: no pitches before the one press wave on Jan 5 to 7, when the fact sheet and the label check page are live. Then give the PR Manager the fact sheet URL and this one-line pitch fact: "100 mL bottle, full ingredient list published, $0.80 per mL", adding the PDRN amount only in the manufacturer's confirmed wording. Ask for consideration in the next update, and offer a sample (five parcels at most, in January). Do not pay for placement without disclosure. Note that evenskyn.com is a competing brand's blog, so a mention there is unlikely | PR and Communications Manager | $0 for pitches. Samples: cost of one bottle plus shipping each; shipping estimated at $10 to $25 per parcel (estimate) |
 | Reddit (r/AsianBeauty, r/koreanskincare, r/30PlusSkinCare, r/SkincareAddiction) | Heavily cited by Perplexity and Google's AI features; buyers also add "reddit" to searches | Nothing promotional. No undisclosed brand posts, no asking customers to post, no fake accounts: these get removed and the removal thread becomes the brand's Reddit footprint. A founder account with the brand disclosed can answer PDRN concentration questions factually. The realistic two-week result is zero brand mentions and a clean account history | Reddit Community Builder | $0 |
-| YouTube | Titles, descriptions and transcripts are quoted by Google's AI features and Gemini | In every video, say the entity facts out loud in one plain sentence so they land in the transcript: "Glassier Skin Salmon DNA PDRN Serum is a 100 mL Korean-made serum with 1% PDRN stated on the packaging." Put the fact sheet link and the full ingredient list in each description. Name the channel "Glassier Skin" and add it to sameAs | Video Optimization Specialist | $0 |
-| Ingredient databases (INCIDecoder, Skincarisma, SkinSort, CosDNA) | Engines use these to answer "what is in X" and "is X fragrance-free". Enthusiasts check them before buying. They are also plain, crawlable pages that name the product as an entity | Submit the product to each with the exact name "Glassier Skin Salmon DNA PDRN Serum", brand "Glassier Skin", and the ingredient list exactly as printed, with a clear photo of the printed list ready because some sites ask for it. Confirm the PDRN ingredient name with the manufacturer first (see the note in section 2). Submission rules and approval times are each site's own and were not verified from this session | Owner, about 1 hour | $0 (estimate; I know of no listing fee, verify at sign-up) |
-| Review platforms (Judge.me public review page, Trustpilot) | Engines look for reviews that do not sit on the brand's own domain | Only after the owner confirms the 621 reviews are real: check whether the Judge.me public store page is enabled. Claim a free Trustpilot business profile and let real customers find it. Do not import, incentivise without disclosure, or write reviews | Owner | $0 on free tiers |
+| YouTube | Titles, descriptions and transcripts are quoted by Google's AI features and Gemini | In every video, say the entity facts out loud in one plain sentence so they land in the transcript: "Glassier Skin Salmon DNA PDRN Serum is a 100 mL Korean-made serum with niacinamide and 10 peptides." The PDRN amount is said aloud only after the manufacturer's written answer. Put the fact sheet link in each description once the fact sheet is live, and the ingredient list once it has been read against the bottle. Name the channel "Glassier Skin" and add it to sameAs | Video Optimization Specialist | $0 |
+| Ingredient databases (INCIDecoder, Skincarisma, SkinSort, CosDNA) | Engines use these to answer "what is in X" and "is X fragrance-free". Enthusiasts check them before buying. They are also plain, crawlable pages that name the product as an entity | Submit the product to each with the exact name "Glassier Skin Salmon DNA PDRN Serum", brand "Glassier Skin", and the ingredient list exactly as printed, with a clear photo of the printed list ready because some sites ask for it. Confirm the PDRN ingredient name with the manufacturer first (see the note in section 2). Submission rules and approval times are each site's own and were not verified from this session. Planned for Dec 23, and only once the printed PDRN name is confirmed and a photo of the printed list is in hand | Owner, about 1 hour | $0 (estimate; I know of no listing fee, verify at sign-up) |
+| Review platforms (Judge.me public review page, Trustpilot) | Engines look for reviews that do not sit on the brand's own domain | Only after the owner confirms the 621 reviews are real: check whether the Judge.me public store page is enabled. Trustpilot is cut from the window (Reality Checker cut list); revisit in January. Do not import, incentivise without disclosure, or write reviews | Owner | $0 on free tiers |
 | Wikipedia | Strong source for ChatGPT, but for the ingredient, not for a new brand | Do not create a Glassier Skin article. The brand has no independent press coverage, so it does not meet Wikipedia's notability bar, the article would be deleted, and writing about your own company breaks the conflict-of-interest rules. Do not add the brand to the PDRN article. Revisit only when several independent publications have covered the brand | Nobody now | $0 |
 | Wikidata | Feeds knowledge graphs | Not in these two weeks. Wikidata also expects items to be backed by serious public sources. An item created with only the brand's own site as a reference can be deleted. Create it after the first independent coverage exists, citing that coverage | PR Manager, later | $0 |
 | Company profiles (LinkedIn company page, Crunchbase) | LinkedIn ranks high in several 2026 citation studies; both give engines a second and third place that state who the company is | Create or complete a LinkedIn company page and a free Crunchbase profile using the same one-sentence description as the fact sheet, the same founders, country and URL. Add both to sameAs | Owner, about 45 minutes | $0 on free tiers |
 | Bing index | ChatGPT's search and Microsoft Copilot lean on Bing's index. A site Bing has not indexed is hard for them to find | Verify the site in Bing Webmaster Tools and submit the sitemap (https://myglassierskin.com/sitemap.xml). Do the same in Google Search Console if the SEO Specialist has not. Bing Webmaster Tools is reported to include AI citation reporting in 2026; check whether it shows for this site (not verified) | Owner or SEO Specialist, 20 minutes | $0 |
-| Google Merchant Center (free listings via Shopify's Google and YouTube app) | Google's AI shopping answers and Gemini draw on product feed data | Connect the app if it is not connected, and make the feed title, size (100 mL), brand and price match the fact sheet | SEO Specialist | $0 |
+| Google Merchant Center (free listings via Shopify's Google and YouTube app) | Google's AI shopping answers and Gemini draw on product feed data | Do not connect it yet. The Reality Checker's understanding is that Shopify's Google app sends the store's "compare at" price to Google as the regular price, which would publish an unproven "was" price. Connect only after the owner has proven or removed the compare-at prices, and check the feed preview. Then make the feed title, size (100 mL), brand and price match the fact sheet | SEO Specialist | $0 |
 
 ### /llms.txt: what is and is not worth doing
 

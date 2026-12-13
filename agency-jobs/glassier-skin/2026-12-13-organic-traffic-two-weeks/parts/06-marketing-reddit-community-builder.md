@@ -113,7 +113,7 @@ Re-pointed in round three to the Reality Checker's reconciled schedule (part 07,
 - **Profile display name:** Nicole (co-founder, Glassier Skin)
 - **Profile text (bio), ready to paste:**
 
-> Co-founder of Glassier Skin, a small Canadian brand with one product (a Korean-made PDRN serum). I'm here to talk skincare routines and ingredients as a person who had to learn this stuff the slow way. I sell a product, so weigh what I say accordingly. I won't pitch it in comments and I don't DM people. Not a dermatologist, not medical advice.
+> Co-founder of Glassier Skin, a small Canadian brand with one product (a Korean-made PDRN serum). I'm here to talk skincare routines and ingredients. I sell a product, so weigh what I say accordingly. I won't pitch it in comments and I don't DM people. Not a dermatologist, not medical advice.
 
 - **Profile link:** the home page only, in the profile's link field. No links in comments.
 
@@ -126,48 +126,44 @@ Re-pointed in round three to the Reality Checker's reconciled schedule (part 07,
 5. If a moderator removes a comment, do not repost it, do not argue. Read the rule, adjust.
 6. Never answer "is this a rash / infection / reaction" questions except to say "that's one for a pharmacist or doctor".
 
-### Week 1 (Mon Dec 14 to Sun Dec 20): comments only, no links, no product
+### The schedule in the window (round three: Thu Dec 17 to Wed Dec 23, comments only, up to 15 minutes a day)
 
-About 30 to 40 minutes a day (estimate). Target: 3 to 5 comments a day, about 25 to 30 for the week. New accounts are often filtered for the first days; if comments do not appear when checked from a logged-out browser, that is the subreddit's age or karma filter, not a reason to open another account.
+This replaces the round-one two-week schedule, per the Reality Checker's reconciled plan. Reddit is the first thing to cut if founder hours run short. Target: 1 or 2 comments a day, about 8 to 12 in total (estimate). The founder comments to help the person who asked, or not at all; no comment is made to collect karma. New accounts are often filtered for the first days; if comments do not appear when checked from a logged-out browser, that is the subreddit's age or karma filter, not a reason to open another account.
 
-| Day | What the founder does |
-|---|---|
-| **Mon Dec 14** | Create the account and paste the profile text. Spend 30 minutes reading the sidebar and wiki of communities 1 to 9 and correct the table in section 1 (rules, live member counts, any minimum account age or karma). Open the eight search links in section 2 and save 10 real threads. No comments today except, at most, 1 or 2 short, kind replies in r/45PlusSkincare on non-PDRN routine questions. |
-| **Tue Dec 15** | 3 comments. r/45PlusSkincare (1): a "what can I drop from my routine" question (use example comment B). r/30PlusSkinCare (1): a "skin changed in my 40s" question (example E). r/AsianBeautyAdvice (1): a routine-order question. |
-| **Wed Dec 16** | 4 comments. r/AsianBeauty (2): routine and texture questions that are not about PDRN, to start earning the 20 in-subreddit comment karma its rules require. r/30PlusSkinCare (1). r/45PlusSkincare (1). |
-| **Thu Dec 17** | 4 comments. First PDRN thread: r/koreanskincare or r/AsianBeauty (1), with the disclosure line (example A). r/SkincareAddiction daily help thread (1): a sunscreen or moisturiser-order question. r/45PlusSkincare (2). |
-| **Fri Dec 18** | 4 comments. r/koreanskincare (2): one "how do I read this label" answer (example C), one routine answer. r/AsianBeauty (1). r/30PlusSkinCare (1). Go back and reply to anyone who answered earlier comments. |
-| **Sat Dec 19** | 4 to 5 comments (weekend threads get more readers). r/30PlusSkinCare (2), r/45PlusSkincare (1), r/AsianBeauty (1), r/tretinoin (1, only if a "what gentle things can I pair with my retinoid" thread is live; example D adapted). |
-| **Sun Dec 20** | 3 comments, then a 20-minute review: karma total, which comments got replies, anything removed, which questions came up that the journal does not answer (send those to the Content Creator). Send the modmail below to r/AsianBeauty and r/koreanskincare. Publish founder post 1 on the founder's own profile and pin it. |
+One point where I keep my own figure: Dec 17 takes about 30 minutes, not 15, because the rules of each community must be read before the first comment. The window total is still about 2 hours (estimate), which matches the checker's.
 
-**Modmail to send Sun Dec 20 (ready to paste):**
-
-> Hi mods. I'm Nicole, co-founder of a small skincare brand (Glassier Skin, one product, a PDRN serum). My username and profile say so. I've been commenting here this week without mentioning it. Two questions so I stay inside your rules: (1) Is it acceptable for me to keep answering ingredient and routine questions as a disclosed founder, as long as I never name or link my product? (2) Is there any format in which a disclosed founder post is welcome here, for example a "how to read a PDRN label" explainer with no product link, or a mod-approved Q&A? If the answer to either is no, I'll respect that and won't ask again. Thanks for the work you do.
-
-### Week 2 (Mon Dec 21 to Sun Dec 27): keep commenting, post only where allowed
+In the window the founder uses five communities only: r/45PlusSkincare, r/30PlusSkinCare, r/koreanskincare, r/AsianBeautyAdvice, and r/AsianBeauty only after a written moderator reply. The other five in section 1 wait until January.
 
 | Day | What the founder does |
 |---|---|
-| **Mon Dec 21** | 3 comments (r/45PlusSkincare, r/30PlusSkinCare, r/AsianBeauty). Check modmail. |
-| **Tue Dec 22** | 3 comments, at least one on a PDRN thread with the disclosure line. If the two new journal articles from the Content Creator are live, do **not** link them in comments. They go in the profile post only. |
-| **Wed Dec 23** | 3 comments. If a moderator team has said yes in writing to a founder post: post founder post 2 in that subreddit today (mid-week, before the holiday lull), then stay online for 2 to 3 hours and answer every reply the same day. If no written yes: post it to the founder's own profile instead. |
-| **Thu Dec 24** | 1 or 2 replies to open conversations only. |
-| **Fri Dec 25** | Off. |
-| **Sat Dec 26** | 3 comments. Gift-card and "what should I buy with my Christmas money" threads will be busy: answer the routine question, do not recommend your own product. |
-| **Sun Dec 27** | 3 comments, then the two-week review: total comments, karma, removals, modmail answers, profile post views, and Reddit referral sessions in Shopify (expect single digits to low tens; estimate). Decide whether to continue at 15 minutes a day. |
+| **Thu Dec 17** | Open the account and paste the profile text. Read the sidebar and wiki of the five communities above and correct the table in section 1. Send the modmail below to r/AsianBeauty (and to any of the other four whose rules are unclear about brand owners commenting). No comments today. |
+| **Fri Dec 18** | 1 or 2 comments. r/45PlusSkincare: a "what can I drop from my routine" question (start from example B). r/30PlusSkinCare: a "skin changed in my 40s" question (start from example E, in her own words). |
+| **Sat Dec 19** | 1 or 2 comments. r/AsianBeautyAdvice: a routine-order question. r/45PlusSkincare or r/30PlusSkinCare: one more routine question. |
+| **Sun Dec 20** | Nothing (the reconciled schedule keeps this day empty). |
+| **Mon Dec 21** | Publish founder post 1 on the founder's own profile and pin it, using the fallback sentence if the manufacturer's answer on the 1% has not arrived. 1 comment if time allows. Check modmail. |
+| **Tue Dec 22** | 1 or 2 comments. First PDRN thread, in r/koreanskincare if its rules allow a disclosed brand owner to comment: one "how do I read this label" answer (example C) or "does it work" answer (example A), with the disclosure line. Reply to anyone who answered earlier comments. |
+| **Wed Dec 23** | 1 or 2 comments in r/45PlusSkincare or r/30PlusSkinCare. If r/AsianBeauty's moderators have said yes in writing to commenting, one non-PDRN routine answer there. |
+| **Thu Dec 24 to Sat Dec 26** | Nothing. |
+| **Sun Dec 27** | 10-minute review: comments made, replies, anything removed, modmail answers, Reddit referral sessions in Shopify (expect none to single digits; estimate), and any question that came up that the journal does not answer (send to the Content Creator). Decide whether to continue at 15 minutes a day in January. |
+
+Left for January: the r/tretinoin, r/SkincareAddiction, r/KoreanBeauty and r/SkincareAddictionLux comments, and founder post 2 (only with a written moderator yes, with the founder online 2 to 3 hours that day).
+
+**Modmail to send Thu Dec 17, before any comment in that subreddit (ready to paste):**
+
+> Hi mods. I'm Nicole, co-founder of a small skincare brand (Glassier Skin, one product, a PDRN serum). My username and profile say so. I haven't commented here yet and won't until I hear from you. Two questions so I stay inside your rules: (1) Is it acceptable for me to answer ingredient and routine questions here as a disclosed founder, as long as I never name or link my product? (2) Is there any format in which a disclosed founder post is welcome here, for example a "how to read a PDRN label" explainer with no product link, or a mod-approved Q&A? If the answer to either is no, I'll respect that and won't ask again. Thanks for the work you do.
 
 ### Where a disclosed founder post or AMA is allowed (as far as I could establish)
 
 | Place | Allowed? |
 |---|---|
-| The founder's own profile (u/username) | Yes. Reddit allows profile posts. Use from Dec 20. |
-| r/AsianBeauty | Only possibly. The rules excerpt allows limited self-promotion after 20 in-subreddit comment karma at a 1-in-10 ratio, but also says no business interactions. Treat as **no** until the moderators answer the modmail in writing. |
+| The founder's own profile (u/username) | Yes. Reddit allows profile posts. Use on Dec 21. |
+| r/AsianBeauty | Only possibly. The rules excerpt describes limited self-promotion for established members, but also says no business interactions. Treat as **no**, for comments as well as posts, until the moderators answer the modmail in writing. |
 | r/koreanskincare, r/KoreanBeauty, r/AsianBeautyAdvice, r/45PlusSkincare, r/SkincareAddictionLux | Unknown (rules not verified). Treat as **no** until read, and where unclear, until moderators say yes in writing. |
 | r/SkincareAddiction | Founder post: no (Rule 3). AMA: only as a moderator-vetted event. Not realistic in this window; revisit in 3 to 6 months with a real track record. |
 | r/30PlusSkinCare | No (no self-promotion, no direct product links). |
 | r/tretinoin, r/Menopause | No. |
 
-Honest expectation: the most likely outcome of the two weeks is zero subreddit posts, one profile post, about 50 comments, and one or two moderator replies. That is a normal, healthy start.
+Honest expectation: the most likely outcome of the window is zero subreddit posts, one profile post, about 8 to 12 comments (estimate), and perhaps one moderator reply. That is a normal, healthy start.
 
 ---
 
@@ -179,7 +175,7 @@ Honest expectation: the most likely outcome of the two weeks is zero subreddit p
 
 > Disclosure first: I co-own a small brand that sells a PDRN serum, so I'm biased. Not naming it here.
 >
-> Honest version as I understand it: the solid research on PDRN is mostly from injections and wound-care settings, not from serums. The fragments are large, and dermatologists who've written about it say a regular serum is unlikely to get them down to where the injected version works. There's very little published on topical use so far.
+> Honest version as I understand it: the solid research on PDRN is mostly from injections and wound-care settings, not from serums. The fragments are large, so I wouldn't assume a regular serum gets them to where the injected version works. There's very little published on topical use so far.
 >
 > What that means in practice: a PDRN serum is a cosmetic. A well-made one can leave skin feeling more hydrated and looking smoother and bouncier, and a lot of that is probably the rest of the formula (humectants, niacinamide, peptides) doing ordinary good work. If someone promises injection-like results from a bottle, that's marketing.
 >
@@ -199,7 +195,7 @@ Honest expectation: the most likely outcome of the two weeks is zero subreddit p
 
 > Disclosure: I co-own a small brand that sells a PDRN serum, so weigh this accordingly. Not naming it.
 >
-> A few things that helped me read these labels:
+> A few things that help when reading these labels:
 >
 > - On ingredient lists it is usually not written "PDRN". Look for "Sodium DNA" (sometimes "Hydrolyzed DNA"). If you see neither, ask the brand what the PDRN is listed as.
 > - Ingredients are listed from most to least down to 1%. Below 1% they can be in any order, so position alone won't tell you much for an ingredient used at low levels.
@@ -221,10 +217,10 @@ Honest expectation: the most likely outcome of the two weeks is zero subreddit p
 
 **E. Thread: "Skin suddenly drier and duller at 44. What actually matters now?"**
 
-> This was me a few years ago, so, sympathy. What I learned the slow way:
+> That's a really common change at that age, so, sympathy. What tends to matter most:
 >
 > 1. Daily sunscreen does more for how skin looks over time than anything else in the cabinet. Find one you like enough to wear when it's cloudy.
-> 2. Skin usually gets drier in the 40s. Swapping a foaming cleanser for a gentler one and using a richer moisturiser at night made more difference for me than any serum.
+> 2. Skin usually gets drier in the 40s. Swapping a foaming cleanser for a gentler one and using a richer moisturiser at night often makes more difference than any serum.
 > 3. If you want one "active", a retinoid has the longest track record. Start low and slow. Twice a week is fine.
 > 4. Dullness is often dryness plus dead-skin build-up. Fix the dryness first, and exfoliate gently once a week at most. More than that tends to backfire on drier skin.
 > 5. Everything else (peptides, PDRN, exosomes, whatever's trending) is optional extra. Nice if you enjoy it and can afford it. Not a requirement.
@@ -233,15 +229,17 @@ Honest expectation: the most likely outcome of the two weeks is zero subreddit p
 >
 > (My profile says it, but for openness: I co-own a small skincare brand. Nothing above is about it.)
 
+Round three note on all five comments: no personal history has been written for the founder. If something like "this happened to me" is true, she adds it herself in her own words; otherwise the neutral wording above stands. The statements about PDRN research in comments A and D and in founder post 2 come from search-result summaries of published articles (listed in section 2), not from pages I opened; the founder opens the source before repeating any of them, or cuts the sentence.
+
 ### Two disclosed founder posts
 
-**Founder post 1. Where: the founder's own Reddit profile (always allowed). Publish Sun Dec 20 and pin.**
+**Founder post 1. Where: the founder's own Reddit profile (always allowed). Publish Mon Dec 21 and pin.**
 
 Title: I'm Nicole, co-founder of a small PDRN serum brand. Here is what I'll do on Reddit, what I won't, and what I can't claim.
 
 > Hi. If you clicked my username after a comment, this is who you were talking to.
 >
-> **Who I am.** My husband Dave and I run Glassier Skin from Canada. We sell one product: a Korean-made serum with salmon-derived PDRN. That's the whole catalogue.
+> **Who I am.** My co-founder Dave and I run Glassier Skin from Canada. We sell one product: a Korean-made serum with salmon-derived PDRN. That's the whole catalogue.
 >
 > **Why I'm on Reddit.** Mostly to answer routine and ingredient questions where I know something, and to hear what people really ask, because it's more honest than any survey. I sell a product, so I'm biased. Please keep that in mind whenever I talk about PDRN.
 >
@@ -249,7 +247,7 @@ Title: I'm Nicole, co-founder of a small PDRN serum brand. Here is what I'll do 
 >
 > **What I won't do.** No DMs to pitch. No discount codes in comments. No second accounts, no friends upvoting, no paid reviews. If you ever see an account praising our serum that doesn't say who they are, it isn't us, and I'd like to know.
 >
-> **What I can and can't claim.** Our serum is a cosmetic. I can say what's on the label: 1% PDRN (10,000 ppm), niacinamide, sodium hyaluronate, peptides including copper tripeptide-1, no added fragrance, 100 mL. I can say it's made to hydrate and to help skin look smoother and more even. I can't say it repairs, heals or rebuilds anything, and I can't promise it does what in-clinic PDRN injections do. The published research on PDRN is mostly about injections. The research on serums is thin. Anyone telling you otherwise is ahead of the evidence.
+> **What I can and can't claim.** Our serum is a cosmetic. I can say what's on the label: 1% PDRN (10,000 ppm), niacinamide, sodium hyaluronate, 10 peptides including copper tripeptide-1, no added fragrance, 100 mL. I can say it's made to hydrate and to help skin look smoother and more even. I can't say it repairs, heals or rebuilds anything, and I can't promise it does what in-clinic PDRN injections do. The published research on PDRN is mostly about injections. The research on serums is thin. Anyone telling you otherwise is ahead of the evidence.
 >
 > **Two things to know before you buy any salmon PDRN product, ours included.** If you have a fish allergy, skip it or ask your doctor. And patch test first.
 >
@@ -257,17 +255,17 @@ Title: I'm Nicole, co-founder of a small PDRN serum brand. Here is what I'll do 
 >
 > Site is in my profile. Not medical advice; I'm not a dermatologist.
 
-Check before publishing (updated in round two): the "1% PDRN (10,000 ppm)" in this post is an unsettled fact. Do not publish the post with that figure until the manufacturer has confirmed in writing what it refers to. If that is not settled by Dec 20, publish with the sentence changed to: "I can say what's on the label: salmon-derived PDRN, niacinamide, sodium hyaluronate, peptides including copper tripeptide-1, no added fragrance, 100 mL. I'm confirming the exact wording of our PDRN amount with our manufacturer and will add it here when I have it in writing." The owner also confirms every other label fact against the physical packaging. No peptide count, no price, no "was" price in this post.
+Check before publishing (updated in round two): the "1% PDRN (10,000 ppm)" in this post is an unsettled fact. Do not publish the post with that figure until the manufacturer has confirmed in writing what it refers to. If that is not settled by Dec 21, publish with the sentence changed to: "I can say what's on the label: salmon-derived PDRN, niacinamide, sodium hyaluronate, 10 peptides including copper tripeptide-1, no added fragrance, 100 mL. I'm confirming the exact wording of our PDRN amount with our manufacturer and will add it here when I have it in writing." The owner also confirms every other label fact against the physical packaging. "10 peptides" is the owner's decision (the label lists eleven names; Tripeptide-1 appears plain and copper-bound and is counted once), and the founder gives that explanation if anyone counts eleven. No price and no "was" price in this post. "My co-founder Dave" replaces the round-one "my husband Dave": the brief says only that Dave and Nicole Dahl are the founders, so "husband" goes back in only if the owner confirms it.
 
-**Founder post 2. Where: r/AsianBeauty or r/koreanskincare, only after a written yes from that subreddit's moderators (modmail sent Dec 20). If no yes arrives: the founder's own profile. Earliest date: Wed Dec 23.**
+**Founder post 2. Where: r/AsianBeauty or r/koreanskincare, only after a written yes from that subreddit's moderators (modmail sent Dec 17). If no yes arrives: the founder's own profile. Not in the window: January at the earliest (round three).**
 
 Title: I co-own a small PDRN serum brand. Here is how to read a PDRN label, including the parts brands (us too) would rather you didn't ask about. [Brand founder, mod-approved]
 
-> Posting with the mods' permission. I'm Nicole, co-founder of a small brand that sells one PDRN serum. I'm not going to name it or link it in this post. It's in my profile if you care. This is the label-reading guide I wish I'd had as a customer.
+> Posting with the mods' permission. I'm Nicole, co-founder of a small brand that sells one PDRN serum. I'm not going to name it or link it in this post. It's in my profile if you care. This is a plain label-reading guide for anyone shopping the category.
 >
 > **1. What PDRN is.** Fragments of DNA, most often from salmon. It got famous through in-clinic injections in Korea. The serum versions came later.
 >
-> **2. What the evidence covers.** Most published research is on injected PDRN. For serums, very little has been published, and dermatologists point out that the fragments are large, so a serum mostly works at the surface. A good PDRN serum is best thought of as a well-built hydrating serum with PDRN in it. If a bottle promises what a needle does, be sceptical.
+> **2. What the evidence covers.** Most published research is on injected PDRN. For serums, very little has been published. The fragments are large, so I wouldn't assume a serum does more than work at the surface. A good PDRN serum is best thought of as a well-built hydrating serum with PDRN in it. If a bottle promises what a needle does, be sceptical.
 >
 > **3. Finding it on the ingredient list.** It is usually listed as "Sodium DNA", sometimes "Hydrolyzed DNA". If the front says PDRN and the list has neither, ask the brand.
 >
@@ -290,6 +288,8 @@ Notes on this post: point 8 on needling is deliberately conservative, because th
 ---
 
 ## 5. The same thinking, briefly, for other places
+
+Round three: Quora, comments on other creators' YouTube videos, the Facebook group and the Discord are all on the Reality Checker's cut list and are **not done in the window**. They stay here as the January plan. The only part of this section that applies in the window is answering questions on the brand's own YouTube videos.
 
 **Quora**
 - One profile in the founder's real name with the credential line "Co-founder, Glassier Skin (PDRN serum). Not a dermatologist." Quora's own rules require disclosing affiliation when answering about your own product.
@@ -361,17 +361,17 @@ Notes on this post: point 8 on needling is deliberately conservative, because th
 
 | # | Decision | Cost |
 |---|---|---|
-| 1 | Open one disclosed founder Reddit account (recommended: Nicole, username showing the brand) and commit to the schedule in section 3. | $0. Founder time about 30 to 40 minutes a day for 14 days, roughly 7 to 9 hours total (estimate). |
-| 2 | Approve the profile text, the five comment drafts and the modmail text as starting points, to be rewritten in the founder's own voice. | $0. About 1 hour to review (estimate). |
-| 3 | Approve founder post 1 for the founder's own Reddit profile on Dec 20, after checking every label fact in it against the physical packaging (1% PDRN / 10,000 ppm, niacinamide, sodium hyaluronate, peptides including copper tripeptide-1, no added fragrance, 100 mL, and what the PDRN is called on the ingredient list). | $0. About 20 minutes (estimate). |
-| 4 | Approve founder post 2 for a subreddit only if that subreddit's moderators say yes in writing; otherwise it goes on the profile. Posting day needs the founder online 2 to 3 hours to reply. | $0. 2 to 3 hours on the day (estimate). |
+| 1 | Open one disclosed founder Reddit account on Dec 17 (recommended: Nicole, username showing the brand), send the modmail that day, and comment only, up to 15 minutes a day, Dec 18 to 23. No comment in r/AsianBeauty without a written moderator reply. (Round three; replaces the round-one two-week schedule.) | $0. About 2 hours of founder time in the window (estimate). |
+| 2 | Approve the profile text, the five comment drafts and the modmail text as starting points, to be rewritten in the founder's own voice. Any personal-history line ("this happened to me") goes in only if it is true. | $0. About 30 minutes to review (estimate). |
+| 3 | Approve founder post 1 for the founder's own Reddit profile on Dec 21, after checking every label fact in it against the physical packaging (niacinamide, sodium hyaluronate, 10 peptides including copper tripeptide-1, no added fragrance, 100 mL, and what the PDRN is called on the ingredient list). The 1% figure only if item 10 is settled. Confirm whether "my husband Dave" is accurate; the draft says "my co-founder Dave". | $0. About 20 minutes (estimate). |
+| 4 | January, not in the window: approve founder post 2 for a subreddit only if that subreddit's moderators say yes in writing; otherwise it goes on the profile. Posting day needs the founder online 2 to 3 hours to reply. | $0. 2 to 3 hours on the day (estimate). |
 | 5 | Confirm what the 621 Judge.me reviews are (verified, on-site, from real buyers) before anyone mentions reviews in any community. The brief shows 3 orders in the last 90 days; Reddit users will notice the gap and ask. Until confirmed: reviews are not mentioned off-site. | $0. Owner's time to check Judge.me. |
 | 6 | Decide how the founder answers questions about the free micro-stamp set: needle length, what it is intended for, and the safety wording. Published dermatology guidance I read advises against at-home microneedling, and the brief records a past "absorb up to 40x deeper" claim. Until decided: the founder does not discuss needling beyond "ask a professional". | $0 for the decision. A review of the stamp wording by a cosmetic regulatory consultant, if wanted, is a paid service I have not priced. |
-| 7 | Optional: join Korean Beauty Fanatics (Facebook) and the Asian Beauty Discord as a disclosed member; answer 2 Quora questions a week. | $0. About 1 to 1.5 hours a week combined (estimate). |
+| 7 | January, not in the window (cut in round three): optionally join Korean Beauty Fanatics (Facebook) and the Asian Beauty Discord as a disclosed member; answer 2 Quora questions a week. | $0. About 1 to 1.5 hours a week combined (estimate). |
 | 8 | Agree to spend nothing on Reddit ads, karma services or "Reddit marketing" vendors in this window. | $0. This is a yes to not spending. |
 | 9 | (Round two) Agree that the founder does not post or comment as the brand in city subreddits (r/sanfrancisco, r/bayarea, r/AskSF and others), Nextdoor, or local Facebook groups in target cities, and creates no local profile there. The city direction is served by the metro pages and the data story, not by community posting. | $0. This is a yes to not doing it. |
-| 10 | (Round two) Hold the "1% PDRN (10,000 ppm)" figure out of founder post 1 and every community reply until the manufacturer confirms in writing what it refers to; use the fallback sentence written under founder post 1 if it is not settled by Dec 20. This changes item 3. | $0. One email to the manufacturer (the same one the Video and SEO parts ask for). |
-| 11 | (Round two) Approve closing the two question gaps: add "PDRN or hyaluronic acid?" and "isn't the molecule too big?" as FAQ questions in existing articles now, and write the cautious at-home microneedling piece only after the owner has said what the micro-stamp is. | $0 in fees. Content Creator time, about 1 to 2 hours for the two FAQ additions (estimate). |
+| 10 | (Round two) Hold the "1% PDRN (10,000 ppm)" figure out of founder post 1 and every community reply until the manufacturer confirms in writing what it refers to; use the fallback sentence written under founder post 1 if it is not settled by Dec 21. This changes item 3. | $0. One email to the manufacturer (the same one the Video and SEO parts ask for). |
+| 11 | (Round two) Approve closing the two question gaps: add "PDRN or hyaluronic acid?" and "isn't the molecule too big?" as FAQ questions on `salmon-dna-for-your-face-what-pdrn-really-does-and-what-it-cant` (the article the old definition page now redirects to), and write the cautious at-home microneedling piece only after the owner has said what the micro-stamp is. | $0 in fees. Content Creator time, about 1 to 2 hours for the two FAQ additions (estimate). |
 | 12 | (Round two) Optional: one listening pass through RealSelf, Yelp and Google Maps reviews of Bay Area clinics to collect the questions and published prices people mention, as input for the first metro page. Reading only; no reviews written, no accounts posting. | $0. About 1 to 2 hours (estimate). |
 
-What I could not do, so the owner knows: I could not open reddit.com or its rule pages from this session, so the founder's Day 1 rule check (30 minutes) is a required step, not a formality. If the session's network is later allowed to reach Reddit, the 15 questions can be replaced with direct thread links and exact wording.
+What I could not do, so the owner knows: I could not open reddit.com or its rule pages from this session, so the founder's rule check on Dec 17 (about 30 minutes) is a required step, not a formality. If the session's network is later allowed to reach Reddit, the 15 questions can be replaced with direct thread links and exact wording.
